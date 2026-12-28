@@ -1,0 +1,1682 @@
+{
+  "meta": {
+    "dateFull": "Lunes, 28 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "invierno",
+    "seasonIcon": "❄️",
+    "seasonLabel": "Novedades de invierno"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Madrid arranca un lunes helado mirando al futuro: da el primer paso para llevar el Metro a Móstoles (con obras desde 2030), estrena la renovada plaza de las Cortes tras 16 años y celebra que nueve de cada diez menores infractores no reinciden."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "El Rey inicia las consultas para elegir nuevo presidente entre el plantón de cuatro partidos y una factura militar atascada de 20.000 millones, mientras Galicia hace balance del primer año de sus juzgados especializados en violencia machista."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "El tablero global enciende varias alarmas a la vez: Estados Unidos y Cuba intercambian amenazas, Ucrania ataca a Rusia usando solo sus propios misiles y los seguros de guerra para barcos alcanzan hasta el 40 % de su valor, encareciendo lo que compras."
+    }
+  ],
+  "funFact": {
+    "category": "Inventos con ironía",
+    "emoji": "🥫",
+    "stat": "45 años",
+    "headline": "La lata de conserva llegó en 1810… y el abrelatas tardó 45 años en nacer",
+    "text": "Cuando se patentaron las primeras latas metálicas de comida en 1810, el envase era tan grueso que no existía ningún utensilio específico para abrirlo. Durante más de cuatro décadas, soldados y cocineros tuvieron que apañárselas a base de martillo, cincel o bayoneta hasta que en 1855 se patentó el primer abrelatas oficial.",
+    "analogy": "Es como inventar la botella con chapa en el bar y tardar casi medio siglo en caer en la cuenta de fabricar un abrebotellas."
+  },
+  "charts": {
+    "chartTiempoMadrid": {
+      "title": "📊 Termómetro de hoy en Madrid",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " °C",
+      "labels": [
+        "Sensación (amanecer)",
+        "Mínima (amanecer)",
+        "Máxima (mediodía)"
+      ],
+      "values": [
+        0,
+        2,
+        14
+      ],
+      "colors": [
+        "#5c85b8",
+        "#3a6ea5",
+        "#e07a5f"
+      ]
+    },
+    "chartReincidenciaMadrid": {
+      "title": "📊 Reinserción de menores infractores en Madrid (2025)",
+      "type": "doughnut",
+      "horizontal": false,
+      "unit": " de cada 10",
+      "labels": [
+        "No reinciden",
+        "Reinciden"
+      ],
+      "values": [
+        9,
+        1
+      ],
+      "colors": [
+        "#2e8b57",
+        "#c45b4d"
+      ]
+    },
+    "chartSeguroGuerra": {
+      "title": "📊 Pico del seguro de guerra frente al valor del barco",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " %",
+      "labels": [
+        "Valor del buque",
+        "Seguro de guerra (máximo)"
+      ],
+      "values": [
+        100,
+        40
+      ],
+      "colors": [
+        "#3d5a80",
+        "#c44536"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Primer paso para llevar la Línea 10 de Metro hasta Móstoles: 6,5 kilómetros y hasta siete nuevas paradas",
+      "shortSummary": "El Gobierno regional aprueba los primeros 4,5 millones de euros para diseñar sobre el papel la ampliación de la Línea 10 hacia Móstoles. El plan contempla un trazado de 6,5 kilómetros con un máximo de siete estaciones, pero todavía tocará esperar: si se cumplen las previsiones, las obras no arrancarán hasta 2030 y se prolongarán hasta 2034.",
+      "longTitle": "La Línea 10 de Metro pone rumbo a Móstoles: qué se ha aprobado hoy y por qué habrá que esperar hasta la próxima década",
+      "longLead": "Ampliar el metro no empieza con una tuneladora, sino con años de planos, estudios del suelo y papeles. Madrid acaba de desbloquear el primer cheque para acercar una de sus grandes líneas hasta el sur.",
+      "longParagraphs": [
+        "El Consejo de Gobierno de la Comunidad de Madrid —el equipo que toma las decisiones ejecutivas en la región— ha dado luz verde a una inversión inicial de más de 4,5 millones de euros. Ese dinero no servirá aún para abrir zanjas ni levantar andenes, sino para redactar el proyecto de prolongación de la Línea 10 de Metro hasta Móstoles.",
+        "<h4 class=\"article-subhead\">Un trazado nuevo con horizonte en 2030</h4>",
+        "Según los datos oficiales difundidos tras el acuerdo, la futura ampliación dibujará un recorrido de 6,5 kilómetros y podrá incorporar hasta siete estaciones nuevas. El calendario que maneja la administración regional sitúa la ejecución de las obras entre 2030 y 2034, un margen amplio que refleja lo lento y complejo que resulta construir transporte subterráneo en zonas ya edificadas.",
+        "Para quienes viven o trabajan en el suroeste metropolitano, el objetivo es reforzar las conexiones en transporte público y sumar una alternativa directa a la red actual de Cercanías y autobuses interurbanos. La Línea 10 es una de las arterias más utilizadas del suburbano madrileño, ya que cruza la ciudad de norte a sur y enlaza con varios nodos de transbordo.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué viene ahora)</h4>",
+        "Con el presupuesto de redacción aprobado, los ingenieros deberán concretar el recorrido exacto, el lugar donde irá cada estación y los posibles obstáculos bajo tierra —desde tuberías y colectores hasta desniveles del terreno—. Solo cuando ese documento técnico supere sus trámites ambientales y se apruebe la partida millonaria de obra civil comenzará la fase visible de excavación. Hasta entonces, el anuncio marca un compromiso político y técnico a largo plazo, pero sin impacto inmediato en los viajes diarios de los vecinos."
+      ],
+      "beginnerBox": {
+        "title": "Por qué un metro tarda diez años desde el papel hasta el primer tren",
+        "text": "Antes de excavar un solo metro de túnel hace falta redactar el llamado proyecto constructivo: un plano hiperdetallado que estudia la resistencia del suelo, el impacto en los edificios de arriba y los permisos ambientales. Esa fase técnica, sumada a la licitación (el concurso público para elegir a las empresas constructoras), suele llevar varios años incluso antes de poner la primera piedra."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Los números clave del anuncio:</strong> más de 4,5 millones de euros para la redacción del proyecto, 6,5 kilómetros de longitud prevista, un máximo de siete estaciones y una ventana de ejecución estimada entre 2030 y 2034.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Luz verde a la primera inversión para llevar la L10 de metro a Móstoles",
+          "url": "https://www.20minutos.es/madrid/luz-verde-primera-inversion-para-llevar-l10-metro-mostoles-nuevo-trazado-6-5-km-un-maximo-siete-estaciones_7077223_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bc0f867d788-78866811.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Muere un hombre de 30 años tras ser apuñalado junto al Metro de Carabanchel: la Policía busca al agresor",
+      "shortSummary": "Un varón de 30 años y nacionalidad colombiana falleció en la madrugada del domingo en el hospital tras recibir una puñalada en el cuello durante una pelea en plena calle en Carabanchel. La víctima intentó defenderse con un casco de moto en una zona muy concurrida. Los investigadores mantienen abiertas todas las hipótesis para localizar al autor.",
+      "longTitle": "Una riña a plena vista junto al Metro de Carabanchel acaba en homicidio: qué se sabe del ataque mortal",
+      "longLead": "El suceso ocurrió a pocos pasos de la boca de Metro y en una hora de mucho paso en el barrio. La Policía trata ahora de reconstruir qué desató la disputa y dar con el responsable de la agresión.",
+      "longParagraphs": [
+        "La investigación abierta en Madrid gira en torno a la muerte de un hombre de 30 años, de nacionalidad colombiana, que fue apuñalado en el cuello durante una pelea con otro varón en el distrito de Carabanchel. Pese a ser trasladado al hospital para intentar salvarle la vida, falleció durante la madrugada del domingo a causa de la gravedad de la herida.",
+        "<h4 class=\"article-subhead\">Qué ocurrió en la calle</h4>",
+        "Tanto *El Mundo* como *ABC* coinciden en que el enfrentamiento se produjo en plena vía pública y muy cerca de la boca de Metro de Carabanchel, en un tramo horario con bastante tránsito de vecinos. Según los detalles difundidos sobre el altercado, la víctima trató de protegerse de los ataques utilizando un casco de moto antes de caer malherida en la acera.",
+        "De momento, los cuerpos policiales se centran en identificar y detener al presunto autor de la agresión, que no había sido arrestado al conocerse el fallecimiento. En las primeras horas tras un homicidio de este tipo, los agentes revisan grabaciones de cámaras cercanas y recaban testimonios de personas que presenciaron la disputa.",
+        "<h4 class=\"article-subhead\">Prudencia sobre el móvil</h4>",
+        "Fuentes de la investigación señalan que por ahora no se descarta ninguna hipótesis sobre el origen de la riña. Hasta que la investigación judicial avance y se esclarezca la relación previa entre los implicados —si es que existía—, las autoridades evitan atribuir el crimen a un motivo concreto."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Muere un hombre de 30 años apuñalado en el cuello en Carabanchel",
+          "url": "https://www.elmundo.es/madrid/2026/12/27/6b30ed8ee9cf4a37548b4582.html"
+        },
+        {
+          "name": "ABC Madrid — La Policía busca al autor del apuñalamiento mortal en Carabanchel",
+          "url": "https://www.abc.es/espana/madrid/muere-hombre-anos-tras-apunalado-cuchillo-cuello-20261227131319-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983697213061.png",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Cerco policial a los juguetes y la ropa falsificados en Madrid en plena recta final de las compras navideñas",
+      "shortSummary": "La Policía Municipal ha reforzado sus controles en la capital para frenar la venta de juguetes y prendas falsificadas durante las fiestas. Más allá del daño comercial, las autoridades recuerdan que muchos productos copiados no pasan los controles de seguridad y pueden resultar peligrosos, sobre todo si van destinados a niños.",
+      "longTitle": "Más vigilancia en la calle para detectar regalos falsos: por qué un juguete pirateado no es solo una cuestión de precio",
+      "longLead": "En los días previos a la noche de Reyes, el comercio callejero y las tiendas no autorizadas multiplican su actividad. La Policía Municipal de Madrid ha apretado el paso con operativos específicos para retirar mercancía ilegal y peligrosa.",
+      "longParagraphs": [
+        "Con el pico de compras navideñas todavía en marcha, la Policía Municipal de Madrid ha intensificado los dispositivos dedicados a localizar y retirar juguetes y prendas de ropa falsificadas. El refuerzo busca cortar la distribución de artículos ilícitos en un momento del año en el que el volumen de ventas se dispara y muchas familias buscan gangas de última hora.",
+        "<h4 class=\"article-subhead\">El problema no es solo la marca copiada</h4>",
+        "Aunque suele pensarse que la piratería únicamente perjudica a las grandes firmas, los controles policiales ponen el acento en la seguridad. Un producto falsificado escapa a las inspecciones oficiales y puede estar fabricado con materiales inadecuados, tintes tóxicos o piezas pequeñas mal fijadas que se desprenden con facilidad.",
+        "En el caso de los juguetes, esa diferencia resulta crítica. Las copias baratas suelen imitar la caja y el diseño exterior del artículo original, pero omiten las pruebas de inflamabilidad, resistencia mecánica y composición química que exige la normativa europea antes de llegar al escaparate.",
+        "<h4 class=\"article-subhead\">Qué tener en cuenta al comprar regalos</h4>",
+        "Para reducir riesgos antes del 6 de enero, los expertos en consumo recomiendan desconfiar de precios anormalmente bajos, adquirir en establecimientos identificables, guardar siempre el comprobante de compra y revisar que las etiquetas estén bien redactadas en español e incluyan los datos del fabricante o importador."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el marcado CE que llevan los juguetes legales",
+        "text": "Es el sello con las letras «CE» que indica que el fabricante garantiza que el producto cumple las normas de seguridad, salud y medio ambiente de la Unión Europea. En artículos falsificados el símbolo puede no aparecer o venir imitado de forma engañosa, por lo que conviene fijarse también en la edad recomendada y en las advertencias claras en el envase."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — La Policía Municipal intensifica la «caza» de falsificaciones en Navidad",
+          "url": "https://www.elmundo.es/madrid/2026/12/27/6b3006d421efa081538b4585.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983096276220.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Nueve de cada diez menores infractores atendidos en Madrid no vuelven a delinquir",
+      "shortSummary": "La Comunidad de Madrid atendió en 2025 a casi 3.000 menores que habían cometido alguna infracción, un 1,5 % menos que el año anterior. Según el balance de la agencia pública encargada de su reinserción, nueve de cada diez no reinciden tras pasar por sus programas educativos y de seguimiento.",
+      "longTitle": "Casi 3.000 menores infractores atendidos en Madrid: los datos que muestran que la reinserción funciona en la mayoría de los casos",
+      "longLead": "Cuando un adolescente comete un delito, el sistema judicial no responde igual que con un adulto. El último balance anual madrileño pone cifras a una red pública que busca frenar la reincidencia antes de cumplir los 18.",
+      "longParagraphs": [
+        "La Agencia para la Reeducación y Reinserción del Menor Infractor (ARRMI), un organismo que depende de la Consejería de Presidencia, Justicia y Administración Local de la Comunidad de Madrid, atendió durante 2025 —el último año con balance completo— a casi 3.000 menores. Esa cifra supone un ligero descenso del 1,5 % respecto a los registros de 2024.",
+        "<h4 class=\"article-subhead\">El dato clave: la reincidencia</h4>",
+        "Más allá del volumen total de expedientes, el indicador que destaca la agencia es la reincidencia: nueve de cada diez menores que pasan por estos servicios no vuelven a cometer delitos. Para los responsables de este sistema, la cifra avala un enfoque que combina la responsabilidad por el daño cometido con el acompañamiento educativo, psicológico y familiar.",
+        "<h4 class=\"article-subhead\">Cómo funciona la justicia juvenil</h4>",
+        "En España, los jóvenes de entre 14 y 17 años no entran en cárceles ordinarias de adultos ni son juzgados por los mismos tribunales. La ley prevé medidas adaptadas a su edad —desde trabajos en beneficio de la comunidad o libertad vigilada hasta el internamiento en centros especializados en los casos más graves— con el objetivo principal de corregir conductas a tiempo.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "Los debates sobre delincuencia juvenil suelen girar en torno a titulares llamativos, pero las estadísticas de seguimiento anual permiten ver el cuadro completo. Reducir ligeramente el número de menores atendidos y mantener una tasa de no reincidencia elevada resulta esencial para evitar que una infracción en la adolescencia se convierta en una trayectoria delictiva en la edad adulta."
+      ],
+      "beginnerBox": {
+        "title": "Cómo se juzga a un menor en España",
+        "text": "Por debajo de los 14 años no existe responsabilidad penal: actúan los servicios de protección de menores y la familia. Entre los 14 y los 17 años se aplica la Ley de Responsabilidad Penal de los Menores, que fija medidas educativas e incluso internamientos cerrados en casos graves, pero gestionados siempre por las comunidades autónomas en vez de por el sistema de prisiones de adultos."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Los datos del balance:</strong> casi 3.000 menores atendidos en 2025, un descenso del 1,5 % frente a 2024 y nueve de cada diez sin volver a delinquir tras su paso por los programas de la Comunidad de Madrid.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Madrid atendió a casi 3.000 menores infractores el año pasado",
+          "url": "https://www.abc.es/espana/madrid/nueve-diez-menores-infractores-atendidos-madrid-vuelven-20261228015016-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/menores-madrid-RPzdBBPBIpongR34JrRysdO-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid",
+      "chartId": "chartReincidenciaMadrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "Los vecinos de Carabanchel prueban la energía solar compartida: así despegan las comunidades energéticas en Madrid",
+      "shortSummary": "Tras ir rezagada respecto a otras regiones, Madrid empieza a estrenar proyectos de energía compartida. En Carabanchel, la comunidad energética Tercio y Terol está a punto de conectar su primera instalación de placas solares, un paso que abre el debate sobre cómo organizar y gestionar en común la electricidad limpia.",
+      "longTitle": "Placas solares sin tener un tejado propio: Carabanchel da el pistoletazo de salida a una nueva etapa energética en Madrid",
+      "longLead": "En una ciudad donde casi todo el mundo vive en pisos, compartir energía limpia parecía complicado. El proyecto vecinal de Tercio y Terol muestra que el verdadero reto ya no es técnico, sino de organización.",
+      "longParagraphs": [
+        "En España, regiones con mucho sol y tradición cooperativa llevan tiempo creando comunidades energéticas para producir y repartir su propia electricidad. Madrid, en cambio, había avanzado con bastante menos ritmo en este terreno. Ahora empieza a dar sus primeros pasos visibles en el barrio de Carabanchel.",
+        "<h4 class=\"article-subhead\">El estreno de Tercio y Terol</h4>",
+        "La comunidad energética Tercio y Terol está a punto de conectar su primera instalación fotovoltaica —es decir, paneles solares que convierten la luz del sol en electricidad—. Se trata de un hito para un modelo que permite que vecinos, comercios o entidades públicas de un mismo entorno consuman energía generada muy cerca de casa.",
+        "<h4 class=\"article-subhead\">Más gestión que tecnología</h4>",
+        "Como subraya el análisis publicado por *elDiario.es*, el cuello de botella de la transición energética en grandes ciudades ya no reside tanto en el precio o la calidad de las placas, que han mejorado enormemente en los últimos años, sino en la gestión pública y colectiva. Poner de acuerdo a decenas de usuarios, tramitar permisos, ceder cubiertas municipales y repartir lo que se produce exige reglas claras y agilidad administrativa.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "El éxito de proyectos piloto como el de Carabanchel puede servir de guía para otros distritos madrileños. Cuando la energía solar genera más electricidad de la que hace falta en las horas centrales del día —lo que se llama gestionar la abundancia—, la coordinación entre barrios y administraciones resulta clave para aprovecharla en facturas más bajas y menor dependencia de combustibles fósiles."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una comunidad energética (en dos frases)",
+        "text": "Es una agrupación legal de vecinos, pequeños comercios o un ayuntamiento que se juntan para instalar placas solares en un tejado cercano —por ejemplo, el de un colegio o un centro público— y repartirse la electricidad que generan. Así pueden beneficiarse de energía solar incluso quienes viven en un piso sin azotea propia."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Gestionar la abundancia: claves de las comunidades energéticas en Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/gestionar-abundancia-claves-comunidades-energeticas-madrid_1_13757840.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/38646785-a973-4e37-b758-5a0099bc0f75_16-9-discover-aspect-ratio_default_0_x1340y749.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Adiós a 16 años de provisionalidad en la plaza de las Cortes: más verde, nuevos bancos y la firma de Cervantes",
+      "shortSummary": "El Ayuntamiento de Madrid termina la reforma de la plaza de las Cortes, junto al Congreso de los Diputados, tras una inversión de 348.000 euros. La obra pone fin a una solución provisional que llevaba 16 años abierta e incorpora nuevos bancos, más vegetación, mejoras de accesibilidad y un guiño literario con la firma de Miguel de Cervantes.",
+      "longTitle": "Una plaza emblemática estrena cara tras 16 años esperando: así queda la renovación junto al Congreso",
+      "longLead": "Entre el bullicio del paseo del Prado y el ir y venir frente a los leones del Congreso, la plaza de las Cortes llevaba más de una década y media en situación provisional. Las máquinas ya se han retirado.",
+      "longParagraphs": [
+        "El Ayuntamiento de Madrid ha concluido las obras de remodelación de la plaza de las Cortes, un enclave muy transitado del centro de la capital situado frente al Congreso de los Diputados. La actuación ha supuesto una inversión municipal de 348.000 euros y cierra un capítulo de provisionalidad que se arrastraba desde hacía 16 años.",
+        "<h4 class=\"article-subhead\">Qué ha cambiado para el paseante</h4>",
+        "La reforma se ha diseñado con cuatro objetivos concretos: mejorar la imagen de la plaza, facilitar la accesibilidad para personas con movilidad reducida o carritos, reforzar la seguridad peatonal y convertir el espacio en un lugar más agradable para detenerse un rato y descansar.",
+        "Para conseguirlo, se han instalado nuevos bancos y se ha ampliado la presencia de vegetación, buscando suavizar el duro aspecto de piedra y tráfico que suele dominar el centro urbano. El conjunto añade además un detalle simbólico vinculado a la historia literaria de la zona: la firma de Miguel de Cervantes, cuya estatua preside precisamente la plaza.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "Aunque no es una gran obra de infraestructura como un túnel o una línea de metro, las pequeñas reformas de plazas y aceras son las que más nota quien camina cada día por la ciudad. Recuperar el carácter definitivo de uno de los escaparates institucionales y turísticos de Madrid pone al día un espacio que llevaba demasiado tiempo pendiente de remate."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Madrid renueva la plaza de las Cortes",
+          "url": "https://www.abc.es/espana/madrid/madrid-renueva-plaza-cortes-nuevos-bancos-vegetacion-20261227173839-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/7.-Vista-de-la-nueva-plaza-de-Las-Cortes-1500x1000-RAPQGSR0hgmbXyJAFcgxjDM-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El hombre que diseñó la cara de España: Madrid dedica una gran exposición a Cruz Novillo en CentroCentro",
+      "shortSummary": "Seguramente has visto su trabajo cientos de veces sin saber su nombre. CentroCentro acoge una exposición antológica de José María Cruz Novillo, el artista y diseñador gráfico que creó la imagen visual de numerosas instituciones oficiales y empresas privadas españolas, con una obra que mezcla rigor geométrico e humor.",
+      "longTitle": "De los buzones a los billetes: un recorrido por la obra de Cruz Novillo, el genio silencioso del diseño español",
+      "longLead": "Hay artistas que exponen en museos y artistas cuyos dibujos entran cada día en tu bolsillo o en tu calle. CentroCentro reúne en Madrid el legado de un creador indispensable para entender cómo nos vemos los españoles.",
+      "longParagraphs": [
+        "El espacio cultural CentroCentro, situado en la plaza de Cibeles, acoge una muestra antológica dedicada a Cruz Novillo. La palabra *antológica* significa que la exposición no enseña una sola etapa, sino un repaso amplio a lo largo de décadas para entender toda la trayectoria de un autor.",
+        "<h4 class=\"article-subhead\">Quién está detrás de los logos que todos reconocemos</h4>",
+        "José María Cruz Novillo es uno de los pioneros del diseño gráfico en España. Durante décadas dio forma a la identidad visual —los logotipos, símbolos y emblemas— de multitud de instituciones públicas y compañías privadas del país. Desde la cornamusa estilizada de Correos hasta la bandera y el escudo de la Comunidad de Madrid, pasando por varios de los últimos billetes de peseta, su firma está incrustada en la memoria visual cotidiana.",
+        "<h4 class=\"article-subhead\">Más allá del encargo institucional</h4>",
+        "El repaso que plantea CentroCentro muestra además una faceta menos conocida para el gran público: más allá de las líneas limpias que exigen las marcas y los organismos oficiales, su producción artística abarca escultura, experimentación geométrica y juegos conceptuales. Como resume *El Mundo*, la exposición subraya el lado «insensato, incontrolable, caprichoso y con humor» de un creador que nunca se conformó con una sola etiqueta.",
+        "<h4 class=\"article-subhead\">Por qué merece una visita</h4>",
+        "Acercarse a la obra de Cruz Novillo ayuda a mirar la ciudad con otros ojos: enseña por qué un buen símbolo funciona durante medio siglo sin pasar de moda y cómo el diseño gráfico moderno también forma parte de la historia cultural de un país."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "José María Cruz Novillo",
+          "role": "Diseñador gráfico y escultor",
+          "desc": "Nacido en Cuenca en 1936, es una figura clave del diseño contemporáneo en España. Es el protagonista de la exposición antológica que acoge CentroCentro en Madrid.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Cruz_Novillo"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — El artista que diseñó España: antológica de Cruz Novillo en CentroCentro",
+          "url": "https://www.elmundo.es/madrid/2026/12/28/6b2a76b8e4d4d86f138b4598.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979454593980.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Lunes nuboso y muy frío a primera hora en Madrid: de 2 °C al amanecer a 14 °C al mediodía",
+      "shortSummary": "Madrid arranca la semana con cielo nuboso, ambiente frío a primera hora (2 °C, con sensación térmica de 0 °C) y una tarde más llevadera que alcanzará los 14 °C. No se esperan lluvias ni viento fuerte, y la AEMET mantiene el aviso en nivel verde. Para Nochevieja y Año Nuevo llegarán máximas más cortas.",
+      "longTitle": "El tiempo en Madrid: arranque frío sin lluvia y bajón de las máximas para despedir el año",
+      "longLead": "Mañana de bufanda obligatoria, tarde suave y paraguas guardado en casa, al menos durante los primeros compases de esta última semana de 2026.",
+      "longParagraphs": [
+        "Hoy lunes 28 de diciembre el cielo se presenta nuboso en Madrid, con una temperatura actual de 2 °C y una sensación térmica de 0 °C. A lo largo del día el mercurio subirá hasta una máxima de 14 °C, con viento casi inapreciable (3 km/h), 0 mm de lluvia prevista y ninguna alerta meteorológica activa (AEMET: nivel verde).",
+        "De cara a los próximos días, el martes 29 llegará con brumas o niebla y hasta 15 °C de máxima (mínima de 2 °C, sin lluvia). A partir del miércoles 30 se notará el descenso térmico: 11 °C de máxima y solo 1 °C de mínima (10 % de probabilidad de lluvia). Nochevieja (jueves 31) y Año Nuevo (viernes 1) estarán marcados por los cielos nubosos y máximas frías de 9 °C (mínimas de 3 a 4 °C). Para el fin de semana aumenta algo la opción de chubascos (28 % el sábado y 33 % el domingo, cuando la máxima podría repuntar hasta los 16 °C)."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "2°C",
+        "nowIcon": "☁️",
+        "nowCondition": "Nuboso",
+        "feelsLike": "0°C",
+        "maxTemp": "14°C",
+        "minTemp": "2°C",
+        "rain": "0 mm",
+        "wind": "3 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Mar 29",
+            "icon": "🌫️",
+            "max": "15°",
+            "min": "2°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mié 30",
+            "icon": "🌦️",
+            "max": "11°",
+            "min": "1°",
+            "rain": "10%"
+          },
+          {
+            "day": "Jue 31",
+            "icon": "☁️",
+            "max": "9°",
+            "min": "4°",
+            "rain": "14%"
+          },
+          {
+            "day": "Vie 1",
+            "icon": "☁️",
+            "max": "9°",
+            "min": "3°",
+            "rain": "6%"
+          },
+          {
+            "day": "Sáb 2",
+            "icon": "☁️",
+            "max": "10°",
+            "min": "4°",
+            "rain": "28%"
+          },
+          {
+            "day": "Dom 3",
+            "icon": "🌦️",
+            "max": "16°",
+            "min": "6°",
+            "rain": "33%"
+          }
+        ]
+      },
+      "chartId": "chartTiempoMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Más especialización, pero más kilómetros: el primer año de los juzgados de violencia machista centralizados en Galicia",
+      "shortSummary": "Galicia cumple un año desde que comenzó a concentrar los casos de violencia machista en juzgados comarcales especializados. Mientras varias magistradas defienden el modelo y se prepara su llegada a Pontevedra —con propuestas para Vigo y Lugo—, otras voces alertan de que alejar los tribunales perjudica a las víctimas, agravado por fallos de accesibilidad como el denunciado por una mujer sorda.",
+      "longTitle": "Un año de juzgados centralizados para la violencia machista en Galicia: el delicado equilibrio entre especializar la justicia y no alejarla de las víctimas",
+      "longLead": "El plan para concentrar los procesos por violencia de género en sedes más preparadas cumple doce meses con un intenso debate abierto en toda la comunidad. Lo que gana en especialización jurídica amenaza, según las críticas, con convertirse en una barrera física y emocional para quienes denuncian.",
+      "longParagraphs": [
+        "Hace un año, Galicia dio un paso importante en la organización de sus tribunales al apostar por la comarcalización —es decir, agrupar en una sola sede judicial los casos de varios municipios vecinos— para tratar la violencia sobre la mujer. El objetivo oficial era claro: que estas denuncias llegasen siempre a jueces y equipos con formación específica en la materia.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Antes de este cambio, una mujer que denunciaba violencia machista en un pueblo pequeño solía ser atendida en el juzgado más cercano de su partido judicial, un tribunal que lleva de todo —desde disputas vecinales hasta robos— y no siempre cuenta con recursos exclusivos. Con la centralización, esos expedientes se trasladan a juzgados especializados de cabecera, lo que obliga a algunas víctimas a desplazarse más lejos de su entorno.",
+        "El balance tras este primer año divide opiniones. Magistradas de Ourense y de Santiago valoran positivamente la medida por el refuerzo técnico que supone en la instrucción y en el seguimiento de los casos. En la misma línea, la centralización tiene previsto extenderse a los juzgados de Pontevedra y ya está sobre la mesa proponer el mismo paso para Vigo y Lugo.",
+        "Sin embargo, no todo son elogios. Quienes cuestionan el modelo advierten de que alejar el juzgado de la vida cotidiana de las afectadas puede desincentivar denuncias o silenciar a las víctimas, especialmente en una comunidad con población muy dispersa y comunicaciones complicadas en el ámbito rural. A esta distancia geográfica se suman otras barreras prácticas que siguen sin resolverse: una mujer sorda denunció la falta de intérpretes presenciales de lengua de signos durante un proceso de violencia machista y aseguró que se llegó a presionar a sus hijos menores para que le tradujesen. «Me he sentido doblemente abandonada: por ser una mujer sorda y por ser extranjera», lamentó.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "La ampliación prevista hacia Pontevedra, y el estudio sobre Vigo y Lugo, determinará si Galicia consolida este mapa judicial. El reto inmediato para la administración pasa por demostrar que la mayor especialización en los despachos no deja desprotegidas a las denunciantes por culpa de los kilómetros o de la falta de medios básicos como los intérpretes físicos."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la comarcalización judicial",
+        "text": "Es una fórmula por la que varios pueblos dejan de tramitar un tipo concreto de asunto en su juzgado local y pasan a hacerlo en un tribunal central de la comarca o ciudad más grande. La idea es parecida a la sanidad: un médico de cabecera atiende problemas generales cerca de casa, pero para asuntos complejos te derivan a un hospital especializado, aunque esté más lejos. El debate surge cuando la distancia dificulta pedir ayuda."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Los frentes abiertos del mapa judicial gallego:</strong> el modelo ya se evalúa en Ourense y Santiago, tiene prevista su llegada a Pontevedra y se debate como propuesta para las áreas de Vigo y Lugo.</p><p><strong>Un derecho básico en el proceso:</strong> en España, la ley reconoce el derecho de las víctimas con discapacidad auditiva o que no dominan el idioma a contar con interpretación adecuada para declarar sin depender de familiares ni de menores de edad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — La centralización de casos machistas llegará a Pontevedra y se propone para Vigo y Lugo",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/26/ano-centralizacion-casos-machistas-pulso-especializacion-distancia/00031798311151401895192.htm"
+        },
+        {
+          "name": "La Voz de Galicia — Un año de comarcalización: cuando alejar la Justicia silencia a las víctimas",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/26/ano-comarcalizacion-alejar-justicia-silencia-victimas/00031798311658615968387.htm"
+        },
+        {
+          "name": "La Voz de Galicia — Una mujer sorda denuncia la ausencia de intérpretes físicos en un proceso de violencia machista",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/26/mujer-sorda-denuncia-ausencia-interpretes-fisicos-proceso-violencia-machista/00031798311840352570127.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/HeUMxtOsyDDurYyJTwRhKekXjrg=/768x/2026/12/26/00121798311482844130143/Foto/i_20261226_165803000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Detenida la mujer del guardia civil apuñalado en Poio tras una huida dramática hasta el puente de A Barca",
+      "shortSummary": "Las fuerzas de seguridad han arrestado a la esposa del guardia civil que sufrió un apuñalamiento en el municipio pontevedrés de Poio. Pese a sus heridas, el agente logró llegar hasta el puente de A Barca, donde una patrulla lo encontró inconsciente; sigue ingresado en el hospital Montecelo, aunque estabilizado y fuera de peligro.",
+      "longTitle": "La Policía detiene a la mujer del guardia civil apuñalado en Poio mientras el agente se recupera en el hospital",
+      "longLead": "El herido consiguió desplazarse por sus propios medios hasta las inmediaciones del puente de A Barca, en el límite entre Poio y Pontevedra, antes de desplomarse. Su estado ha evolucionado favorablemente y los médicos confirman que su vida no corre peligro.",
+      "longParagraphs": [
+        "La investigación abierta tras el apuñalamiento de un guardia civil en la localidad pontevedresa de Poio ha dado un giro decisivo con la detención de la mujer del agente. El arresto se produjo después de que los efectivos policiales reconstruyeran el recorrido que siguió el herido para intentar pedir auxilio.",
+        "<h4 class=\"article-subhead\">Cómo se produjo el hallazgo</h4>",
+        "Tras resultar apuñalado en Poio, el agente consiguió avanzar herido hasta el entorno del puente de A Barca —un viaducto clave que separa este municipio de la ciudad de Pontevedra—. Allí fue localizado ya inconsciente por una patrulla de la Policía Nacional, que dio la voz de alarma para su inmediata asistencia sanitaria.",
+        "Los servicios médicos trasladaron al guardia civil al hospital Montecelo, el centro hospitalario de referencia en la capital pontevedresa. Según la última información disponible, el agente permanece ingresado, pero estabilizado y fuera de peligro.",
+        "<h4 class=\"article-subhead\">Qué viene ahora en la investigación</h4>",
+        "Con la mujer detenida, el caso entra en fase de diligencias —es decir, la recogida de declaraciones, pruebas e informes médicos que permiten esclarecer exactamente qué ocurrió y en qué circunstancias—. Una vez concluidos los primeros trámites policiales, la detenida pasará a disposición judicial, momento en el que un juez decidirá si ingresa en prisión provisional o queda en libertad con medidas cautelares mientras avanza la causa."
+      ],
+      "beginnerBox": {
+        "title": "Qué significa «pasar a disposición judicial»",
+        "text": "Cuando la Policía detiene a una persona en España, no puede retenerla indefinidamente: por regla general tiene un máximo de 72 horas para llevarla ante un juez. Ese paso se llama «pasar a disposición judicial», y es el magistrado quien escucha los hechos y decide si la persona sigue detenida en prisión preventiva o sale libre a la espera de juicio."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Detenida la mujer del guardia civil apuñalado en Poio",
+          "url": "https://www.atlantico.net/pontevedra/detenida-mujer-guardia-civil-apunalado-poio_1_20261227-4544442.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/78dd62fa-92dc-417f-a703-4fb52ba63814_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Cerco a la venta de droga a pequeña escala en O Barbanza: 17 puntos desactivados en un solo año",
+      "shortSummary": "Las operaciones contra el menudeo —la venta de droga en pequeñas dosis cerca del consumidor— han permitido desmantelar 17 focos repartidos por la comarca coruñesa de O Barbanza durante 2026. Pese al golpe acumulado en el año, las fuentes vinculadas a esta lucha advierten de la dificultad de erradicar el problema: «Mientras haya demanda, siempre va a haber oferta».",
+      "longTitle": "Diecisiete puntos de venta de droga desactivados en O Barbanza en 2026: por qué el menudeo vuelve a brotar cuando no cae el consumo",
+      "longLead": "La presión policial sostenida durante los últimos doce meses cierra el año con diecisiete focos de tráfico al por menor neutralizados en la comarca. El balance refleja tanto la intensidad de las intervenciones como el desgaste constante de combatir una red que se recompone con rapidez.",
+      "longParagraphs": [
+        "La comarca de O Barbanza —donde se encuentran municipios como Boiro, Ribeira, Rianxo o A Pobra do Caramiñal— despide 2026 con un balance significativo en la lucha contra la droga de proximidad. A lo largo del año, las actuaciones contra el menudeo permitieron desactivar un total de 17 focos de venta repartidos por la zona.",
+        "<h4 class=\"article-subhead\">Más allá del gran alijo en alta mar</h4>",
+        "Cuando se habla de narcotráfico en Galicia suelen venir a la cabeza lanchas rápidas y grandes cargamentos procedentes de ultramar. Sin embargo, el día a día de muchos barrios y pueblos gira en torno al menudeo: el último eslabón de la cadena, en el que pequeños vendedores suministran dosis sueltas directamente a los consumidores finales, a menudo desde pisos, garajes o rincones concretos de la vía pública.",
+        "Desactivar uno de estos puntos suele requerir vigilancias pacientes para demostrar que no se trata solo de tenencia para consumo propio, sino de compraventa habitual. Cada cierre reduce el trasiego en la zona afectada y alivia la sensación de inseguridad de los vecinos.",
+        "<h4 class=\"article-subhead\">El problema de fondo que resumen en una frase</h4>",
+        "Pese al esfuerzo que supone desmantelar diecisiete puntos en un mismo año, quienes siguen de cerca este fenómeno mantienen una visión realista. «Mientras haya demanda, siempre va a haber oferta», señalan en el balance publicado por la prensa gallega. Dicho de forma llana: cuando cae un vendedor, si sigue habiendo compradores dispuestos a pagar en la comarca, otro suele ocupar su lugar en poco tiempo, por lo que la respuesta policial debe ir siempre acompañada de prevención y atención a las adicciones."
+      ],
+      "beginnerBox": {
+        "title": "Qué diferencia al «menudeo» del gran narcotráfico",
+        "text": "El gran narcotráfico mueve cientos o miles de kilos de droga entre países o continentes. El menudeo es el escalón final de esa pirámide: la venta de pequeñas cantidades directamente a quienes las consumen. Aunque cada operación es más reducida en tamaño, es la que más afecta al día a día de un municipio porque genera movimiento constante en calles y edificios."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Desactivados 17 focos de venta de droga en Barbanza en 2026",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRi1KMzFmYTl6OWVmeDlXNXptWW1QVW1hVENYMWUxMlVvQTg3aU8wbVlJRE9FSElWR2xJZlYxbnFjdGxpbTd5cUswZmlTbE4zaXFSb3c0MnhVa25xYlR2Tm5RTklXSFRvQ2FqdDFBUWhyX05NbDhiV040ZEI2WkJfZlhLMk9xdFlsY3otMlVMNDhyMS1zRUFfaGlqNV9HaEM1MFozM0w5cDMwTmZKS1IyUHlsWGJ5MXhfZHI5M0JucTc4ZTk4cHJ6NXNUdXlqZ29IUE9YXzFIQWpGSHM1Rmt4cmFZSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "La avena negra gallega que viajó en barcos vikingos: la historia del antiguo cereal que vuelve a la vida",
+      "shortSummary": "Una investigación realizada en Galicia para recuperar la «avea moura» —la avena negra tradicional— ha reconstruido el sorprendente pasado de este grano: nació en tierras gallegas y los vikingos lo llevaron consigo por Europa. El estudio pone en valor un alimento saludable que durante siglos estuvo a punto de caer en el olvido.",
+      "longTitle": "Avea moura: el cereal nacido en Galicia que los vikingos extendieron por Europa y que hoy la ciencia busca rescatar",
+      "longLead": "Detrás de una humilde semilla de tono oscuro se esconde una ruta comercial y cultural de siglos. Un trabajo de investigación centrado en revitalizar cultivos tradicionales gallegos saca a la luz el papel que jugó esta avena en la mesa europea.",
+      "longParagraphs": [
+        "No todas las grandes historias gallegas están escritas en piedra ni guardadas en un archivo medieval: algunas llevan siglos escondidas en la tierra. Un equipo de investigación en Galicia dedicado a revitalizar cultivos tradicionales acaba de reconstruir la trayectoria de la «avea moura» —término gallego para referirse a una variedad de avena negra—, un cereal con raíces locales que terminó cruzando mares.",
+        "<h4 class=\"article-subhead\">De las fincas gallegas a las rutas del norte</h4>",
+        "Según el trabajo divulgado, este grano tuvo su origen en Galicia antes de expandirse por el continente europeo de la mano de los vikingos. En la época en la que estos navegantes escandinavos recorrían las costas atlánticas, los cereales resistentes eran un tesoro estratégico: aguantaban largos viajes en barco, crecían en suelos difíciles y aportaban energía duradera para soportar el frío.",
+        "Durante mucho tiempo, la agricultura moderna fue apartando estas variedades tradicionales —lo que los expertos llaman cultivos autóctonos— para sustituirlas por especies industriales más homogéneas y fáciles de estandarizar. Así, un grano que había sobrevivido durante generaciones quedó relegado a un segundo plano.",
+        "<h4 class=\"article-subhead\">Por qué vuelve a interesar ahora</h4>",
+        "El rescate de la «avea moura» no es solo una curiosidad histórica para amantes de los mapas antiguos. Los investigadores destacan también su valor como alimento saludable, además de su interés para la agricultura actual. Recuperar variedades antiguas permite mantener una despensa más diversa y contar con plantas adaptadas de forma natural al clima atlántico de Galicia."
+      ],
+      "beginnerBox": {
+        "title": "Por qué la ciencia se empeña en recuperar semillas antiguas",
+        "text": "Durante décadas, el campo apostó por unas pocas variedades de cereal muy productivas. El riesgo de depender siempre de la misma planta es que, si llega una plaga o cambia el clima, la cosecha entera se resiente. Recuperar variedades antiguas locales funciona como un seguro de vida para la alimentación y añade opciones más nutritivas."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Avea Moura, el cereal de origen gallego que los vikingos llevaron por Europa",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/agricultura/2026/12/27/avea-moura-cereal-origen-gallego-vikingos-llevaron-europa/00031798388351834590632.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/A_SRVxhawToo7NoYkF6kJAnw56A=/768x/2026/12/27/00121798372861502356162/Foto/a_20260925_122511000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "Caballos salvajes con GPS en la isla de Sálvora para salvar la vegetación del parque natural",
+      "shortSummary": "Cinco caballos salvajes de raza autóctona que habitan en la isla de Sálvora, en plena ría de Arousa, llevan emisores GPS. Con estos dispositivos se siguen sus desplazamientos, rutinas y hábitos de alimentación para compatibilizar la vida de la manada con la conservación de la flora protegida de este espacio gallego.",
+      "longTitle": "Un mapa invisible en la isla de Sálvora: cinco caballos salvajes portan GPS para proteger la flora del parque",
+      "longLead": "Observar por dónde caminan, dónde descansan y qué plantas comen se ha convertido en una herramienta clave de conservación en una de las islas más singulares de Galicia. La tecnología ayuda a cuidar tanto a los animales como al paisaje que comparten.",
+      "longParagraphs": [
+        "En la isla de Sálvora —situada en la entrada de la ría de Arousa, frente a la comarca de O Barbanza, e integrada en el Parque Nacional de las Illas Atlánticas— la convivencia entre fauna y flora se sigue ahora al detalle desde el satélite. Cinco de sus caballos salvajes, pertenecientes a una raza autóctona gallega, portan emisores GPS que registran sus movimientos.",
+        "<h4 class=\"article-subhead\">Qué busca saber este seguimiento</h4>",
+        "Los dispositivos permiten trazar sin molestar a los animales cuáles son sus hábitos diarios, por qué zonas de la isla prefieren moverse y cómo se alimentan a lo largo del año. Al contar con datos precisos sobre su comportamiento, los gestores del parque pueden comprobar sobre qué praderas o matorrales ejercen mayor presión y en qué época del año.",
+        "<h4 class=\"article-subhead\">Por qué un animal puede ayudar o dañar a la flora</h4>",
+        "En un ecosistema aislado como una isla pequeña, el equilibrio es delicado. Los caballos ayudan a limpiar maleza y mantener abiertos ciertos espacios, evitando que el monte se cierre por completo y reduciendo el riesgo de incendios. Pero si se concentran demasiado en zonas donde crecen especies vegetales raras o protegidas, pueden perjudicarlas. El GPS ofrece una fotografía realista para proteger ambos patrimonios a la vez sin recurrir a medidas drásticas."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funciona el seguimiento por GPS en fauna salvaje",
+        "text": "Son pequeños transmisores colocados normalmente en un collar resistente que envían coordenadas periódicas gracias a los satélites. En vez de seguir a los animales a pie —lo que los asustaría y alteraría su conducta—, los biólogos ven sus rutas en un ordenador y entienden mejor cómo utilizan el territorio."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Dónde está Sálvora:</strong> es una isla prácticamente virgen en el límite sur de la provincia de A Coruña, frente al municipio de Ribeira, y forma parte del Parque Nacional Marítimo-Terrestre de las Illas Atlánticas de Galicia.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Los caballos salvajes de Sálvora, controlados por GPS para proteger la flora",
+          "url": "https://www.lavozdegalicia.es/noticia/barbanza/2026/12/28/caballos-salvajes-salvora-controlados-gps-proteger-flora-parque/0003_202612B28C2993.htm"
+        }
+      ]
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Un incendio de madrugada devora la casa de una familia de seis miembros en Sandiás (Ourense)",
+      "shortSummary": "Las llamas destruyeron por completo una vivienda de dos plantas en la aldea ourensana de Piñeira de Arcos, en Sandiás, donde vivía una familia de seis personas. Los bomberos de Xinzo y Verín lograron frenar la propagación hacia las casas vecinas, aunque un bar cercano también sufrió daños por el fuego.",
+      "longTitle": "«Extinguimos como pudimos, mientras iba cayendo»: un incendio deja inhabitable la vivienda de seis vecinos en Sandiás",
+      "longLead": "El fuego se desató de madrugada y avanzó con gran rapidez debido a la estructura de madera del inmueble. La intervención de los bomberos evitó una catástrofe mayor en el núcleo rural de Piñeira de Arcos.",
+      "longParagraphs": [
+        "Una familia de seis miembros se ha quedado sin hogar tras el incendio declarado de madrugada en una vivienda de la calle Mouturelos, en la localidad ourensana de Piñeira de Arcos (municipio de Sandiás). Las dos plantas de la casa acabaron completamente calcinadas y el inmueble ha quedado inhabitable.",
+        "<h4 class=\"article-subhead\">Una lucha complicada contra la madera</h4>",
+        "Hasta el lugar acudieron los bomberos de los parques de Xinzo y Verín. Al tratarse de una construcción tradicional con estructura de madera, las llamas se propagaron muy rápido y acabaron debilitando el edificio hasta impedir que pudiese salvarse. «Extinguimos como pudimos, mientras iba cayendo», resumieron desde el operativo sobre la dureza de la intervención.",
+        "La prioridad de los equipos de emergencia fue contener el avance del fuego para que no saltase al resto del vecindario. Gracias a esa labor de perímetro, las llamas no alcanzaron otras viviendas colindantes, aunque un bar situado en las inmediaciones sí registró daños como consecuencia del incendio.",
+        "<h4 class=\"article-subhead\">El golpe de los incendios domésticos en el rural</h4>",
+        "En invierno, cuando aumenta el uso de sistemas de calefacción en casas antiguas con vigas y suelos de madera, los fuegos declarados de noche suponen un riesgo añadido para los pueblos pequeños. Más allá de la pérdida material total de una vivienda, el suceso obliga ahora a la familia afectada a reorganizar su día a día fuera de la casa que habitaban."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — Una familia de seis miembros pierde su casa en un incendio en Sandiás",
+          "url": "https://www.laregion.es/sandias/incendio-calcina-completo-vivienda-sandias_1_20261227-4544205.html"
+        },
+        {
+          "name": "La Región — Un incendio en Sandiás deja un hogar inhabitable",
+          "url": "https://www.laregion.es/sandias/incendio-sandias-familia-sin-hogar-extinguimos-ia-caendo_1_20261227-4544327.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/be4fe641-90f2-46d8-8914-594ce09ff627_facebook-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "ori-7",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Choque político en Boiro por multas de 200 euros en plena Navidad: UCIN arremete contra el alcalde",
+      "shortSummary": "La formación política UCIN ha abierto una polémica local en Boiro al denunciar públicamente la imposición de sanciones de 200 euros durante las fiestas navideñas, que describió irónicamente como un «extraño regalo navideño» del alcalde. Los datos difundidos no detallan aún el motivo exacto de esas multas ni la versión del gobierno municipal.",
+      "longTitle": "Tensión municipal en Boiro: UCIN critica multas de 200 euros en Navidad y reprocha que «Papá Noel llegó cargado»",
+      "longLead": "Las fiestas navideñas también traen debate político a pie de calle en Boiro. El partido UCIN ha cargado contra el regidor local por unas sanciones de 200 euros impuestas durante estos días.",
+      "longParagraphs": [
+        "La actualidad municipal de Boiro suma un nuevo frente de crítica política en plenas fechas navideñas. La agrupación UCIN (siglas de Unión de Ciudadanos Independientes) ha reprochado públicamente al alcalde del municipio la imposición de multas de 200 euros coincidiendo con la Navidad.",
+        "<h4 class=\"article-subhead\">Qué ha dicho la oposición</h4>",
+        "En un mensaje con tono irónico difundido en la prensa comarcal, UCIN calificó la situación como un «extraño regalo navideño del alcalde de Boiro» y añadió que «Papá Noel llegó cargado de multas de 200 euros». La queja pone el foco en el impacto que unas sanciones de esa cuantía tienen sobre el bolsillo de vecinos y visitantes en unos días marcados por el gasto familiar.",
+        "<h4 class=\"article-subhead\">Lo que queda por aclarar</h4>",
+        "Con la información publicada hasta este momento, no se ha concretado qué infracciones concretas motivaron esas multas de 200 euros —las sanciones municipales de esa cifra suelen estar vinculadas habitualmente a ordenanzas locales o normas de tráfico, pero la nota recogida no precisa el motivo— ni tampoco figura la respuesta del equipo de gobierno boirense ante el reproche de UCIN.",
+        "En municipios medianos como Boiro, las críticas sobre la actividad sancionadora suelen reactivarse en fechas señaladas, cuando el aumento de desplazamientos y compras choca con el cumplimiento de las normas municipales y alimenta el pulso político entre gobierno y oposición."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funcionan las multas municipales",
+        "text": "Un ayuntamiento tiene capacidad para imponer sanciones cuando se incumplen las normas de tráfico urbano o sus propias ordenanzas locales (por ejemplo, limpieza, horarios o convivencia). No suele ser una decisión personal del alcalde multa a multa, aunque políticamente la oposición le atribuye la responsabilidad por el criterio o el celo que se ordena aplicar en la calle."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "21Noticias — UCIN critica las multas de 200 euros en Boiro en Navidad",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlpfczgyZUx1dzJ1XzFRNU1Ca1hNMEtSeDVsWmpjUmZScTI1ZFdVMDhZb0wzLVBpVXpncndTOWpDTmh6alN2TVloak9oT1NTdGZkanNReklKSmZBTEROVmlTYmNaRUUxTUp2ajY0VG1NUlNPamt3WnB5Z0VVVWowbTBrdXNtajhxa00xVklQTXFqZlEwZl8ycm9QY1M5LTZDLUdWOWhhb0NqM2FCcmgyWXcweWUzOEFHTGdGSDd0S0FvZVlnT29LTFdpZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Rey abre consultas para la investidura con el plantón de cuatro partidos y Feijóo sin pacto cerrado",
+      "shortSummary": "Felipe VI arranca su undécima ronda con los grupos del Congreso para proponer un candidato a presidente del Gobierno. Salvo sorpresa, designará a Alberto Núñez Feijóo, que aún negocia con Vox mientras los partidos nacionalistas e independentistas repiten su habitual negativa a acudir a La Zarzuela.",
+      "longTitle": "Comienza la ronda del Rey en La Zarzuela: el camino hacia la investidura arranca entre tensiones y ausencias",
+      "longLead": "Felipe VI recibe a las formaciones con representación parlamentaria en un ritual constitucional imprescindible para designar al candidato a la presidencia del Gobierno tras los comicios generales.",
+      "longParagraphs": [
+        "Las puertas del Palacio de La Zarzuela vuelven a abrirse este lunes para una ronda de consultas decisiva tras la constitución de las nuevas Cortes Generales. El Monarca escuchará a los portavoces de menor a mayor representación para comprobar los apoyos con los que cuenta cada bloque antes de encargar formalmente a Alberto Núñez Feijóo que intente su investidura.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>El proceso arranca tras las elecciones generales del pasado 29 de noviembre, que dejaron un Congreso de los Diputados liderado numéricamente por el bloque conservador, pero sin mayorías absolutas en solitario. Según el artículo 99 de la Constitución española, el Rey debe reunirse con los representantes políticos para proponer un candidato que se someterá a votación en el hemiciclo. Feijóo aspira a ser ese candidato, pero todavía perfila con Vox el alcance de su alianza.",
+        "<h4 class=\"article-subhead\">El pulso por los desplantes a la Corona</h4>Como viene ocurriendo en las últimas legislaturas, cuatro formaciones con escaños propios (ERC, EH Bildu, Junts y BNG) han rechazado sentarse ante el Rey al no reconocer la institución monárquica. El líder del Partido Popular ha calificado este plantón de «mala educación» y falta de épica institucional, mientras desde el PSOE le han reprochado que utilice la cortesía como arma retórica en lugar de clarificar las concesiones que exigirá Vox para dar el sí en la votación.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Una vez completadas las entrevistas, previsiblemente entre hoy y mañana, Felipe VI comunicará su decisión a la presidenta del Congreso, Cayetana Álvarez de Toledo. Con ese encargo oficial, el candidato dispondrá de margen para fijar la fecha del debate de investidura, donde necesitará mayoría absoluta (176 votos) en primera votación o mayoría simple a las 48 horas."
+      ],
+      "beginnerBox": {
+        "title": "Cultura cívica: la ronda de consultas del artículo 99",
+        "text": "La Constitución española establece que el Rey no elige a dedo a quien gobierna: se reúne con los portavoces de los partidos para tantear quién tiene más opciones de sumar una mayoría en el Congreso. Solo tras escucharles firma la propuesta formal del candidato, que luego debe ganar la votación parlamentaria por sus propios medios."
+      },
+      "whoIsWho": [
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Presidenta del Congreso de los Diputados",
+          "desc": "Elegida al frente de la Mesa de la Cámara Baja para la XVI Legislatura, será quien reciba de Felipe VI el nombre oficial del candidato designado a la investidura.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+        }
+      ],
+      "moreContext": "<p><strong>El calendario institucional:</strong> Tras la designación, la Presidencia del Congreso consensúa con el candidato la fecha del pleno de investidura. Si en la primera votación no se alcanzan 176 diputados, se celebra una segunda a las 48 horas en la que bastan más votos a favor que en contra.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Felipe VI inicia su undécima ronda de consultas",
+          "url": "https://www.abc.es/espana/felipe-inicia-undecima-ronda-consultas-encarrilar-investidura-20261227023233-nt.html"
+        },
+        {
+          "name": "elDiario.es — Feijóo cuestiona las ausencias en Zarzuela",
+          "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html"
+        },
+        {
+          "name": "El Mundo — Feijóo pide reconsiderar el plantón al Rey",
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/rey-feijoo-Rw3gFVQo76vPc3TOOn8hdPO-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La Policía rastrea en Valencia una red europea vinculada a la financiación encubierta de Hamás",
+      "shortSummary": "Una investigación policial abierta en Valencia sitúa a España dentro del circuito europeo de organizaciones que desvían fondos a través de plataformas islámicas. Los agentes investigan si estructuras ligadas a los Hermanos Musulmanes sirvieron para canalizar dinero hacia Hamás eludiendo los controles bancarios.",
+      "longTitle": "Golpe policial en Valencia al entramado financiero que desviaba fondos a milicias de Oriente Medio",
+      "longLead": "Los agentes siguen la pista de un entramado societario y de donaciones que se ramificaba por ocho países de la Unión Europea para enviar remesas a organizaciones armadas.",
+      "longParagraphs": [
+        "La Comisaría General de Información de la Policía Nacional y la Audiencia Nacional mantienen bajo la lupa una compleja trama de financiación irregular detectada en la Comunidad Valenciana. El operativo trata de determinar cómo entidades benéficas y sociedades instrumentales sirvieron para mover capitales opacos en favor de Hamás.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>Las pesquisas forman parte de una coordinación europea en la que participan Reino Unido, Francia, Alemania y los Países Bajos. El foco está puesto en personas y fundaciones próximas a la corriente de los Hermanos Musulmanes —un histórico movimiento islamista político de origen egipcio con ramas legales y clandestinas— que presuntamente habrían captado fondos en territorio comunitario bajo apariencia de ayuda humanitaria para derivarlos luego al brazo militar palestino.",
+        "<h4 class=\"article-subhead\">El método del dinero invisible</h4>Los investigadores analizan movimientos bancarios fraccionados y envíos tradicionales al margen del sistema financiero regulado (conocidos a menudo como redes de confianza o compensación), diseñados para no hacer saltar las alertas del Servicio Ejecutivo de Prevención del Blanqueo de Capitales (Sepblac).",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>La operación constata que España no solo es punto de paso o tránsito logístico, sino un objetivo de los servicios de inteligencia para secar los canales económicos que alimentan la guerra en Gaza. Las diligencias continúan bajo secreto para identificar a los gestores de las cuentas y ordenar posibles órdenes internacionales de detención."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la financiación del terrorismo?",
+        "text": "No siempre consiste en comprar armas en una esquina: muchas veces es una trama financiera que usa donaciones pequeñas, asociaciones de apariencia humanitaria o negocios pantalla para mover dinero limpio y terminar pagando nóminas o logística de grupos armados fuera de la Unión Europea."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Colaboración comunitaria:</strong> Europol coordina desde La Haya el cruce de transferencias entre entidades financieras de España, Bélgica y Austria dentro de la misma causa.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Operación antiterrorista en Valencia por financiación a Hamás",
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b2fa45fe4d4d8c8368b4584.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981079289295.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El caso judicial sobre la constructora Aldesa revela la renuncia del directivo Javier de Paz tras la imputación de Zapatero",
+      "shortSummary": "Documentos aportados a la causa judicial sobre adjudicaciones a la empresa Aldesa desvelan que Javier de Paz, directivo de Telefónica y figura histórica del socialismo, rompió su relación contractual con la constructora justo al día siguiente de conocerse la investigación sobre el expresidente José Luis Rodríguez Zapatero.",
+      "longTitle": "La renuncia laboral de Javier de Paz en Aldesa conecta el caso de la constructora con la causa sobre Zapatero",
+      "longLead": "Una carta de dimisión con fecha del 20 de mayo de 2026 confirma que el directivo mantenía una vinculación laboral formal con la constructora investigada por la Audiencia Nacional.",
+      "longParagraphs": [
+        "El mapa judicial que cerca a varias empresas adjudicatarias de obra pública ha sumado un nuevo hito documental. La carta de renuncia de Javier de Paz, actual director de Infraestructuras y adjunto a la presidencia de Telefónica, ratifica que existía una relación laboral expresa con el grupo Aldesa hasta mayo del presente año.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>El juzgado investiga si Aldesa se benefició de adjudicaciones irregulares y contratos internacionales gracias a labores de mediación y tráfico de influencias atribuidas a dirigentes políticos. En mayo de 2026, la instrucción salpicó judicialmente al expresidente del Gobierno José Luis Rodríguez Zapatero por sus gestiones exteriores, abriendo un frente procesal que obligó a las partes implicadas a explicar los pagos recibidos.",
+        "<h4 class=\"article-subhead\">Una salida al día siguiente de la decisión judicial</h4>Hasta ahora, se había sostenido que el papel de De Paz respondía a labores de asesoramiento puntual o consejero no ejecutivo. Sin embargo, el texto de renuncia presentado formalmente el 20 de mayo —apenas 24 horas después de saltar a la luz la condición procesal de Zapatero— demuestra una relación de carácter laboral de la que se desvinculó de urgencia.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>La documentación será incorporada a las diligencias previas que instruye el magistrado para aclarar si los salarios o emolumentos percibidos correspondían a trabajos reales en el sector de la construcción o formaban parte de un esquema de comisiones por intermediación política."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué son las diligencias previas en un juzgado?",
+        "text": "Es la fase inicial de un caso penal: cuando llega una querella o denuncia, el juez recopila facturas, contratos y testimonios para averiguar si hay delito antes de decidir si manda a alguien a juicio o archiva el asunto por falta de pruebas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Javier de Paz",
+          "role": "Directivo empresarial y exdirigente de Juventudes Socialistas",
+          "desc": "Hombre de confianza en diversos círculos políticos y corporativos, su nombre figura en la causa judicial que investiga la relación entre la constructora Aldesa y antiguos cargos públicos.",
+          "wiki": "https://es.wikipedia.org/wiki/Javier_de_Paz"
+        },
+        {
+          "name": "José Luis Rodríguez Zapatero",
+          "role": "Expresidente del Gobierno de España (2004-2011)",
+          "desc": "Investigado judicialmente en esta causa por posibles gestiones de mediación internacional vinculadas a adjudicaciones corporativas.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Rodr%C3%ADguez_Zapatero"
+        }
+      ],
+      "moreContext": "<p><strong>Tráfico de influencias:</strong> Es el delito que comete quien aprovecha una situación de ascendiente o amistad con una autoridad para forzar resoluciones o contratos públicos en favor propio o ajeno.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Javier de Paz rompió con Aldesa tras la imputación de Zapatero",
+          "url": "https://www.abc.es/espana/javier-paz-rompio-relacion-laboral-aldesa-dia-20261228022548-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1521922088-khI-Rd3wUMQ3aweJB2JbsqfIRgN-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El pulso judicial entre el CGPJ y el Supremo se aviva tras un brindis de despedida con el ministro Bolaños",
+      "shortSummary": "La asistencia de vocales del bloque progresista del órgano de gobierno de los jueces a un acto de despedida con el ministro de Justicia en funciones desata malestar en el Tribunal Supremo, donde decenas de plazas clave continúan sin cubrirse a la espera de acuerdos institucionales.",
+      "longTitle": "Tensión en la cúpula judicial: malestar en el Supremo por los gestos de cercanía entre vocales del CGPJ y el Gobierno",
+      "longLead": "La presencia de integrantes del órgano de los jueces en un encuentro informal con el ministro Félix Bolaños reactiva las quejas de magistrados por la falta de nombramientos técnicos.",
+      "longParagraphs": [
+        "El mundo de la judicatura vive días de soterrado descontento. Lo que sobre el papel era una copa de despedida navideña entre el ministro en funciones de la Presidencia y Justicia, Félix Bolaños, y algunos vocales del Consejo General del Poder Judicial (CGPJ) ha prendido la mecha del debate sobre la apariencia de imparcialidad.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>El CGPJ es el órgano independiente que nombra a los jueces de los altos tribunales y vigila su estatuto profesional. Tras años de bloqueo y una renovación pactada, la institución tiene pendiente completar más de una treintena de vacantes en el Tribunal Supremo, donde varias salas funcionan al límite de personal por no alcanzarse la mayoría cualificada de tres quintos requerida para cada plaza.",
+        "<h4 class=\"article-subhead\">El debate de la estética y la independencia</h4>Varios magistrados de las salas de lo Penal y lo Contencioso del Alto Tribunal han expresado en privado su inquietud por el mensaje de sintonía política que transmiten este tipo de recepciones informales en sedes ministeriales mientras el Consejo sigue dividido y sin desbloquear los nombramientos más delicados.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Con el inminente cambio de Ejecutivo, el CGPJ deberá elegir a los futuros presidentes de sala del Supremo bajo la estricta vigilancia de asociaciones judiciales de uno y otro signo, que reclaman baremos objetivos para que el Alto Tribunal no se convierta en campo de batalla partidista."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué es tan importante el CGPJ?",
+        "text": "El Consejo General del Poder Judicial no juzga delitos: su función es gobernar a los jueces, proteger su independencia y decidir quién asciende a las plazas más importantes del país (como el Tribunal Supremo). Por eso, cualquier apariencia de cercanía con el Gobierno de turno despierta suspicacias."
+      },
+      "whoIsWho": [
+        {
+          "name": "Félix Bolaños",
+          "role": "Ministro en funciones de la Presidencia, Justicia y Relaciones con las Cortes",
+          "desc": "Responsable del área judicial en el gabinete saliente, interlocutor habitual en las negociaciones institucionales entre el poder ejecutivo y el judicial.",
+          "wiki": "https://es.wikipedia.org/wiki/F%C3%A9lix_Bola%C3%B1os"
+        }
+      ],
+      "moreContext": "<p><strong>Mayoría reforzada de tres quintos:</strong> Para nombrar a un magistrado del Supremo, el CGPJ necesita el apoyo de al menos 13 de sus 20 vocales, una exigencia legal para forzar consensos entre sectores conservadores y progresistas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — La resaca del brindis con Bolaños deja al Supremo en vilo",
+          "url": "https://www.abc.es/espana/resaca-brindis-bolanos-deja-supremo-desnudo-20261228022755-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/1474465657-R1jzkJPWrGow99pp4Vx5WIK-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "El futuro Ejecutivo afronta el bloqueo de 20.000 millones en programas militares atascados y el dilema del caza europeo",
+      "shortSummary": "El Ministerio de Defensa deja al nuevo Gobierno contratos armamentísticos millonarios comprometidos a última hora que sufren retrasos y sobrecostes, encabezados por el blindado Dragón 8x8 y la participación de España en el futuro caza de combate europeo.",
+      "longTitle": "Defensa en la encrucijada: el atasco de tres grandes programas militares que hereda el próximo Gobierno",
+      "longLead": "Proyectos estratégicos para modernizar las Fuerzas Armadas afrontan demoras técnicas y compromisos de gasto que condicionarán el presupuesto público de la próxima década.",
+      "longParagraphs": [
+        "El balance del ministerio de Defensa saliente deja sobre la mesa del nuevo Ejecutivo expedientes de envergadura financiera colosal. Se trata de compras y desarrollos tecnológicos lanzados en los últimos compases de la legislatura por valor superior a los 20.000 millones de euros, muchos de los cuales arrastran severos cuellos de botella.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>España está inmersa en un plan para alcanzar el 2 % del PIB en gasto militar, comprometido con la OTAN. Para lograrlo, Defensa contrató sistemas avanzados de armas con la industria nacional y europea. Sin embargo, tres grandes programas estrella se encuentran paralizados o con serios sobrecostes: el vehículo blindado sobre ruedas 8x8 «Dragón» para el Ejército de Tierra, los submarinos S-80 y el avión de combate del futuro (FCAS).",
+        "<h4 class=\"article-subhead\">El dilema de la soberanía y los costes</h4>El caso del blindado 8x8 es el más urgente: las entregas a las unidades operativas acumulan años de retraso por problemas de integración tecnológica con el consorcio empresarial adjudicatario. A esto se suma la decisión pendiente sobre si España mantiene su aportación millonaria al FCAS —el caza conjunto con Francia y Alemania— ante las discrepancias de reparto de carga de trabajo entre París y Berlín.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>El nuevo ministro o ministra de Defensa tendrá que decidir si audita y renegocia penalizaciones a las empresas armamentísticas o si inyecta fondos adicionales para no comprometer la seguridad de las tropas y la credibilidad exterior de España."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el programa FCAS y por qué cuesta tanto?",
+        "text": "Es el Sistema de Combate Aéreo del Futuro: un proyecto militar conjunto de España, Francia y Alemania para sustituir a los actuales cazas Eurofighter hacia 2040 con aviones invisibles al radar acompañados de drones coordinados con inteligencia artificial. Cuesta miles de millones porque obliga a inventar la tecnología desde cero."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El blindado 8x8 Dragón:</strong> Es el vehículo acorazado con ruedas diseñado para sustituir a los viejos BMR españoles, ofreciendo mayor protección contra minas y explosivos improvisados en misiones internacionales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — El nuevo Gobierno heredará tres grandes programas de armamento atascados",
+          "url": "https://www.abc.es/espana/nuevo-gobierno-heredara-tres-grandes-programas-armamento-20261227021727-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/FCAS-RuOiMM2CO7crJLIpO0Jx7yJ-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "ERC, EH Bildu y BNG se unen en el Senado para arrebatar la tercera posición parlamentaria a Vox",
+      "shortSummary": "Las formaciones soberanistas e independentistas constituyen el grupo parlamentario conjunto «Naciones por la Soberanía». Con esta alianza estratégica, logran más visibilidad, turnos de palabra y recursos económicos propios en una Cámara Alta donde el PP ostenta la mayoría absoluta.",
+      "longTitle": "Pacto de los soberanistas de izquierdas en el Senado: grupo propio conjunto para ganar peso frente a la derecha",
+      "longLead": "Esquerra Republicana, EH Bildu y el Bloque Nacionalista Galego unen sus senadores para superar a la ultraderecha en cuota de intervención y representación institucional.",
+      "longParagraphs": [
+        "El mapa de la Cámara Alta ha definido su fisonomía parlamentaria para la XVI Legislatura. Las izquierdas soberanistas han registrado de manera conjunta el grupo «Naciones por la Soberanía», sumando los senadores obtenidos por ERC en Cataluña, EH Bildu en el País Vasco y Navarra, y el BNG en Galicia.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>El Reglamento del Senado exige un número mínimo de diez parlamentarios para constituir un grupo propio con autonomía de funcionamiento. Por separado, ninguna de estas fuerzas alcanzaba esa cifra tras las elecciones generales, lo que las habría condenado a compartir el Grupo Mixto con múltiples partidos minoritarios, perdiendo tiempo de debate y capacidad de iniciativa.",
+        "<h4 class=\"article-subhead\">Ventajas políticas y financieras</h4>Al unir fuerzas, esta coalición parlamentaria se sitúa formalmente como la tercera fuerza con más senadores de la Cámara, por delante de Vox. Esto les garantiza portavocías directas en todas las comisiones legislativas, derecho a presentar mociones individuales, cupo asegurado en las sesiones de control y una asignación presupuestaria independiente para contratar asistentes.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>En un Senado dominado por la mayoría absoluta del Partido Popular, que puede retrasar o vetar leyes aprobadas en el Congreso, este bloque coordinará su oposición frente a las reformas anunciadas por los conservadores en materia lingüística, territorial y de memoria histórica."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué importa tener grupo propio en las Cortes?",
+        "text": "Estar en un grupo parlamentario propio da dinero público, asesores, despachos y minutos en la tribuna de oradores. Si te quedas en el Grupo Mixto, tienes que repartir esos minutos y ese presupuesto entre diez partidos distintos, lo que casi te borra del mapa mediático."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El papel del Senado:</strong> Aunque no elige al presidente del Gobierno, el Senado actúa como cámara de segunda lectura: puede enmendar leyes, vetarlas (obligando al Congreso a levantarlo por mayoría) y tiene la palabra final sobre la aplicación de medidas territoriales excepcionales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — ERC, EH Bildu y BNG cierran grupo en el Senado",
+          "url": "https://www.lavanguardia.com/politica/20261227/11717622/erc-eh-bildu-bng-cierran-acuerdo-constituir-grupo-conjunto-senado.html"
+        },
+        {
+          "name": "elDiario.es — EH Bildu, ERC y BNG forman grupo conjunto",
+          "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/12/16/694129b0c8f66.r_d.2050-1088-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-amargo",
+      "shortTitle": "La Policía investiga la muerte sin signos de violencia de un matrimonio de octogenarios en un portal de Salamanca",
+      "shortSummary": "Los servicios de emergencias hallaron a una pareja de más de 80 años fallecida en la entrada de un edificio del barrio salmantino de San Bernardo. La autopsia y la inspección forense tratan de aclarar si se debió a una caída accidental seguida de hipotermia o a un desvanecimiento repentino.",
+      "longTitle": "Misterio en Salamanca tras el hallazgo de un matrimonio de ancianos fallecido en la entrada de su edificio",
+      "longLead": "Los forenses analizan las causas del fallecimiento de dos octogenarios encontrados por un vecino en el rellano común del inmueble.",
+      "longParagraphs": [
+        "Un trágico suceso conmociona este fin de semana a los vecinos del barrio salmantino de San Bernardo. Una llamada al centro de emergencias 112 avisó a mediodía de la presencia de dos ancianos tendidos en el suelo del portal sin responder a estímulos.",
+        "<h4 class=\"article-subhead\">La intervención de los servicios de urgencia</h4>Hasta el lugar acudieron patrullas de la Policía Nacional, Policía Local y una unidad médica medicalizada del Sacyl, cuyos facultativos solo pudieron certificar el fallecimiento del hombre y la mujer, ambos de edad avanzada y residentes habituales en el inmueble.",
+        "<h4 class=\"article-subhead\">Sin indicios iniciales de agresión externa</h4>La Policía Científica acordonó el acceso y realizó una primera inspección ocular minuciosa. Fuentes de la investigación han confirmado que, en una primera valoración forense, ninguno de los dos cuerpos presentaba heridas de arma ni evidencias claras de asalto o violencia infligida por terceras personas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>El Instituto de Medicina Legal de Salamanca practica las autopsias para determinar si el desencadenante fue un fallo cardíaco repentino de uno de ellos y la posterior caída o crisis de ansiedad del cónyuge al intentar socorrerle en una noche gélida de invierno."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Inspección ocular técnico-policial:</strong> Procedimiento pericial en el que agentes especializados recogen huellas, posiciones corporales y rastros en el lugar de un fallecimiento para reconstruir la cronología del suceso antes del levantamiento de los cadáveres.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Investigan la muerte de un matrimonio de ancianos en Salamanca",
+          "url": "https://www.elmundo.es/espana/2026/12/26/6b2fad43fc6c83376a8b4570.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982866143851.png",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Choque verbal entre EE. UU. y Cuba: Trump habla de «liberar» la isla y Díaz-Canel responde que no temen la guerra",
+      "shortSummary": "La tensión en el Caribe da un salto tras las palabras de Donald Trump en televisión sobre una «oportunidad de liberar a Cuba», mientras el Pentágono estudia distintos escenarios sobre la isla. El presidente cubano, Miguel Díaz-Canel, ha contestado que no desean una guerra pero que tampoco la temen, y varios líderes de la izquierda latinoamericana han cerrado filas contra una posible intervención estadounidense.",
+      "longTitle": "De la amenaza en televisión al pulso en el Caribe: qué hay detrás de la escalada entre Donald Trump y el Gobierno de Cuba",
+      "longLead": "Un cruce de declaraciones en cuestión de horas ha encendido todas las alarmas diplomáticas en América: Washington habla sin rodeos de una posible intervención y La Habana asegura estar lista para defenderse.",
+      "longParagraphs": [
+        "El presidente de Estados Unidos, Donald Trump, elevó ayer el tono en una entrevista con la cadena Fox News al asegurar que su país tiene «la oportunidad de liberar a Cuba». La frase no cayó en vacío: llega en medio de maniobras militares estadounidenses cerca de las costas de la isla y de informaciones publicadas sobre los planes que baraja el Pentágono —el departamento de defensa de EE. UU.—, que irían desde una invasión a gran escala hasta una operación dirigida a capturar al presidente cubano, Miguel Díaz-Canel.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Estados Unidos y Cuba mantienen una relación hostil desde el triunfo de la revolución encabezada por Fidel Castro en 1959, que instauró en la isla un sistema de partido único y economía estatal. En los últimos años la crisis económica y el éxodo en Cuba se han agravado, y el regreso de Trump a la Casa Blanca ha endurecido la presión. El telón de fondo inmediato es lo ocurrido en Venezuela: precisamente ahora se cumple un año desde que el exmandatario venezolano Nicolás Maduro ingresó en una prisión federal de Brooklyn, en Nueva York, tras ser derrocado en una operación estadounidense.",
+        "La respuesta desde La Habana llegó enseguida. Díaz-Canel afirmó en un mensaje público que su país «no quiere la guerra, pero no la teme» y prometió defender la soberanía nacional —el derecho de un Estado a gobernarse sin injerencia armada externa— «hasta las últimas consecuencias». Al mismo tiempo, mandatarios y exdirigentes de la izquierda latinoamericana salieron en bloque para rechazar cualquier acción militar de Washington, mientras desde sectores críticos y conservadores, tanto en América como en España, se recuerda que el Gobierno cubano es una dictadura que reprime a la disidencia y se debate cómo encajar la presión internacional.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Aunque se hable del precedente de Venezuela, varios analistas subrayan que Cuba es un escenario más complejo: el aparato político y militar del régimen mantiene una fuerte cohesión interna y en Washington tampoco está claro qué plan de transición habría el día después de una eventual operación. En los próximos días, la clave estará en si las maniobras cerca de la isla se quedan en una demostración de fuerza para presionar a La Habana o si derivan en una crisis abierta en el continente."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la soberanía y por qué importa en el derecho internacional?",
+        "text": "La soberanía significa que cada país tiene la autoridad exclusiva sobre su territorio y nadie puede invadirlo por la fuerza según las normas de la ONU. Cuando un país habla de intervenir en otro para «liberarlo», suele chocar dos ideas muy debatidas: defender los derechos humanos frente a una dictadura o evitar que las potencias más fuertes decidan por las armas quién gobierna en sus vecinos."
+      },
+      "whoIsWho": [
+        {
+          "name": "Miguel Díaz-Canel",
+          "role": "Presidente de Cuba",
+          "desc": "Sucesor de la era de los hermanos Castro al frente del Gobierno y del único partido legal de Cuba. Hoy protagoniza la respuesta oficial frente a las advertencias de Washington.",
+          "wiki": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Ha endurecido la política de su país hacia los Gobiernos de izquierda en América Latina y ahora sugiere una posible intervención para cambiar el rumbo político de Cuba.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        }
+      ],
+      "moreContext": "<p><strong>El espejo de Venezuela:</strong> el precedente al que miran tanto defensores como críticos de una operación es el de Nicolás Maduro, que lleva un año recluido en un centro de detención federal en Brooklyn (Nueva York) tras la operación estadounidense que lo apartó del poder en Caracas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Trump y Díaz-Canel cruzan advertencias por Cuba",
+          "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html"
+        },
+        {
+          "name": "El Mundo — Las opciones del Pentágono en Cuba",
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b3128b2e85ece601e8b456d.html"
+        },
+        {
+          "name": "El Mundo — La izquierda latinoamericana cierra filas con La Habana",
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b313d16e4d4d8d5498b4577.html"
+        },
+        {
+          "name": "BBC Mundo — «No queremos la guerra, pero no la tememos»",
+          "url": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24 — «La oportunidad de liberar a Cuba»",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Ucrania golpea territorio ruso por primera vez usando solo sus propios misiles balísticos y de crucero",
+      "shortSummary": "El presidente Volodímir Zelenski ha anunciado un hito militar clave: un ataque contra Rusia ejecutado únicamente con misiles balísticos y de crucero fabricados en Ucrania. El golpe llega al mismo tiempo que Kiev amplía su enfrentamiento con Moscú más allá de Europa, con operaciones de drones y fuerzas especiales documentadas desde África hasta Oriente Medio.",
+      "longTitle": "Un nuevo capítulo en la guerra: Ucrania demuestra que ya puede atacar Rusia con misiles propios sin pedir permiso a nadie",
+      "longLead": "Durante años, Kiev dependió de los envíos y de las condiciones de sus aliados occidentales para golpear lejos del frente. Ahora asegura haber cruzado esa frontera con armamento nacional.",
+      "longParagraphs": [
+        "El presidente ucraniano, Volodímir Zelenski, celebró este fin de semana un ataque sobre territorio ruso realizado exclusivamente con misiles balísticos y de crucero de fabricación ucraniana. Según explicó el mandatario, el país ha cumplido antes de acabar el año su objetivo de poner en funcionamiento operativo sus propios misiles balísticos, un tipo de arma especialmente veloz y difícil de interceptar.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Desde que Rusia lanzó su invasión a gran escala en febrero de 2022, Ucrania ha tenido que equilibrar dos batallas: defender su territorio y convencer a Estados Unidos y a Europa para que le suministren armamento de largo alcance. Pero ese material suele llegar con límites estrictos sobre qué objetivos rusos puede atacar y con retrasos políticos. Fabricar sus propios misiles permite a Kiev ganar autonomía total y dejar de depender únicamente de la voluntad de cada Gobierno aliado.",
+        "El anuncio coincide con un reportaje de The New York Times que muestra otra cara menos visible del conflicto: cómo Ucrania también está combatiendo la influencia y los intereses rusos lejos del frente europeo. Mediante el despliegue de fuerzas especiales, equipos de drones y transferencia tecnológica, Kiev ha abierto múltiples frentes indirectos contra Moscú que abarcan desde el continente africano hasta Oriente Medio.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Contar con misiles balísticos nacionales cambia el cálculo estratégico para ambos bandos: Rusia debe proteger infraestructuras más profundas en su territorio ante un adversario que ya no necesita autorización extranjera para disparar, mientras Ucrania demuestra a sus socios que su industria de defensa madura incluso bajo la guerra. Queda por ver cuántas unidades podrá producir Kiev a gran escala y cómo responderá el Kremlin."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué diferencia hay entre un misil balístico y un misil de crucero?",
+        "text": "Un misil balístico sube muy alto —a veces hasta el borde del espacio— y luego cae en picado hacia su objetivo a velocidades enormes, como una piedra lanzada en arco pero guiada. Un misil de crucero, en cambio, vuela mucho más bajo y en línea casi horizontal, como un pequeño avión sin piloto que esquiva radares."
+      },
+      "whoIsWho": [
+        {
+          "name": "Volodímir Zelenski",
+          "role": "Presidente de Ucrania",
+          "desc": "Líder ucraniano desde antes de la invasión rusa de 2022. Ha convertido el desarrollo de armamento nacional en una prioridad para no depender solo de las entregas extranjeras.",
+          "wiki": "https://es.wikipedia.org/wiki/Volod%C3%ADmir_Zelenski"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Ucrania ataca Rusia solo con misiles propios",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times — Así combate Ucrania a Rusia en el mundo",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Singapur imputa a Megaspeed por contrabando de chips de Nvidia en plena guerra tecnológica entre EE. UU. y China",
+      "shortSummary": "El escándalo de los procesadores de inteligencia artificial salta a los tribunales: Singapur es el primer país en acusar formalmente a la empresa Megaspeed por transferir chips de Nvidia de forma ilegal. A la vez, Donald Trump se niega a firmar una ley que endurece los límites a la exportación de estos chips hacia China, aunque permitirá que salga adelante sin su rúbrica.",
+      "longTitle": "El tráfico secreto de los «cerebros» de la IA: Singapur lleva a juicio a una empresa por mover chips de Nvidia y Washington aprieta el cerco",
+      "longLead": "Mientras los Gobiernos discuten quién puede comprar los procesadores más potentes del planeta, una firma radicada en Singapur se convierte en la primera acusada formalmente de saltarse las reglas.",
+      "longParagraphs": [
+        "La ciudad-Estado de Singapur ha dado un paso inédito en el control global del hardware de inteligencia artificial al imputar a la compañía Megaspeed por la supuesta transferencia ilegal de chips de Nvidia. La empresa ya estaba en el punto de mira internacional por una doble investigación: el presunto contrabando de estos codiciados procesadores y la relación sentimental de un exdirectivo suyo con Jensen Huang, el consejero delegado de Nvidia.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Los chips avanzados de Nvidia funcionan como el motor imprescindible para entrenar y hacer funcionar los sistemas más potentes de inteligencia artificial. Por razones de seguridad nacional y ventaja económica, Estados Unidos ha restringido la venta directa de esa tecnología puntera a China. Sin embargo, esas barreras han generado un mercado gris en el que empresas intermediarias de terceros países —como Singapur— son vigiladas de cerca para evitar que desvíen cargamentos hacia compradores prohibidos.",
+        "En paralelo, la batalla política también se libra en Washington. El presidente Donald Trump ha declarado que no firmará un proyecto de ley que impone límites muy estrictos a la exportación de chips de IA porque, a su juicio, dañará la relación de Estados Unidos con China. No obstante, precisó que tampoco lo vetará y que dejará que la norma avance sin su firma, un mecanismo previsto por la Constitución estadounidense.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Esta imputación marca un antes y un después: hasta ahora muchos controles se quedaban en advertencias administrativas o sanciones comerciales, pero pasar a los tribunales en un nodo financiero y logístico como Singapur manda un aviso serio a toda la industria. Si los controles se endurecen aún más, las empresas tecnológicas de Asia y Europa podrían sufrir retrasos o costes más altos para acceder al hardware de IA."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué unos chips valen casi tanto como el petróleo y cómo pasa una ley sin firma en EE. UU.?",
+        "text": "Para que una inteligencia artificial aprenda, necesita miles de procesadores especializados (GPU) trabajando a la vez; hoy casi nadie los fabrica al nivel de Nvidia, por eso son un arma geopolítica. En cuanto al detalle político: en EE. UU., si el Congreso aprueba una ley y el presidente no la firma ni la veta en un plazo concreto (10 días sin contar domingos, si el Congreso sigue reunido), la norma se aprueba igualmente."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jensen Huang",
+          "role": "Consejero delegado de Nvidia",
+          "desc": "Cofundador y rostro visible del gigante estadounidense de los procesadores para inteligencia artificial. El escándalo de Megaspeed le salpica por la relación que mantuvo con un antiguo directivo de esa firma.",
+          "wiki": "https://es.wikipedia.org/wiki/Jensen_Huang"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Singapur acusa a Megaspeed por chips de Nvidia",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera — Megaspeed, imputada por transferencia ilegal",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+        },
+        {
+          "name": "BBC World — Trump no firmará límites a exportación de chips de IA",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Los seguros de guerra para barcos llegan hasta el 40 % de su valor y encarecen lo que compras en todo el mundo",
+      "shortSummary": "La inseguridad en las grandes rutas marítimas ha disparado el precio de las pólizas de riesgo de guerra hasta alcanzar en algunos casos el 40 % del valor del buque. Aunque parezca un asunto lejano de navieras y aseguradoras, ese sobrecoste viaja en cada contenedor y termina trasladándose al precio final de los productos cotidianos.",
+      "longTitle": "Cuando navegar cuesta una fortuna: por qué los seguros marítimos de guerra amenazan con subir el precio de tus compras",
+      "longLead": "Un barco no sale de puerto sin seguro. Y cuando los mares se vuelven peligrosos, el recibo que pagan las navieras acaba colándose en la cesta de la compra global.",
+      "longParagraphs": [
+        "El encarecimiento de las pólizas de guerra en el transporte marítimo ha alcanzado cifras históricas: según informa Cinco Días, la inseguridad creciente en las principales rutas del mar ha multiplicado estos seguros hasta situarlos en algunos casos en el 40 % del valor total de un buque.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La inmensa mayoría de lo que consumes —ropa, electrónica, electrodomésticos, materias primas o alimentos— llega por barco. Para cubrir cualquier catástrofe, cada embarcación contrata un seguro ordinario que cubre tormentas o averías. Cuando un navío debe atravesar zonas donde hay conflictos armados, ataques con drones o riesgo de piratería, las aseguradoras exigen una póliza adicional de riesgo de guerra, cuyo precio sube a toda velocidad cada vez que aumenta la tensión.",
+        "Lo llamativo del salto actual es la magnitud del coste: pagar hasta cuatro décimas partes del valor del barco por cubrir el riesgo de una zona peligrosa empuja a muchas compañías a tomar una decisión difícil entre dos males. O asumen ese seguro astronómico o desvían los buques por rutas mucho más largas, gastando más combustible y tardando semanas extra en entregar la mercancía.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "En cualquiera de los dos escenarios, la factura se va acumulando en cada eslabón de la cadena de suministro —el camino que recorre un producto desde la fábrica hasta la tienda—. Si la inseguridad en las rutas marítimas persiste en 2027, los expertos prevén una nueva presión al alza sobre los precios de consumo en Europa y el resto del mundo, un fenómeno que en economía suele alimentar la inflación."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una póliza de riesgo de guerra?",
+        "text": "Un seguro de coche normal no te cubre si una bomba cae sobre tu vehículo; con los barcos pasa igual. Por eso existe la «póliza de riesgo de guerra»: un seguro especial y carísimo que cubre los daños si un buque es atacado o retenido. Si esa prima se multiplica, mover mercancías sale mucho más caro y ese sobrecoste termina reflejándose en las etiquetas de las tiendas."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Cinco Días — Las pólizas marítimas de guerra llegan al 40 %",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/las-polizas-de-guerra-se-disparan-ante-la-inseguridad-en-los-mares-y-llegan-hasta-el-40-del-valor-de-un-barco.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/ZWEDEGB2KNB25C4UWKMPMTUNEU.jpg?auth=8265463400b658d95f93c312ebc20d2e39d8e5ecd45d045da0e223988ed1a8a2",
+      "imageCaption": "Imagen vía Cinco Días",
+      "chartId": "chartSeguroGuerra"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "El Niño golpea con dureza a Sudamérica: 22 muertos en Bolivia y racionamiento de patatas fritas en Perú",
+      "shortSummary": "El fenómeno climático de El Niño está dejando efectos extremos y muy distintos en países vecinos: en Bolivia han muerto al menos 22 personas por una combinación de ola de calor y lluvias torrenciales, mientras que en Perú las altas temperaturas han dañado las cosechas de patata y han obligado a algunos restaurantes de Lima a racionar las patatas fritas.",
+      "longTitle": "Del calor mortal al plato vacío: cómo el fenómeno de El Niño sacude Bolivia y deja sin patatas a los restaurantes de Lima",
+      "longLead": "Un cambio de temperatura en las aguas del océano Pacífico basta para provocar inundaciones letales en un país y alterar la comida más típica en el vecino.",
+      "longParagraphs": [
+        "Varios países de Sudamérica están sufriendo este final de año las consecuencias directas de fenómenos meteorológicos ligados a El Niño. En Bolivia, las autoridades han confirmado al menos 22 personas fallecidas a causa tanto de una intensa ola de calor como de fuertes lluvias e inundaciones registradas en distintos puntos del país.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "El Niño no es una tormenta puntual ni una borrasca con nombre propio, sino un patrón climático natural que se repite cada pocos años cuando las aguas superficiales del océano Pacífico ecuatorial se calientan más de lo habitual. Ese exceso de calor libera humedad y altera los vientos globales, provocando a la vez sequías extremas en unos lugares, olas de calor anómalas y lluvias torrenciales en otros.",
+        "Más allá de las tragedias humanas, el impacto se nota también en la mesa. En Perú —un país famoso en todo el mundo por sus cientos de variedades de patata—, el tiempo anormalmente cálido previo a la Navidad echó a perder buena parte de la cosecha. Como consecuencia, los populares restaurantes de pollo asado de Lima se han visto obligados a cambiar sus menús o a racionar las raciones de patatas fritas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Los episodios extremos vinculados a El Niño ponen a prueba infraestructuras poco preparadas, encarecen alimentos básicos y golpean sobre todo a las familias con menos recursos. Los científicos siguen con atención su evolución porque, cuando este fenómeno coincide con la tendencia general del calentamiento global, suele amplificar los récords de temperatura en todo el planeta."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es exactamente el fenómeno de El Niño?",
+        "text": "Imagina el océano Pacífico como una gigantesca piscina que normalmente tiene el agua más templada cerca de Asia y más fría frente a Sudamérica. Cada cierto tiempo, los vientos se debilitan y ese agua caliente se desliza hacia el este. Como el mar funciona igual que un radiador para la atmósfera, ese movimiento cambia el tiempo de medio mundo durante meses."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — 22 muertos en Bolivia por calor y lluvias de El Niño",
+          "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times — El calor golpea la cosecha de patata en Perú",
+          "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "Por qué Estados Unidos aprueba muchos más psicofármacos que Europa (y qué cambiará si llegan los psicodélicos)",
+      "shortSummary": "Un fármaco psiquiátrico puede venderse con normalidad en una farmacia estadounidense mientras sigue frenado o rechazado en Europa. Criterios médicos más estrictos y razones económicas explican una brecha cada vez más visible que podría agrandarse aún más con la prevista llegada de compuestos psicodélicos para tratar problemas de salud mental.",
+      "longTitle": "Dos varas de medir para la mente: por qué EE. UU. llena sus farmacias con psicofármacos que Europa deja fuera",
+      "longLead": "Las depresiones, la ansiedad o el estrés postraumático no cambian al cruzar el Atlántico, pero sí cambian radicalmente las reglas sobre qué pastillas se consideran seguras y eficaces.",
+      "longParagraphs": [
+        "En el ámbito de la salud mental, el contraste entre Estados Unidos y la Unión Europea resulta cada vez más llamativo: allí se autorizan muchos más psicofármacos que aquí. Según explica un análisis de El País, detrás de esa diferencia no hay un único motivo, sino la suma de criterios de evaluación más exigentes en Europa y poderosas razones económicas.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Antes de que un medicamento llegue a la farmacia, tiene que pasar por el filtro de una agencia pública que revisa sus ensayos clínicos para comprobar que funciona y que sus riesgos no superan a sus beneficios. En Estados Unidos ese árbitro es la FDA (Administración de Alimentos y Medicamentos), mientras que en la Unión Europea es la EMA (Agencia Europea de Medicamentos). Aunque ambas son rigurosas, no siempre piden el mismo nivel de pruebas ni valoran igual las mejoras pequeñas frente a medicamentos que ya existían.",
+        "Además del filtro científico pesa el bolsillo. En Estados Unidos el mercado farmacéutico funciona mayoritariamente con seguros privados, permite publicidad directa al consumidor y ofrece márgenes de precio más altos; en Europa, los sistemas públicos de salud negocian los precios con más dureza y exigen demostrar que el fármaco nuevo aporta una ventaja clara para financiarlo. Eso lleva a algunas farmacéuticas a priorizar el lanzamiento al otro lado del Atlántico.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El debate está a punto de hacerse todavía más intenso con el previsible desembarco de tratamientos basados en compuestos psicodélicos en el mercado farmacéutico. Para unos pacientes, las reglas europeas significan una protección adicional frente a modas o riesgos poco estudiados; para otros, pueden suponer un retraso frustrante en el acceso a terapias prometedoras para trastornos graves que no responden a los tratamientos clásicos."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué son la FDA y la EMA?",
+        "text": "Son los «porteros» oficiales de los medicamentos: la FDA en Estados Unidos y la EMA en la Unión Europea. Ninguna pastilla, vacuna o tratamiento nuevo puede venderse legalmente sin que sus científicos revisen antes los estudios de seguridad y eficacia."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Por qué EE. UU. aprueba más psicofármacos que Europa",
+          "url": "https://elpais.com/salud-y-bienestar/2026-12-28/por-que-ee-uu-aprueba-muchos-mas-psicofarmacos-que-europa.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/UMCN5WKJY5EWZO4E2C3BVQSU5Q.jpg?auth=6d04b7f386e0eebb576d151902c4f9cf28380a60d2914b1c9249dd20cebc230c",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Los cuervos no olvidan tu cara en años… y hasta les enseñan a sus crías quién es el «enemigo»",
+      "shortSummary": "Un famoso experimento de biología demostró que los cuervos pueden memorizar el rostro de una persona durante años y alertar a toda su bandada al volver a verla. Lo más sorprendente llegó después: crías que ni siquiera habían nacido el día del incidente también aprendieron a desconfiar de esa misma cara.",
+      "longTitle": "Memoria de elefante con plumas: el increíble experimento que descubrió que los cuervos guardan rencor durante generaciones",
+      "longLead": "Si alguna vez te cruzas con un cuervo y tienes un mal día con él, quizá te convenga cambiar de abrigo… o de ciudad. Su memoria social es una de las más asombrosas del reino animal.",
+      "longParagraphs": [
+        "En la Universidad de Washington, un equipo liderado por el biólogo John Marzluff decidió comprobar algo que muchos sospechaban pero pocos habían medido con rigor: ¿reconocen realmente los cuervos salvajes las caras humanas? Para averiguarlo, el investigador salió al campus llevando una careta de goma muy llamativa —de hombre de las cavernas— y capturó brevemente a varios cuervos para ponerles una anilla identificativa, sin hacerles daño, antes de soltarlos.",
+        "<h4 class=\"article-subhead\">El resultado que nadie esperaba</h4>",
+        "A partir de aquel día, bastaba con que cualquier voluntario paseara por la zona con aquella careta para que los cuervos empezaran a graznar, perseguirlo y dar la alarma desde las ramas. En cambio, cuando las mismas personas usaban una careta distinta que nunca habían asociado con el susto, las aves ni se inmutaban. No era cuestión de ropa ni de forma de caminar: estaban memorizando rasgos concretos de un rostro.",
+        "Lo más fascinante ocurrió años después. Los investigadores comprobaron que el número de cuervos que reaccionaba con hostilidad frente a la careta no disminuía, sino que crecía. Pájaros jóvenes que ni siquiera habían nacido cuando se capturó a las primeras aves se sumaban a los abucheos. Al observar la reacción nerviosa de sus padres y vecinos mayores, habían aprendido por imitación quién era el supuesto peligro.",
+        "<h4 class=\"article-subhead\">Por qué son tan listos</h4>",
+        "Aunque su cabeza sea pequeña, el cerebro de los córvidos —la familia de los cuervos, urracas y grajos— tiene una densidad altísima de neuronas en las zonas ligadas al aprendizaje y la memoria. Esa capacidad de recordar, cooperar e intercambiar información social los sitúa entre los animales más inteligentes de la Tierra, y explica por qué sobreviven con tanta soltura en nuestras ciudades."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "«La paradoja del asesino»: el thriller coreano que convierte un crimen accidental en un juego del gato y el ratón",
+      "shortSummary": "Esta serie coreana original de Netflix (8 episodios) parte de una premisa tan retorcida como adictiva: un estudiante corriente mata por accidente en defensa propia y descubre después que su víctima era un criminal impune. Frente a él aparece un detective obsesivo y astuto que convierte la investigación en un pulso psicológico lleno de giros y humor negro.",
+      "longTitle": "¿Y si el tipo más normal del mundo descubriera que tiene un sexto sentido para el mal? Así engancha «La paradoja del asesino»",
+      "longLead": "Ocho capítulos directos, ritmo ágil, estética estilizada y un duelo mental brillante entre un joven superado por los hechos y un policía que no cree en las coincidencias.",
+      "longParagraphs": [
+        "Lee Tang (interpretado por Choi Woo-shik, a quien muchos recuerdan de la película Parásitos) es un universitario sin rumbo claro, tímido y algo harto de dejarse pisar. Una noche, tras una discusión absurda, acaba matando a un desconocido en defensa propia. Cuando la culpa está a punto de hundirlo, la policía descubre que aquel hombre era en realidad un asesino en serie buscado desde hacía años.",
+        "<h4 class=\"article-subhead\">Por qué te va a enganchar</h4>",
+        "A partir de ese instante, la serie no se queda en un simple policíaco: juega con una pregunta moral incómoda. ¿Qué pasa si alguien común empieza a creerse tocado por una especie de justicia invisible? El encargado de devolverlo a la realidad es el detective Jang Nan-gam (Son Suk-ku), un investigador intuitivo y desencantado que huele que algo no encaja aunque no tenga pruebas todavía.",
+        "Estrenada en 2024 y basada en un cómic digital coreano de gran éxito, «La paradoja del asesino» (A Killer Paradox) destaca por lo bien que combina el suspense clásico con un humor muy seco y una forma de contar las escenas llena de cortes ingeniosos. No cae en rellenos interminables: con solo ocho episodios, es perfecta para ver en un par de tardes si te gustan las historias de mente fría y dilemas morales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "«El gafe» (The Jinx): el documental sobre el millonario que quiso contar su versión… y acabó firmando el mayor giro del true crime",
+      "shortSummary": "Disponible en Max, esta célebre serie documental sigue a Robert Durst, heredero de una fortuna inmobiliaria en Nueva York y sospechoso durante décadas de tres desapariciones y muertes. Convencido de poder manipular el relato, aceptó sentarse frente a las cámaras en una entrevista que terminó cambiando la historia de la investigación criminal real.",
+      "longTitle": "Cuando el sospechoso decide dar la entrevista de su vida: por qué «El gafe» (The Jinx) es el referente absoluto del true crime",
+      "longLead": "Tres casos separados por casi veinte años, un millonario excéntrico con un carisma inquietante y un equipo documental que, buscando entender la historia, acabó encontrando pruebas reales.",
+      "longParagraphs": [
+        "Antes de que las plataformas se llenaran de documentales sobre crímenes reales, «El gafe» (The Jinx: The Life and Deaths of Robert Durst, producida por HBO y disponible en Max) marcó el listón de lo que podía lograr el periodismo de investigación en televisión. Su protagonista, Robert Durst, pertenecía a una de las familias inmobiliarias más ricas de Nueva York y arrastraba una sombra siniestra: allá por donde pasaba desaparecían o morían personas cercanas a él.",
+        "<h4 class=\"article-subhead\">Tres misterios unidos por el mismo nombre</h4>",
+        "La primera parte, estrenada en 2015, recorre tres episodios inquietantes: la desaparición sin rastro de su esposa Kathie en 1982, el asesinato de su mejor amiga Susan Berman en el año 2000 justo cuando iba a hablar con la policía, y la muerte de su vecino Morris Black en Texas en 2001. Lo extraordinario es que, contra todo consejo de sus abogados, el propio Durst llamó al director Andrew Jarecki para ofrecerle contar su verdad ante las cámaras.",
+        "<h4 class=\"article-subhead\">Sin destriparte el final</h4>",
+        "Ver a Durst pasear su calma desconcertante por las entrevistas mientras los documentalistas revisan documentos olvidados y cartas manuscritas engancha como la mejor novela negra. El desenlace es uno de los momentos más recordados de la televisión moderna —y tuvo consecuencias judiciales muy reales—, tanto que en 2024 se estrenó una segunda parte para contar qué ocurrió después de que se apagaran las luces del plató."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Andoni Garrido («Pero eso es otra historia»): el youtuber que te cuenta siglos de historia como si fuera tu serie favorita",
+      "shortSummary": "Si alguna vez pensaste que la historia era solo memorizar fechas aburridas para un examen, este creador español te demuestra lo contrario. Desde su canal de YouTube, Andoni Garrido ordena civilizaciones, mitos, imperios y guerras con mapas sencillos, ritmo ágil y un toque de humor perfecto para ganar cultura general sin esfuerzo.",
+      "longTitle": "La historia del mundo sin dormirse en el pupitre: así engancha Andoni Garrido en «Pero eso es otra historia»",
+      "longLead": "Mapas claros, voz cercana y esa sensación tan gratificante de entender de una vez cómo encajan los romanos, los vikingos y las grandes revoluciones.",
+      "longParagraphs": [
+        "En YouTube España abundan los canales que hablan de temas muy específicos, pero pocos consiguen lo que ha logrado Andoni Garrido con «Pero eso es otra historia»: convertir la historia universal en un maratón adictivo. Sin necesidad de efectos espectaculares ni poses impostadas, sus vídeos avanzan por etapas enteras —desde la prehistoria hasta la Edad Contemporánea— explicando por qué pasaron las cosas y qué personajes movían los hilos.",
+        "<h4 class=\"article-subhead\">Por qué engancha aunque partas de cero</h4>",
+        "Su gran virtud es el orden y la naturalidad. Cada vídeo funciona como el capítulo de una buena serie: te recuerda de dónde veníamos, introduce a los protagonistas con anécdotas memorables y traduce los términos antiguos al lenguaje de hoy. Además, intercala pequeñas dosis de humor ligero que alivian incluso las épocas más enredadas de dinastías y batallas.",
+        "Si te gustó ver cómo La Hiperactina te explica tu cuerpo o cómo Jaime Altozano te desarma una canción en YouTube, este canal tiene exactamente esa misma chispa: sales del vídeo sabiendo cosas nuevas que luego te sirven para entender noticias de actualidad, películas o viajes. Además de la cronología mundial, su repertorio también se mete de lleno en mitología, arte y cultura general, ideal para ponerse un vídeo curioso con el café."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Andoni Garrido",
+          "role": "Divulgador y creador en YouTube",
+          "desc": "Creador español detrás de «Pero eso es otra historia», uno de los canales de divulgación histórica en español más seguidos gracias a su estilo claro, cronológico y cercano.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "bombonTopic": "YouTube España / Historia y divulgación",
+      "sources": []
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Laser Ultra · VOSE · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune: Parte Tres",
+      "synopsis": "Ciencia ficción dirigida por Denis Villeneuve (152 min). Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, afronta una conspiración mortal de las Bene Gesserit, los Tleilaxu y la Cofradía Espacial, mientras Chani rechaza un imperio que no reconoce y el regreso de un espectro del pasado amenaza con desestabilizarlo todo. Pases hoy (lunes 28): 11:15, 11:45, 12:00, 14:30, 15:00, 15:30, 16:00, 16:30, 17:00, 17:45, 18:15, 18:45, 19:15, 19:45, 20:30, 21:00, 21:30, 22:15 y 22:30.",
+      "why": "El gran acontecimiento visual e intriga política de este invierno: ciencia ficción adulta concebida para disfrutar en salas IMAX o Laser Ultra en Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Puedes verlo todo (You Can See Everything)",
+      "synopsis": "Documental dirigido por Nathan Fielder y Lance Oppenheim (174 min). Treinta y cuatro días antes de ingresar once años en prisión por fraude, Elizabeth Holmes, la fundadora de la empresa tecnológica de análisis de sangre Theranos, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos, en lo que deriva en un viaje de tres años. Pases hoy (lunes 28): 19:30 y 21:30.",
+      "why": "Una cita muy atractiva si te interesan los casos reales de fraude tecnológico, la psicología de sus protagonistas y el retrato documental sin adornos.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Talento para matar",
+      "synopsis": "Intriga literaria dirigida por Anton Corbijn (106 min). Un joven agente literario (Alden Ehrenreich) viaja a Suiza para convencer a la célebre escritora Patricia Highsmith (Helen Mirren) de escribir una última entrega de la antología de Ripley. La confrontación inicial entre autora y editor pronto deriva en una relación cada vez más extraña y retorcida. Pase hoy (lunes 28): 15:00.",
+      "why": "Un duelo interpretativo de altura con sabor a suspense clásico, ideal si disfrutas del thriller psicológico y el universo de la novela negra.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Drama español dirigido por Los Javis y Javier Calvo (155 min). Entrelaza las vidas de tres hombres en tres épocas distintas, íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia, y por una de las últimas obras inacabadas de Federico García Lorca. En España llegará a Movistar+ el 1 de enero de 2027. Pase hoy (lunes 28): 20:30.",
+      "why": "Una de las propuestas españolas de autor más comentadas del cierre de año: íntima, literaria y perfecta para ver en pantalla grande antes de su llegada a casa.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · 3D · 4DX · ScreenX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Superproducción dirigida por Anthony y Joe Russo (151 min) que abre la Fase 6 de Marvel. El Doctor Doom emerge como la mayor amenaza del multiverso y pone en jaque todas las realidades, obligando a los Vengadores, los Cuatro Fantásticos y otros héroes clave a unirse por primera vez a gran escala antes de «Avengers: Secret Wars». Pases hoy (lunes 28): 11:20, 13:00, 14:50, 15:05, 15:10, 15:30, 15:40, 15:50, 16:00, 16:30, 17:00, 17:30, 18:10, 18:30, 18:35, 18:50, 19:00, 19:10, 19:30, 19:50, 20:00, 20:30, 21:35, 22:00, 22:05, 22:15, 22:30 y 22:35.",
+      "why": "Espectáculo coral pensado para salas inmersivas (3D, 4DX o ScreenX) si te apetece desconectar con cine de acción a lo grande y sin complicaciones.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "synopsis": "Precuela dirigida por Francis Lawrence (150 min). Sitúa la historia en Panem 24 años antes de la primera película, la mañana de la cosecha de los 50.º Juegos del Hambre —el Segundo Vasallaje de los Veinticinco—, donde participa un joven Haymitch Abernathy. Pases hoy (lunes 28): 15:50, 19:00 y 22:15.",
+      "why": "Buen plan de entretenimiento si disfrutaste del ingenio, las alianzas y la tensión de la saga original; descubre el origen de uno de sus personajes clave.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · 4DX",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Jumanji: Mundo abierto",
+      "synopsis": "Continuación de «Jumanji: Siguiente nivel» (2019), dirigida por Jake Kasdan (120 min). Los protagonistas ya habían logrado escapar de las peligrosas selvas del juego, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo. Pases hoy (lunes 28): 12:00, 14:15, 16:00, 17:00, 17:30, 17:45, 18:45, 19:45, 20:30, 21:00 y 22:30.",
+      "why": "Aventura ágil y ligera para empezar la semana desconectando, con opción en versión original subtitulada (VOSE) y formato 4DX.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Año cero: El nacimiento de Cristo",
+      "synopsis": "Drama histórico dirigido por Alejandro Monteverde (115 min). Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido; alarmado por conservar el trono, Herodes desata la persecución de los inocentes y María deberá proteger al niño anunciado por las profecías. Pase hoy (lunes 28): 17:00.",
+      "why": "Un relato histórico de factura clásica acorde a estas fechas navideñas, perfecto para una tarde tranquila en la sala.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "synopsis": "Película de animación dirigida por Fawn Veerasunthorn y Jason Hand (110 min). Billie, una adolescente impulsiva y poco convencional, desata accidentalmente poderes mágicos secretos y acaba transportada al reino mágico de Hexe, donde la reciben Ms. Quill y Elias Quire mientras descubre misterios familiares capaces de cambiar el mundo de las brujas. Antes de la película se proyecta el corto «Lilo & Scratch». Pases hoy (lunes 28): 11:45, 15:30 y 17:00.",
+      "why": "Recogida para mostrarte la cartelera completa y real de hoy en Kinépolis Ciudad de la Imagen; aviso honesto: es una cinta de animación orientada a público familiar y juvenil.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k10",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Angry Birds 3: La película",
+      "synopsis": "Película de animación dirigida por John Rice (98 min). Un Angry Bird se enfrenta al mayor reto de su vida —la paternidad— y, de paso, tendrá que salvar el mundo. Aunque su estreno general en cines está fijado para el 1 de enero de 2027, cuenta con un pase previo hoy (lunes 28): 12:30.",
+      "why": "Incluida para no omitir ningún título con sesión hoy en Kinépolis Ciudad de la Imagen; aviso claro: está pensada para público infantil y familiar.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Las Bárbaras",
+      "synopsis": "Comedia escrita por Lucía Carballal y dirigida por David Selvas que retrata, desde el humor y sin solemnidad, a una generación de mujeres que desafió las normas cuando el feminismo aún no tenía nombre: sus batallas cotidianas, sus derrotas íntimas y una libertad ganada a pulso.",
+      "why": "Teatro adulto e inteligente con humor afilado y personajes de carne y hueso; llega al Infanta Isabel del 27 de enero al 14 de marzo, así que conviene reservar anticipada para arrancar el año con un buen plan cultural.",
+      "place": "Teatro Infanta Isabel (C/ Barquillo, 24, Chueca)",
+      "price": "Desde ~18 € – 35 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/las-barbaras-de-lucia-carballal-en-madrid"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical de éxito internacional en formato concierto pop en el que las seis esposas de Enrique VIII toman el micrófono para contar su propia versión de la historia británica con sarcasmo brillante, réplicas afiladas y coreografías vibrantes.",
+      "why": "Uno de los montajes más frescos e ingeniosos de la Gran Vía madrileña, perfecto para disfrutar de un musical ágil, divertido y distinto.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Monumental puesta en escena del clásico basado en la novela de Victor Hugo sobre la lucha por la redención de Jean Valjean y la implacable persecución del inspector Javert en la convulsa Francia del siglo XIX, con orquesta completa en directo.",
+      "why": "Cita ineludible si te emocionan los grandes dramas musicales: partitura épica, escenografía majestuosa y un nivel interpretativo sobresaliente.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Aclamado drama contemporáneo de los compositores de «La La Land» que explora la soledad y la necesidad de pertenencia a través de un joven con fobia social envuelto en un malentendido viral tras un trágico suceso.",
+      "why": "Teatro musical adulto, reflexivo y de enorme sensibilidad emocional que deja huella y da pie a una buena conversación al salir de la sala.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de improvisación y monólogo cómico en el que Galder Varas interactúa con el público para convertir detalles cotidianos, pequeñas manías humanas y anécdotas absurdas en un torrente de risas continuas.",
+      "why": "Humor cercano, rápido y sin poses: una opción estupenda para desconectar una tarde en plena Gran Vía y soltar carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-c1",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad: Circo Raluy Legacy",
+      "synopsis": "La histórica pista de Ronda de Atocha acoge hasta el 6 de enero a la célebre familia Raluy Legacy con un montaje que combina estética de época, acrobacias, equilibrios, humor elegante y música en directo.",
+      "why": "Un clásico madrileño con el encanto artesanal del circo europeo de carpa y una producción muy cuidada que se disfruta plenamente como plan adulto en Navidad.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35, Madrid)",
+      "price": "Consultar disponibilidad y tarifas en web",
+      "cta": "🎪 Ver funciones en Circo Price ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-c2",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Farra (Lucas Escobedo)",
+      "synopsis": "Encuentro escénico singular en la Sala Principal de la Comedia donde la poesía y el verso del Siglo de Oro dialogan con el circo contemporáneo: malabares poéticos, equilibrios y música en vivo en un canto a la alegría y el festejo.",
+      "why": "Una propuesta artística refinada y luminosa que une destreza acrobática y literatura clásica, pensada para público adulto sin caer en infantilismos.",
+      "place": "Teatro de la Comedia (C/ del Príncipe, 14, Centro)",
+      "price": "Desde ~12 € – 30 €",
+      "cta": "🎪 Entrevista y detalles en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/lucas-escobedo-farra-es-un-canto-a-la-vida-y-a-celebrarla"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Luz y láseres",
+      "title": "Auroras boreales y lluvias de estrellas con 40 láseres en Conde Duque",
+      "synopsis": "Hasta el 30 de diciembre —quedan solo tres días—, un patio histórico del centro de Madrid transforma el cielo nocturno en una bóveda celeste artificial: cuarenta láseres proyectan auroras boreales y lluvias de estrellas en pleno invierno, con acceso gratuito.",
+      "why": "Un plan invernal gratuito, sorprendente y muy visual para pasear al caer la tarde sin prisas ni alcohol, antes de que se despida este miércoles.",
+      "place": "Patio histórico de Conde Duque (Centro de Cultura Contemporánea, Madrid)",
+      "price": "Entrada gratuita (consultar horarios y accesos en el reportaje)",
+      "cta": "❄️ Leer horarios y acceso en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/madrid-cielos-boveda-celeste-conde-duque-40-laseres-abre-cada/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Pista de hielo",
+      "title": "Nevada diaria y pista de hielo en Matadero Madrid",
+      "synopsis": "El centro de creación de Legazpi acoge hasta el 4 de enero una pista de hielo al aire libre de 600 metros cuadrados, autómatas históricos restaurados del Ayuntamiento y una nevada artificial controlada cada tarde al caer el sol.",
+      "why": "Un entorno invernal con encanto arquitectónico junto al río, perfecto para patinar con tranquilidad o pasear al atardecer lejos de las aglomeraciones de la Puerta del Sol.",
+      "place": "Matadero Madrid (Plaza de Legazpi, 8, Arganzuela)",
+      "price": "Pase de patinaje: 6,50 € (acceso a la plaza libre)",
+      "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🚄 Escapada de Navidad",
+      "title": "Escapada de luces en AVE: la Navidad encendida del Alcázar de Córdoba",
+      "synopsis": "A menos de dos horas en tren desde Madrid, Córdoba ilumina los jardines del Alcázar de los Reyes Cristianos —monumento Patrimonio de la Humanidad— con miles de luces entre la vegetación en un recorrido nocturno de estética andalusí.",
+      "why": "Una escapada invernal sin madrugones ni alcohol: historia milenaria, buena mesa y un paseo nocturno muy especial para hacer de ida y vuelta en el día desde Atocha.",
+      "place": "Alcázar de los Reyes Cristianos (Córdoba; AVE desde Madrid-Puerta de Atocha)",
+      "price": "Consultar tarifas de la entrada en el reportaje (billete de AVE aparte)",
+      "cta": "❄️ Leer la escapada en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-navidad-alcazar-reyes-cristianos-cordoba/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Nochevieja",
+      "title": "Ana Torroja despedirá el año gratis en la Puerta del Sol",
+      "synopsis": "La voz de Mecano encabezará este jueves la Nochevieja madrileña con un concierto gratuito al aire libre en la Puerta del Sol, repasando sus grandes éxitos horas antes de las campanadas.",
+      "why": "Una forma muy madrileña de cerrar el año con música en directo y las doce uvas en la calle, sin reservas ni fiestas privadas; conviene abrigo y llegar con margen.",
+      "place": "Puerta del Sol (Centro de Madrid)",
+      "price": "Entrada libre hasta completar el aforo de la plaza",
+      "cta": "❄️ Horarios y accesos en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/ana-torroja-cantara-gratis-puerta-sol-nochevieja-hora-empieza-mecano/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Drones",
+      "title": "SkyMas: los drones que pintan la Navidad en el cielo de Madrid",
+      "synopsis": "Cientos de drones sincronizados sustituyen a la pirotecnia clásica dibujando en el cielo figuras navideñas, cascadas de luz y postales animadas en pases concretos durante las fiestas.",
+      "why": "Tecnología y magia invernal en un espectáculo silencioso, sin humo y muy visual para disfrutar de una tarde diferente mirando hacia arriba.",
+      "place": "Cielo de Madrid (punto de vuelo y horarios: consultar el reportaje)",
+      "price": "Acceso y pases: consultar en el reportaje de Madrid Secreto",
+      "cta": "❄️ Detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/espectaculo-de-drones-skymas-en-madrid-por-navidad/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Artesanía",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Muestra tradicional instalada en los bulevares de Recoletos con más de 150 talleres oficiales de orfebrería, cerámica contemporánea, marroquinería y encuadernación artística procedentes de toda España.",
+      "why": "Plan sosegado para pasear por el centro, descubrir piezas hechas a mano y resolver los regalos de Reyes apoyando a pequeños artesanos.",
+      "place": "Paseo de Recoletos (entre Colón y Cibeles)",
+      "price": "Acceso libre y gratuito",
+      "cta": "❄️ Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-o1",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🖼️ Exposición · Museo",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Monográfica que reúne más de 130 piezas maestras del pintor ampurdanés junto a documentos y bocetos que indagan en el impacto del psicoanálisis y los sueños en el surrealismo.",
+      "why": "Un refugio cultural cálido e impecable para una tarde de invierno en el Paseo del Prado, con opción de acceso nocturno gratuito los sábados.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8)",
+      "price": "General 14 € (gratis sábados 21:00 a 23:00 h)",
+      "cta": "❄️ Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-o2",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🏺 Alfarería y cerámica",
+      "title": "Iniciación a la alfarería y el torno en Lumbre y Barro",
+      "synopsis": "Taller emblemático en Chamberí con cursos de iniciación tanto al torno alfarero (centrar el barro y levantar tazas o cuencos) como al modelado manual (pellizco, churros y planchas). Ofrecen intensivos de fin de semana y clases regulares para empezar desde cero con materiales y cocciones incluidos.",
+      "why": "Ideal para desconectar con las manos, probar la alfarería sin experiencia previa y llevarte a casa tus propias piezas cocidas y esmaltadas.",
+      "place": "Lumbre y Barro (C/ de Gaztambide, 24, Chamberí, Madrid)",
+      "price": "Consultar tarifa de intensivo o bono mensual",
+      "cta": "🏺 Ver cursos en Lumbre y Barro ↗",
+      "url": "https://www.lumbreybarro.com/"
+    },
+    {
+      "id": "esp-o3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🧶 Manualidades · Tufting",
+      "title": "Taller creativo de tufting (alfombras artesanales) en Apachucharte",
+      "synopsis": "Experiencia práctica de unas 3 horas en la que aprendes a usar la pistola eléctrica de tufting sobre bastidor tensado para crear tu propia alfombra o tapiz de lana personalizado paso a paso, con todos los materiales incluidos.",
+      "why": "Una manualidad distinta y muy adictiva para pasar una tarde entretenida: no exige saber dibujar ni coser y sales con una pieza hecha por ti.",
+      "place": "Apachucharte Espacio Artesano (Arganzuela / Retiro, Madrid)",
+      "price": "Desde ~75 € (bastidor 50×50 / 60×70 cm)",
+      "cta": "🧶 Ver plazas en Apachucharte ↗",
+      "url": "https://www.apachucharte.com/"
+    },
+    {
+      "id": "esp-o4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🕯️ Velas y jabones",
+      "title": "Taller de velas y jabones artesanales en Soap & Candles",
+      "synopsis": "Sesión guiada de unas 2 horas en un ático de Gran Vía donde trabajas ceras vegetales, aceites esenciales, aromas y colorantes para elaborar tus propias velas aromáticas y jabones personalizados y llevártelos listos para casa.",
+      "why": "Plan creativo, tranquilo y sensorial para desconectar sin prisas en pleno centro de Madrid, perfecto tanto para ir sola como en compañía.",
+      "place": "Soap & Candles (Gran Vía, Centro, Madrid)",
+      "price": "Desde ~38,99 € por persona (materiales incluidos)",
+      "cta": "🕯️ Ver talleres en Soap & Candles ↗",
+      "url": "https://soapandcandles.es/"
+    },
+    {
+      "id": "esp-o5",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🎭 Curso de teatro",
+      "title": "Curso de iniciación al teatro e improvisación en Estudio Teatro Madrid",
+      "synopsis": "Clases prácticas para adultos sin experiencia previa centradas en la desinhibición, la voz, el juego dramático y la improvisación en grupo, con ambiente cercano y grupos reducidos.",
+      "why": "Si te apetece probar interpretación desde cero, es una forma genial de soltarse, reírse, conocer gente nueva y vivir el teatro desde dentro.",
+      "place": "Estudio Teatro Madrid (Madrid — consultar sede exacta del grupo)",
+      "price": "Consultar clase de prueba y cuota mensual en web",
+      "cta": "🎭 Ver cursos en Estudio Teatro Madrid ↗",
+      "url": "https://estudioteatromadrid.com/"
+    },
+    {
+      "id": "esp-esc-1",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Mastermind» — Fox in a Box Madrid",
+      "synopsis": "Thriller de investigación criminal centrado en la deducción y la estrategia: deberéis anticiparos a los movimientos de una mente criminal muy peligrosa siguiendo pistas y atando cabos a contrarreloj, completamente sin miedo, sin sustos y sin actores.",
+      "why": "Encaja al 100 % con lo que más te gusta: trama de crimen e investigación estilo serie policiaca, ritmo tenso pero puramente mental y cero terror.",
+      "place": "Fox in a Box Madrid (zona Atocha / Palos de la Frontera, Madrid)",
+      "price": "Desde ~20 € – 30 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver disponibilidad en Fox in a Box ↗",
+      "url": "https://foxinaboxmadrid.com/"
+    },
+    {
+      "id": "esp-esc-2",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Callejón Diggón» — Freak Room",
+      "synopsis": "Aventura mágica inspirada en el universo de Harry Potter y las tiendas secretas ocultas al mundo muggle. Destaca por una ambientación muy cuidada y mecanismos con tecnología integrados para que los hechizos y enigmas cobren vida sin un solo susto.",
+      "why": "Plan redondo de fantasía, magia e ingenio tecnológico en pleno centro de Madrid, con ambiente inmersivo y 0 % terror.",
+      "place": "Freak Room (C/ del Olmo, Centro, Madrid)",
+      "price": "Desde ~20 € – 28 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver reservas en Freak Room ↗",
+      "url": "https://freakroom.es/"
+    },
+    {
+      "id": "esp-esc-3",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Misterio del Quijote» — EXIT Game Madrid",
+      "synopsis": "Juego clásico de misterio e investigación literaria en una de las salas más veteranas y queridas de Madrid: pruebas lógicas impecables, pistas ocultas y una ambientación cuidada al detalle (incluso tiene modo competición en dos salas gemelas).",
+      "why": "Perfecto para disfrutar de pura deducción, calma y buen diseño de enigmas en Chamberí, sin terror ni sobresaltos.",
+      "place": "EXIT Game Madrid (Chamberí, Madrid)",
+      "price": "Desde ~20 € – 30 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver sesiones en EXIT Game ↗",
+      "url": "https://exit-game.es/"
+    },
+    {
+      "id": "esp-g1",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico Navideño de Nuevos Ministerios",
+      "synopsis": "Espacio al aire libre con casetas gourmet y puestos gastronómicos que congrega a obradores de referencia como Alex Cordobés, The Cookie Lab y los churros clásicos de San Ginés, junto a bocados salados de Lhardy y Arzábal.",
+      "why": "Excelente excusa para merendar repostería artesana o tomar un chocolate caliente de calidad en una parada rápida y sin alcohol.",
+      "place": "Explanada de El Corte Inglés Castellana (C/ Raimundo Fernández Villaverde, 65)",
+      "price": "Entrada libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    }
+  ]
+}
