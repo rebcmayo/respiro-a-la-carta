@@ -1,0 +1,1944 @@
+{
+  "meta": {
+    "dateFull": "Miércoles, 30 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "invierno",
+    "seasonIcon": "❄️",
+    "seasonLabel": "Novedades de invierno"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Los jueces avalan las nuevas terrazas y termina la reforma antirruido del puente de Vallecas, mientras 1.460 auxiliares de idiomas volverán a los colegios bilingües el 11 de enero tras un trimestre sin ellos."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "Alberto Núñez Feijóo buscará ser investido presidente el 12 y 13 de enero con 186 votos ya atados (diez sobre la mayoría absoluta), en un cierre de año marcado por las 5.735 muertes en las rutas migratorias hacia España."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "El bombardeo estadounidense en La Habana desata un choque en Naciones Unidas y en el Congreso de Washington, mientras Rusia pide disculpas a Finlandia por un misil desviado y la ciencia completa por fin la lectura del ADN humano."
+    }
+  ],
+  "funFact": {
+    "category": "Cuerpo humano",
+    "emoji": "✨",
+    "stat": "1.000×",
+    "headline": "Tu cuerpo brilla literalmente en la oscuridad, aunque tus ojos no puedan verlo",
+    "text": "Los seres humanos emitimos una luz visible diminuta llamada bioluminiscencia, fruto de las reacciones químicas cotidianas dentro de nuestras células. Es unas 1.000 veces más débil de lo que el ojo puede detectar, pero cámaras científicas ultrasensibles han comprobado que brilla más en el rostro y alcanza su pico a media tarde.",
+    "analogy": "Es como llevar una luciérnaga microscópica encendida bajo la piel: la luz siempre está ahí, pero solo una cámara de laboratorio en oscuridad total logra revelarla."
+  },
+  "charts": {
+    "chartMigracion2026": {
+      "title": "📊 Muertes en rutas migratorias hacia España en 2026 (5.735 en total)",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " víctimas",
+      "labels": [
+        "Ruta atlántica a Canarias",
+        "Resto de rutas hacia España"
+      ],
+      "values": [
+        3893,
+        1842
+      ],
+      "colors": [
+        "#8f342c",
+        "#6b5b53"
+      ]
+    },
+    "chartInvestidura": {
+      "title": "📊 Votos para la investidura de Feijóo (12 y 13 de enero)",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " votos",
+      "labels": [
+        "Votos asegurados (PP, Vox y UPN)",
+        "Mayoría absoluta necesaria"
+      ],
+      "values": [
+        186,
+        176
+      ],
+      "colors": [
+        "#2a5c8a",
+        "#8f5c38"
+      ]
+    },
+    "chartTiempoMadrid": {
+      "title": "📊 Termómetro de hoy en Madrid (sin lluvia ni viento fuerte)",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " °C",
+      "labels": [
+        "Sensación térmica",
+        "Mínima prevista",
+        "Temperatura actual",
+        "Máxima prevista"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        11
+      ],
+      "colors": [
+        "#4f7d9e",
+        "#3b6e94",
+        "#664891",
+        "#c97a3d"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Luz verde judicial a las nuevas terrazas de Madrid: los jueces rechazan los recursos vecinales",
+      "shortSummary": "El Tribunal Superior de Justicia de Madrid ha desestimado las quejas de las asociaciones de vecinos y de una empresa contra la nueva Ordenanza de Terrazas —el reglamento municipal que regula mesas, horarios y espacio en las aceras—. El fallo avala cómo se tramitó la norma tras un primer intento anulado en los tribunales y supone un respiro político para el Ayuntamiento, aunque el debate por el ruido y el espacio peatonal sigue abierto en los barrios.",
+      "longTitle": "Las terrazas de Madrid ganan su primer asalto en los tribunales: por qué los jueces avalan la nueva norma pese a las quejas vecinales",
+      "longLead": "Pocas cosas dividen tanto una calle madrileña como el equilibrio entre tomar algo al sol y poder caminar o dormir en paz. Ahora, la Justicia ha respaldado la segunda versión del reglamento municipal de terrazas y ha frenado, por ahora, el intento de tumbarlo.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Qué han decidido hoy los jueces</h4>",
+        "El Tribunal Superior de Justicia de Madrid (TSJM) —el máximo órgano judicial dentro de la región— ha desestimado los recursos que habían presentado la Federación Regional de Asociaciones Vecinales de Madrid (FRAVM) y una empresa contra la actual Ordenanza Municipal de Terrazas. Según la sentencia, el Ayuntamiento cumplió con la ley al abrir un periodo de información pública —el plazo en que ciudadanos y entidades pueden leer el borrador y presentar objeciones— más largo incluso que el mínimo exigido, y descartó que la norma vulnere las reglas de accesibilidad.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La batalla por las terrazas viene de lejos. Durante y después de la pandemia, el Ayuntamiento de José Luis Martínez-Almeida amplió el espacio que bares y restaurantes podían ocupar en la calle. Cuando intentó plasmar nuevas reglas en una primera modificación de la ordenanza, los tribunales la anularon por defectos en su tramitación. El Consistorio rehízo el texto desde cero para sacar adelante una segunda versión, y las asociaciones vecinales —que temen más ruido nocturno y menos acera libre— llevaron también esta norma a los jueces.",
+        "<h4 class=\"article-subhead\">Dos lecturas opuestas de la misma sentencia</h4>",
+        "El Gobierno municipal ha celebrado el fallo como un respaldo tanto al contenido de la normativa como al proceso de diálogo previo. Desde el movimiento vecinal, en cambio, el malestar de fondo sobre la convivencia en las zonas saturadas de hostelería continúa vivo, ya que el aval judicial se centra en que la tramitación fue correcta y no en eliminar las quejas del día a día en los barrios.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "En la práctica, el fallo mantiene en vigor las reglas actuales para bares, restaurantes y clientes en toda la capital sin el sobresalto de tener que anularlas y volver a empezar. Si los vecinos o la empresa deciden seguir adelante, la única vía pasa por explorar posibles recursos superiores ante el Tribunal Supremo."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una ordenanza municipal y por qué acaba en un tribunal?",
+        "text": "Una ordenanza es como una pequeña ley que aprueba cada ayuntamiento para regular la vida diaria de la ciudad: desde el horario de las terrazas hasta dónde aparcar o reciclar. Si un grupo de vecinos o una empresa cree que se ha aprobado saltándose pasos obligatorios o vulnerando derechos, puede presentar un recurso —pedir a un juez que la revise y, si tiene razón, la anule—."
+      },
+      "whoIsWho": [
+        {
+          "name": "José Luis Martínez-Almeida",
+          "role": "Alcalde de Madrid",
+          "desc": "Encabeza el Ayuntamiento de Madrid, que tuvo que rehacer su regulación de terrazas tras el revés judicial al primer intento y ahora celebra el respaldo del TSJM a la nueva norma.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Mart%C3%ADnez-Almeida"
+        }
+      ],
+      "moreContext": "<p><strong>Claves para entender el fallo:</strong> cuando un tribunal revisa una norma municipal, no solo mira si resulta más o menos popular, sino si siguió correctamente el trámite legal. En este caso, el TSJM destaca que la ciudadanía sí tuvo un plazo adecuado para participar antes de la aprobación final.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — El TSJ de Madrid desestima el recurso de la FRAVM contra las terrazas",
+          "url": "https://www.elmundo.es/madrid/2026/12/29/6b33e7f1e4d4d8fa5d8b458b.html"
+        },
+        {
+          "name": "elDiario.es — Almeida salva la nueva ordenanza de terrazas de Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/almeida-salva-nueva-ordenanza-terrazas-madrid-rechazar-justicia-recursos-vecinales_1_13764263.html"
+        },
+        {
+          "name": "20minutos — El TSJM rechaza los recursos a la nueva ordenanza de terrazas",
+          "url": "https://www.20minutos.es/madrid/justicia-avala-nueva-ordenanza-terrazas-madrid-rechaza-los-recursos-los-vecinos-una-empresa-norma_7078710_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2025/08/04/17543301081126.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Fin de las obras en el Puente de Vallecas: nuevas pantallas y asfalto para bajar el ruido del tráfico",
+      "shortSummary": "El Ayuntamiento de Madrid y Madrid Calle 30 han terminado la reforma integral del paso elevado del Puente de Vallecas, conocido popularmente como el «scalextric». Se han instalado pantallas antirruido más eficientes, asfalto diseñado para amortiguar el sonido y se han saneado las columnas; además, se prevén jardines verticales. Sin embargo, las obras urbanas bajo el puente seguirán hasta 2028 y las asociaciones vecinales mantienen sus críticas al proyecto.",
+      "longTitle": "El «scalextric» de Vallecas se estrena con menos ruido, pero el barrio sigue esperando el cambio de fondo hasta 2028",
+      "longLead": "Vivir pegado a una autovía elevada significa convivir con un zumbido constante día y noche. El Ayuntamiento da por acabada la renovación acústica del Puente de Vallecas, aunque el futuro de lo que ocurre debajo sigue enfrentando al Consistorio con los vecinos.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Qué ha cambiado ya sobre el puente</h4>",
+        "La empresa pública encargada de la M-30, Madrid Calle 30, ha concluido la rehabilitación integral del Puente de Vallecas. Los trabajos, supervisados por la delegada de Obras del Ayuntamiento, han sustituido las antiguas pantallas antirruido por paneles de mayor atenuación acústica —es decir, capaces de absorber mejor el sonido de los coches—, han renovado el asfalto con mezclas específicas para amortiguar el rodaje y han limpiado y reparado las pilas (las columnas que sostienen la estructura). El plan contempla también la instalación de jardines verticales en el entorno.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "El paso elevado del Puente de Vallecas se levantó hace décadas como parte del gran cinturón viario de la M-30, pero con el paso del tiempo se convirtió en una barrera física y sonora que divide los distritos de Retiro y Puente de Vallecas. Mientras una parte de los vecinos llevaba años reclamando derribar la estructura para coser ambos barrios a ras de calle, el Ayuntamiento optó por conservarla y transformarla con medidas para reducir el ruido y remodelar la zona inferior.",
+        "<h4 class=\"article-subhead\">Por qué no todo el mundo aplaude</h4>",
+        "El Ayuntamiento presenta este cierre de obra como un avance importante en la modernización de la infraestructura y en la calidad de vida de la zona. Sin embargo, asociaciones vecinales han sido muy críticas con la reforma general del entorno —algunas llegaron a calificar la propuesta municipal de «tomadura de pelo»— al considerar que maquillar el paso elevado no resuelve la cicatriz urbana que supone el puente.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Aunque los coches ya circulan sobre el nuevo pavimento y tras las nuevas barreras acústicas, la transformación completa del área está lejos de acabar: las actuaciones urbanísticas previstas bajo el paso elevado se alargarán todavía hasta el año 2028."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona el asfalto antirruido?",
+        "text": "Gran parte del estruendo de una carretera no viene solo de los motores, sino del aire que queda atrapado y aplastado entre el neumático y el suelo. El asfalto antirruido utiliza mezclas más porosas —con pequeños huecos invisibles— que dejan escapar ese aire y absorben parte de la vibración, reduciendo el zumbido que llega a las ventanas cercanas."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Ojo a la diferencia de plazos:</strong> la noticia de hoy cierra la rehabilitación estructural y acústica del propio puente (pantallas, pavimento y pilas), pero no pone fin a toda la obra en el barrio, ya que los trabajos en la parte inferior continuarán hasta 2028.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — El Puente de Vallecas estrena pantallas y asfalto antirruido",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b33b9dce85eceb6068b4575.html"
+        },
+        {
+          "name": "ABC — Fin de las obras del Puente de Vallecas",
+          "url": "https://www.abc.es/espana/madrid/fin-obras-puente-vallecas-estrena-pantallas-antirruido-20261229135726-nt.html"
+        },
+        {
+          "name": "elDiario.es — Termina la amortiguación del ruido en el «scalextric» de Vallecas",
+          "url": "https://www.eldiario.es/madrid/somos/ayuntamiento-madrid-da-terminada-amortiguacion-ruido-trafico-scalextric-vallecas_1_13765079.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985520955465.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Tuberías rotas y una factura de agua de casi 300.000 euros: la pesadilla vecinal junto a las obras de la A-5",
+      "shortSummary": "Un total de 253 vecinos de una colonia de Campamento, situada junto a la boca del túnel en construcción de la A-5, denuncian haber sufrido tuberías rotas, grietas y un desfase enorme en el recibo del agua. Según cuentan, el Canal de Isabel II llegó a reclamarles cerca de 300.000 euros. Ahora pagan la deuda a plazos y piden al Ayuntamiento que asuma unos gastos que achacan a las obras.",
+      "longTitle": "«El Canal nos reclamaba casi 300.000 euros»: el pulso de 253 vecinos de Campamento por los daños colaterales de las obras de la A-5",
+      "longLead": "Detrás de cualquier gran reforma urbana hay personas que viven literalmente al borde de la excavadora. En Campamento, una comunidad vecinal se ha encontrado pagando a plazos un recibo de agua descomunal mientras reclama al Ayuntamiento que se haga responsable.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Un recibo difícil de creer</h4>",
+        "Una colonia de 253 vecinos en el entorno de Campamento, pegada a la boca del túnel de las obras de la autovía A-5, se enfrenta a una situación límite. Según la denuncia vecinal recogida por *El Mundo*, la comunidad ha acumulado roturas de tuberías y desperfectos en los edificios —a los que describen incluso como «grietas fantasma»— que desembocaron en una reclamación económica desorbitada: el Canal de Isabel II, la empresa pública que suministra el agua en Madrid, llegó a exigirles casi 300.000 euros.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Las obras de transformación y soterramiento de la A-5 buscan meter bajo tierra un tramo clave de una de las entradas más transitadas y ruidosas al suroeste de Madrid. Sin embargo, excavar grandes túneles tan cerca de viviendas ya construidas implica movimientos de tierra y alteraciones en el subsuelo que pueden afectar a infraestructuras viejas como cañerías o cimientos si se producen filtraciones o roturas.",
+        "<h4 class=\"article-subhead\">Pagar primero y reclamar después</h4>",
+        "Para evitar cortes o recargos mayores mientras intentan que alguien reconozca el origen del problema, los propios residentes aseguran que están abonando esos gastos a plazos. Su reclamación apunta directamente al Ayuntamiento de Madrid, al que piden que asuma una factura que consideran consecuencia directa de los trabajos de la A-5 y no de un consumo normal ni de un descuido doméstico.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Casos como el de Campamento recuerdan un debate clásico en las grandes ciudades: quién paga los desperfectos imprevistos cuando una obra pública choca con viviendas privadas. La clave técnica estará en determinar con informes periciales si la pérdida masiva de agua fue causada por la obra del túnel o por el estado previo de las tuberías vecinales."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué una tubería rota puede disparar el recibo del agua así?",
+        "text": "Cuando una cañería subterránea se agrieta en el lado privado del contador —antes o después de la llave de paso de una comunidad—, el agua se filtra silenciosamente hacia la tierra día y noche sin que nadie la vea salir por un grifo. Si el escape dura semanas o meses, el contador sigue sumando litros y genera facturas de decenas o cientos de miles de euros."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es el Canal de Isabel II?</strong> Es la empresa pública encargada de gestionar el agua potable y el saneamiento en la Comunidad de Madrid. Cualquier fuga registrada tras el contador comunitario aparece reflejada en su factura, aunque el origen del fallo esté todavía en discusión.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Tuberías rotas y «megafactura» de agua por las obras de la A-5 en Campamento",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b33f953e9cf4a8a658b45a5.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985684593673.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Muere la mujer de 30 años estrangulada en un hotel de Tetuán; su pareja está detenida",
+      "shortSummary": "La mujer de 30 años que fue trasladada en estado crítico al hospital de La Paz tras sufrir un presunto estrangulamiento en una habitación de hotel del distrito madrileño de Tetuán ha fallecido finalmente. La Policía Nacional detuvo en el mismo lugar de los hechos a su pareja, un hombre de 33 años, como presunto autor de la agresión mortal.",
+      "longTitle": "Fallece en el hospital La Paz la mujer estrangulada en un hotel de Tetuán: la Policía mantiene detenido a su pareja",
+      "longLead": "Los médicos del hospital de La Paz no pudieron salvar la vida de la víctima, una mujer de 30 años que ingresó en estado crítico tras la agresión ocurrida en un hotel madrileño. El hombre con el que mantenía una relación fue arrestado en el propio establecimiento.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Qué ocurrió en el hotel</h4>",
+        "Los servicios de emergencia y la Policía Nacional intervinieron en una habitación de un hotel del distrito de Tetuán, donde localizaron a la víctima inconsciente y en parada cardiorrespiratoria —cuando el corazón y la respiración se detienen—. Tras ser atendida de urgencia en el lugar, fue trasladada al hospital universitario de La Paz, donde terminó falleciendo debido a la gravedad de las lesiones provocadas por el estrangulamiento.",
+        "<h4 class=\"article-subhead\">La detención y la investigación</h4>",
+        "La Policía Nacional arrestó en el mismo establecimiento a un hombre de 33 años, de nacionalidad rumana, como presunto autor de la agresión. Según han confirmado fuentes policiales a varios medios, el detenido mantenía una relación con la víctima, una mujer de 30 años de nacionalidad colombiana.",
+        "<h4 class=\"article-subhead\">Qué pasa ahora en la causa</h4>",
+        "Con el fallecimiento de la víctima, la investigación da un salto de gravedad penal, ya que los hechos pasan a investigarse como un posible homicidio o asesinato en el ámbito de la pareja. Será la investigación judicial y la autopsia —el examen médico que determina la causa exacta de la muerte— las que fijen las circunstancias concretas antes de que el detenido pase a disposición del juez."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Teléfono de ayuda gratuita y confidencial:</strong> si conoces o sospechas de un caso de violencia en la pareja, el número <strong>016</strong> atiende las 24 horas en España, es gratuito y no deja rastro en la factura del teléfono (aunque conviene borrarlo del registro de llamadas). En una emergencia inmediata, el número es el <strong>112</strong>.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Muere la mujer estrangulada por su pareja en un hotel de Madrid",
+          "url": "https://www.elmundo.es/madrid/2026/12/29/6b3382dffc6c83ba668b458e.html"
+        },
+        {
+          "name": "ABC — Muere en el hospital la mujer estrangulada en un hotel de Tetuán",
+          "url": "https://www.abc.es/espana/madrid/policia-samur-reaniman-mujer-anos-tras-sufrir-20261229101111-nt.html"
+        },
+        {
+          "name": "elDiario.es — Muere la mujer presuntamente estrangulada en un hotel de Tetuán",
+          "url": "https://www.eldiario.es/madrid/somos/tetuan/detenido-hombre-33-anos-estrangular-mujer-dejarla-inconsciente-hotel-tetuan_1_13763976.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985384919492.png",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Rescatan a una mujer de 64 años con alzhéimer encerrada un mes en su casa de Moscardó convertida en narcopiso",
+      "shortSummary": "Agentes de paisano de la Policía Nacional acudieron de noche a una vivienda del barrio madrileño de Moscardó tras detectar el continuo ir y venir de consumidores de droga. Dentro encontraron a una mujer de 64 años con alzhéimer que había permanecido encerrada durante un mes mientras su propio hogar se utilizaba como narcopiso. Al ser liberada, la víctima resumió el alivio en una frase: «Por fin salgo de aquí».",
+      "longTitle": "«Por fin salgo de aquí»: el rescate policial de una mujer con alzhéimer tras un mes encerrada en su propio piso convertido en narcopiso",
+      "longLead": "El trasiego nocturno de personas en un portal del barrio de Moscardó hizo saltar las alarmas. Lo que parecía un punto más de venta de droga escondía en realidad la retención de una vecina de 64 años especialmente vulnerable.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">La pista que llevó hasta el portal</h4>",
+        "Hacia las 22.30 horas del pasado domingo 20 de diciembre, siete agentes de paisano de la Policía Nacional —integrados en una pequeña unidad conocida como «Tango»— se desplazaron hasta el número 5 de la calle de Salasierra, en el barrio de Moscardó (distrito de Usera). La señal que llamó la atención de quienes mejor conocen la zona fue el constante peregrinaje de toxicómanos entrando y saliendo del lugar.",
+        "<h4 class=\"article-subhead\">Un piso secuestrado para vender droga</h4>",
+        "Según relata *ABC*, el interior de la vivienda había sido convertido en un narcopiso —un domicilio particular ocupado o utilizado de forma ilegal para vender y consumir drogas—. Pero la gravedad de la intervención iba mucho más allá del menudeo: su moradora, una mujer de 64 años con alzhéimer, llevaba un mes encerrada allí contra su voluntad. Al ser rescatada por los policías, expresó su alivio con una sola frase: «Por fin salgo de aquí».",
+        "<h4 class=\"article-subhead\">Por qué este tipo de delitos preocupan cada vez más</h4>",
+        "Más allá del golpe al tráfico de drogas en el barrio, este caso pone de relieve un fenómeno especialmente cruel: aprovechar la vulnerabilidad física o cognitiva de personas mayores que viven solas para hacerse con sus pisos. Los investigadores suelen recordar la importancia de avisar cuanto antes a la policía cuando los vecinos notan cambios bruscos en el movimiento de un portal o dejan de ver a una persona mayor que solía hacer vida en la calle."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es un agente de paisano:</strong> son policías que trabajan vestidos de calle, sin uniforme ni coche rotulado, para poder observar movimientos sospechosos en barrios residenciales sin alertar a quienes cometen el delito.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Encierran un mes a una mujer con alzhéimer para convertir su casa en narcopiso",
+          "url": "https://www.abc.es/espana/madrid/encierran-mes-mujer-anos-alzheimer-convertir-casa-20261230011030-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/29/salasierra-RSmVqTsNLsvdO5pPNFevE2K-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Pintan de verde el histórico toro de Osborne de la A-1 en plena huelga indefinida del profesorado madrileño",
+      "shortSummary": "Dos colectivos reivindicativos han pintado de verde la célebre silueta del toro de Osborne en Cabanillas de la Sierra (junto a la A-1) para apoyar la huelga indefinida de los profesores en Madrid. La acción, que coincide con movilizaciones navideñas del sector docente, ha reabierto el debate entre el derecho a la protesta por la educación pública y la conservación de un emblema protegido por su valor histórico.",
+      "longTitle": "El toro de Osborne de la A-1 amanece pintado de verde: así se cuela la huelga de profesores en plena carretera de Navidad",
+      "longLead": "El verde es desde hace años el color símbolo de la defensa de la educación pública en Madrid. Esta semana ha saltado de las camisetas y las pancartas a uno de los iconos más reconocibles del paisaje junto a la autovía A-1.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Una protesta visible a kilómetros</h4>",
+        "Los colectivos Menos Lectivas y Acciones en Alturas han transformado la silueta negra del toro de Osborne situada en Cabanillas de la Sierra, junto a la A-1, pintándola de verde. La acción forma parte de las movilizaciones vinculadas a la huelga indefinida que mantiene el profesorado madrileño y busca mantener el foco mediático incluso durante las vacaciones escolares de Navidad.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Las protestas educativas en Madrid no han parado por las fiestas. En paralelo a esta acción llamativa en la carretera, los docentes han organizado concentraciones con tono festivo y reivindicativo —incluidos villancicos y una cabalgata por el centro— y preparan nuevas marchas entre Cibeles y la Plaza de España. Su objetivo es visibilizar reclamaciones laborales como la reducción de horas lectivas (el tiempo que el profesor pasa impartiendo clase directa frente al aula, dejando margen para preparar temarios, corregir y coordinarse).",
+        "<h4 class=\"article-subhead\">El choque con la protección del patrimonio</h4>",
+        "La intervención en Cabanillas de la Sierra tiene una arista delicada: aunque los toros de Osborne nacieron en los años cincuenta como simples vallas publicitarias de brandy, con el tiempo perdieron el texto y fueron protegidos en España por su valor histórico y paisajístico. De ahí que la acción divida opiniones entre quienes aplauden su impacto para que se escuche a los docentes y quienes cuestionan alterar un elemento protegido."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué reclaman los profesores cuando hablan de «horas lectivas»?",
+        "text": "La jornada de un docente no se limita al tiempo que pasa hablando en la pizarra. Las horas lectivas son solo las de clase directa con alumnos; el resto se dedica a preparar ejercicios, corregir exámenes, atender a familias y hacer tutorías. Reducir las horas lectivas busca que tengan más tiempo para atender mejor a cada clase sin alargar su jornada real fuera del horario oficial."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Por qué el toro sigue en pie sin marca:</strong> cuando se prohibió la publicidad en carreteras fuera de los cascos urbanos, las vallas gigantes de Osborne iban a retirarse, pero una movilización social y varias sentencias las mantuvieron sin letras como patrimonio cultural y paisaje icónico.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Pintan de verde el toro de Osborne de la A-1 por la educación pública",
+          "url": "https://www.elmundo.es/madrid/2026/12/29/6b342955e85ece51208b4591.html"
+        },
+        {
+          "name": "20minutos — Los profesores prosiguen sus protestas en Navidad",
+          "url": "https://www.20minutos.es/madrid/los-profesores-huelga-prosiguen-con-sus-protestas-durante-navidad-con-cabalgata-centro-madrid-villancicos-san-silvestre_7078276_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985810584311.png",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Tras un trimestre sin clases de conversación, 1.460 auxiliares de idiomas volverán a los colegios bilingües el 11 de enero",
+      "shortSummary": "Al terminar las vacaciones de Navidad, los colegios e institutos bilingües de la Comunidad de Madrid recuperarán a los auxiliares de conversación —nativos que ayudan al alumnado a practicar idiomas en clase—. El Gobierno regional incorpora 1.460 efectivos a través de su programa propio para inglés, francés, alemán e italiano, después de un primer trimestre del curso sin este apoyo.",
+      "longTitle": "Vuelven los auxiliares de idiomas a las aulas de Madrid: qué cambia desde el 11 de enero tras un trimestre en blanco",
+      "longLead": "Las familias de colegios e institutos bilingües de Madrid ya tienen fecha para recuperar una pieza clave del día a día en clase: el apoyo oral en lenguas extranjeras volverá justo al arrancar el segundo trimestre.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Regreso marcado en el calendario escolar</h4>",
+        "La Comunidad de Madrid incorporará a partir del 11 de enero a 1.460 auxiliares de idiomas dentro de su programa propio de conversación. Con su llegada, una vez concluidas las vacaciones de Navidad, los estudiantes de centros bilingües retomarán las sesiones prácticas de apoyo en inglés, francés, alemán e italiano.",
+        "<h4 class=\"article-subhead\">Por qué esta figura importa en clase</h4>",
+        "Un auxiliar de conversación no sustituye al profesor titular ni pone notas: suele ser un hablante nativo o con un dominio muy alto del idioma que se dedica a ayudar a los alumnos a soltarse hablando, afinar la pronunciación y perder el miedo a equivocarse. Perder ese apoyo durante todo el primer trimestre había dejado a muchos centros bilingües operando solo con el profesorado habitual.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "La vuelta escalonada de estos 1.460 profesionales permite encarar la segunda mitad del curso con mayor refuerzo práctico, aunque las familias y los centros estarán atentos a que la incorporación se complete con rapidez y sin nuevos retrasos desde el primer día de clase de enero."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos — Los auxiliares de idiomas volverán a los centros bilingües el 11 de enero",
+          "url": "https://www.20minutos.es/madrid/los-auxiliares-idiomas-empezaran-volver-los-colegios-institutos-bilinguees-madrid-11-enero-tras-un-trimestre-sin-clases_7078707_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b3394cfd08095-36471964.jpeg",
+      "imageCaption": "Imagen vía 20minutos"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Tiempo en Madrid: miércoles frío y nuboso (3°C a 11°C), sin lluvia ni viento fuerte",
+      "shortSummary": "Madrid arranca este miércoles con cielo nuboso, ambiente frío (3°C actuales y sensación térmica de 1°C) y sin avisos activos de AEMET. La máxima rondará los 11°C y la mínima bajará hasta los 2°C, con viento casi nulo (2 km/h) y sin precipitaciones. De cara a Nochevieja y Año Nuevo seguirá seco y fresco, antes de un fin de semana algo más templado.",
+      "longTitle": "El tiempo en Madrid hoy y para despedir el año: frío seco en Nochevieja y termómetros al alza desde el domingo",
+      "longLead": "Jornada gris pero tranquila en la capital: abrigo imprescindible a primera hora y por la noche, aunque sin rastro de paraguas ni rachas molestas.",
+      "longParagraphs": [
+        "Hoy miércoles predomina el cielo nuboso en Madrid, con 3°C de temperatura actual (sensación de 1°C), mínima de 2°C y máxima de 11°C. No se espera lluvia (0 mm), el viento apenas sopla a 2 km/h y la AEMET mantiene el nivel verde sin alertas activas.",
+        "Para Nochevieja (jueves 31) se prevén intervalos de nubes y claros entre 3°C y 10°C sin lluvia (0%), y el día de Año Nuevo (viernes 1) seguirá nuboso y seco con mínima de 1°C y máxima de 10°C. A partir del sábado vuelve una ligera probabilidad de chubascos (20%–25%) y las temperaturas subirán con claridad hasta alcanzar los 18°C el lunes 4, antes de dar paso a la niebla el martes 5."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "3°C",
+        "nowIcon": "☁️",
+        "nowCondition": "Nuboso",
+        "feelsLike": "1°C",
+        "maxTemp": "11°C",
+        "minTemp": "2°C",
+        "rain": "0 mm",
+        "wind": "2 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Jue 31",
+            "icon": "⛅",
+            "max": "10°",
+            "min": "3°",
+            "rain": "0%"
+          },
+          {
+            "day": "Vie 1",
+            "icon": "☁️",
+            "max": "10°",
+            "min": "1°",
+            "rain": "0%"
+          },
+          {
+            "day": "Sáb 2",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "4°",
+            "rain": "20%"
+          },
+          {
+            "day": "Dom 3",
+            "icon": "☁️",
+            "max": "14°",
+            "min": "9°",
+            "rain": "25%"
+          },
+          {
+            "day": "Lun 4",
+            "icon": "☁️",
+            "max": "18°",
+            "min": "10°",
+            "rain": "10%"
+          },
+          {
+            "day": "Mar 5",
+            "icon": "🌫️",
+            "max": "14°",
+            "min": "4°",
+            "rain": "3%"
+          }
+        ]
+      },
+      "chartId": "chartTiempoMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "El eucalipto adelanta al pino en Galicia pese a la moratoria para frenarlo",
+      "shortSummary": "El árbol más polémico del monte gallego gana todavía más terreno y supera en superficie al pino, pese a la moratoria (una pausa temporal a nuevas plantaciones). El dato reabre el eterno choque entre quienes defienden su rentabilidad rápida para el medio rural y quienes alertan de riesgos para la biodiversidad y los incendios.",
+      "longTitle": "El eucalipto conquista más monte gallego y deja atrás al pino aunque siga vigente el freno legal",
+      "longLead": "Ni la moratoria aprobada para contener su expansión ha conseguido detener la tendencia: el eucalipto sigue avanzando en Galicia hasta consolidarse por delante del pino.",
+      "longParagraphs": [
+        "El paisaje forestal gallego continúa transformándose en silencio. Según los últimos datos recogidos por la prensa especializada del campo gallego, la superficie ocupada por el eucalipto consolida su tendencia al alza y supera ya a la del pino, uno de los árboles históricos de la comunidad.",
+        "La noticia llama especialmente la atención porque en Galicia existe una moratoria sobre esta especie —es decir, una prohibición temporal de hacer nuevas plantaciones en tierras donde antes no la había— diseñada precisamente para poner orden en el monte y dar tiempo a planificar su futuro.",
+        "<h4 class=\"article-subhead\">De qué va esto (y por qué divide tanto a Galicia)</h4>",
+        "El debate lleva décadas encendido porque toca el bolsillo de miles de familias y la salud del territorio al mismo tiempo. En Galicia, buena parte del monte pertenece a pequeños propietarios particulares. Para muchos de ellos, el eucalipto es una salida económica directa: crece muchísimo más rápido que un roble o un castaño, exige menos espera y tiene demanda asegurada en la industria del papel y la celulosa.",
+        "En el lado contrario, asociaciones ecologistas, parte de la comunidad científica y defensores del bosque autóctono sostienen que extender demasiado un solo tipo de árbol empobrece el suelo, reduce la diversidad de fauna y flora y complica la prevención de incendios cuando las parcelas se abandonan o no se limpian a tiempo.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Que el eucalipto supere al pino sin que la moratoria frene su avance obliga a la Administración y al sector forestal a revisar qué está fallando en el control sobre el terreno. En juego no solo está la estampa verde de la comunidad, sino el modelo económico rural y la resistencia de los montes gallegos frente a olas de calor e incendios en las próximas décadas."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una «moratoria» en el monte?",
+        "text": "Una moratoria es una pausa temporal impuesta por ley. En el caso del eucalipto, no obliga a arrancar los árboles que ya existen, sino que congela la posibilidad de plantar otros nuevos en parcelas distintas mientras las autoridades estudian nuevas normas."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Pino frente a eucalipto:</strong> el pino gallego y el pino del país crecen a un ritmo intermedio y alimentan principalmente a los aserraderos de madera de construcción y mobiliario, mientras que el eucalipto ofrece ciclos de corta mucho más cortos orientados sobre todo a pasta de papel y tableros.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Eucalipto y pino en Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/forestal/2026/12/29/superficie-eucalipto-consolida-tendencia-alza-supera-pino/00031798573623883508409.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/71nx73TPl5uYzEr4LlNX-E5VhQI=/768x/2026/12/29/00121798574162530355802/Foto/L_20260113_145309000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Esperar casi una semana para el médico de cabecera: las Navidades atascan las citas en Galicia",
+      "shortSummary": "La mitad de los médicos de familia gallegos no tienen huecos libres antes de cuatro días hábiles, según el balance de estas fiestas. Los festivos y las vacaciones del personal condicionan las agendas en los centros de salud y alargan la espera cuando coinciden con catarros de invierno.",
+      "longTitle": "Cita en el centro de salud en plena Navidad: la mitad de los médicos de familia superan los cuatro días hábiles de espera",
+      "longLead": "Pedir consulta en Atención Primaria durante los últimos días del año se convierte en una prueba de paciencia: festivos en mitad de la semana y vacaciones encogen el margen de las agendas médicas.",
+      "longParagraphs": [
+        "Quien intente estos días reservar cita con su médico de familia en Galicia se encontrará en muchos casos con el calendario más apretado de lo habitual. La mitad de los facultativos de Atención Primaria —la primera puerta de entrada a la sanidad pública— no cuentan ahora mismo con huecos libres antes de cuatro días hábiles.",
+        "Cuando se habla de días hábiles, el tiempo real en la pared se estira todavía más. A diferencia de los días naturales (que cuentan lunes a domingo), los hábiles excluyen fines de semana y festivos como Nochebuena, Navidad o Año Nuevo. Por eso, cuatro días hábiles de espera pueden traducirse fácilmente en casi una semana completa hasta entrar en consulta.",
+        "<h4 class=\"article-subhead\">Qué hay detrás del cuello de botella navideño</h4>",
+        "La presión sobre las agendas responde a una combinación clásica de finales de diciembre: los días festivos recortan el número de jornadas laborables disponibles y las vacaciones reglamentarias del personal sanitario obligan a reorganizar plantillas, cubrir bajas y repartir pacientes entre compañeros.",
+        "Todo ello coincide con una época del año en la que aumentan las infecciones respiratorias, los catarros y las descompensaciones derivadas del frío y de las reuniones familiares en espacios cerrados.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué conviene tener en cuenta)</h4>",
+        "En Galicia, el Sergas (Servicio Gallego de Salud) es el encargado de organizar estos centros y los Puntos de Atención Continuada (PAC), pensados para urgencias fuera del horario habitual. Para la ciudadanía, el cuello de botella navideño recuerda la conveniencia de anticipar trámites rutinarios —como la renovación de recetas crónicas— antes de los puentes y reservar las urgencias para síntomas que no pueden esperar al turno ordinario."
+      ],
+      "beginnerBox": {
+        "title": "Días hábiles frente a días naturales",
+        "text": "Los días naturales son todos los del calendario sin excepción, incluidos sábados, domingos y festivos. Los días hábiles solo cuentan las jornadas laborables (habitualmente de lunes a viernes sin festivos), por eso una demora de «4 días hábiles» en plena Navidad suele ser bastante más larga en la práctica."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Atención Primaria:</strong> es el primer nivel de la sanidad pública (médicos de cabecera, pediatras y enfermería de centro de salud). Cuando las esperas superan varios días, parte de los pacientes acaba acudiendo a urgencias hospitalarias o a los PAC, aumentando la carga en esos servicios.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Demoras en centros de salud",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/30/solo-mitad-medicos-familia-citas-libres-4-dias-habiles/0003_202612G30P12991.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/v5ecAQsj5t1ZHlEsj2qUIugcnlA=/768x/2026/12/29/00121798563722966598849/Foto/i_20261014_134941001.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "El PP mira hacia Madrid para desatascar cuanto antes su candidato a la alcaldía de Ourense",
+      "shortSummary": "El partido busca cerrar rápido quién liderará su lista para gobernar la ciudad de Ourense y ha puesto el foco en el Congreso de los Diputados. Uno de los nombres que suena con más fuerza es el del diputado Roberto González, quien asegura estar «a disposición del partido».",
+      "longTitle": "Ourense busca alcaldable en Madrid: el PP baraja tirar del diputado Roberto González para cerrar la lista",
+      "longLead": "En pleno cierre de año, los populares gallegos quieren resolver cuanto antes la incógnita de su cartel electoral en la capital ourensana y miran hacia la bancada del Congreso.",
+      "longParagraphs": [
+        "La carrera por definir quién aspirará a gobernar el Ayuntamiento de Ourense acelera antes de que empiece el nuevo año. El Partido Popular quiere dejar cerrado con rapidez su candidato a la alcaldía y, para lograrlo, ha dirigido la mirada hacia Madrid, donde varios perfiles ourensanos ocupan puestos de responsabilidad estatal.",
+        "Entre los nombres que han quedado encima de la mesa destaca el del diputado nacional Roberto González. Consultado sobre esa posibilidad, el parlamentario evitó cerrar la puerta y respondió con una fórmula habitual en política: «Estoy a disposición del partido».",
+        "<h4 class=\"article-subhead\">De qué va esto (por qué los partidos corren tanto)</h4>",
+        "En una ciudad media, elegir pronto a quien encabezará la candidatura municipal no es un detalle menor. Da margen al aspirante para recorrer barrios, recomponer equipos locales, presentar propuestas propias y ganar reconocimiento entre los vecinos antes de que llegue la campaña electoral.",
+        "Optar por un diputado en Madrid suele interpretarse como una búsqueda de proyección, experiencia institucional y sintonía directa con la dirección nacional del partido, aunque también obliga a equilibrar el peso de las agrupaciones locales y provinciales en Galicia.",
+        "<h4 class=\"article-subhead\">Qué puede pasar ahora</h4>",
+        "La decisión final marcará la estrategia del PP en la provincia de Ourense durante los próximos meses. Mientras se confirma si el elegido sale finalmente del Congreso o de la política local, el resto de formaciones observan el movimiento sabiendo que un cambio de liderazgo siempre reordena el tablero del pleno municipal."
+      ],
+      "beginnerBox": {
+        "title": "Qué significa «ser cabeza de lista» municipal",
+        "text": "En unas elecciones locales, los vecinos votan a una lista cerrada de concejales. El número uno de la lista suele ser el aspirante a alcalde o alcaldesa, que luego necesitará mayoría en el pleno municipal —propia o mediante pactos— para tomar el bastón de mando."
+      },
+      "whoIsWho": [
+        {
+          "name": "Roberto González",
+          "role": "Diputado del PP en el Congreso por Ourense",
+          "desc": "Parlamentario que ocupa un escaño en Madrid y cuyo nombre destaca en las quinielas de su partido para encabezar la candidatura popular a la alcaldía de Ourense.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Candidato del PP en Ourense",
+          "url": "https://www.lavozdegalicia.es/noticia/ourense/ourense/2026/12/29/pp-apunta-madrid-cerrar-rapido-candidato-alcaldia-ourense/00031798567970624544488.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/nSZYOxSzaPfnHQQRFLKvxYFfjZA=/768x/2026/12/29/00121798568002547324965/Foto/asdf143124.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Vigo congela los precios del autobús urbano Vitrasa durante todo 2027",
+      "shortSummary": "El Ayuntamiento de Vigo mantiene sin cambios las tarifas del transporte público para el próximo año, evitando la subida anual habitual. La medida alivia el bolsillo de miles de viajeros diarios en un contexto en el que el coste de la vida sigue pesando en las economías familiares.",
+      "longTitle": "Respiro para el transporte diario en Vigo: el autobús urbano no subirá de precio en 2027",
+      "longLead": "El Ayuntamiento vigués ha decidido congelar las tarifas de Vitrasa para el año que entra, de modo que los billetes costarán exactamente lo mismo que en 2026.",
+      "longParagraphs": [
+        "La vuelta a la rutina en enero traerá al menos un pequeño alivio para quienes dependen del autobús en Vigo. El Ayuntamiento ha confirmado que congelará los precios de Vitrasa durante todo 2027, lo que significa que no se aplicará ninguna subida anual en el billete.",
+        "En términos prácticos, la decisión mantiene intacto el cuadro tarifario vigente este año para evitar trasladar a los pasajeros un incremento vinculado al encarecimiento general de los costes.",
+        "<h4 class=\"article-subhead\">Cómo se decide cuánto cuesta un autobús municipal</h4>",
+        "Aunque el autobús lleva el nombre de una empresa operadora —en el caso vigués, Vitrasa, que gestiona el servicio mediante una concesión administrativa (un contrato por el que el Ayuntamiento encarga a una compañía explotar el transporte público)—, las tarifas máximas las autoriza el propio gobierno local.",
+        "Cada final de año, los ayuntamientos tienen que cuadrar una ecuación delicada: o suben ligeramente el billete para compensar el precio del combustible, el mantenimiento y los salarios, o mantienen la tarifa congelada asumiendo un mayor esfuerzo con dinero público para seguir animando a la ciudadanía a dejar el coche en casa.",
+        "<h4 class=\"article-subhead\">Por qué importa para el día a día</h4>",
+        "Para estudiantes, jubilados y trabajadores que hacen varios trayectos al día, evitar una subida anual supone contener un gasto fijo mensual. Además, en ciudades grandes como Vigo, mantener precios estables busca sostener el uso del transporte colectivo frente al tráfico privado y las emisiones."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una «congelación de tarifas»?",
+        "text": "Significa mantener un precio exactamente igual que el año anterior, renunciando a subirlo aunque haya subido el coste de la vida (la inflación) o los gastos de la empresa que presta el servicio."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Congelación de Vitrasa",
+          "url": "https://www.atlantico.net/vigo/concello-congela-precios-vitrasa-2027_1_20261229-4546143.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/f3cd4f23-903a-49c8-905c-7b4fe046f7f1_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Orden de alejamiento mutuo para la pareja investigada por una agresión en Poio",
+      "shortSummary": "La jueza ha dejado en libertad a la mujer que había sido detenida tras un altercado en Poio (Pontevedra), pero mantiene bajo investigación tanto a ella como a su pareja por presuntos delitos de lesiones. Como medida cautelar, ninguno podrá acercarse al otro mientras avanza la causa.",
+      "longTitle": "La jueza deja en libertad a la detenida en Poio e investiga a los dos miembros de la pareja por lesiones",
+      "longLead": "Un juzgado ha decretado una orden de alejamiento mutuo tras una agresión ocurrida en el municipio pontevedrés de Poio mientras se esclarece lo sucedido.",
+      "longParagraphs": [
+        "El incidente ocurrido en Poio (Pontevedra) ha pasado ahora al terreno de la investigación judicial. La jueza encargada del caso acordó dejar en libertad a la mujer que había sido detenida y, al mismo tiempo, dictó una orden de alejamiento mutuo entre ambos integrantes de la pareja.",
+        "Según la resolución judicial conocida tras la comparecencia, tanto la mujer como su pareja figuran como investigados por presuntos delitos de lesiones, una calificación legal que se utiliza cuando alguien sufre un daño físico o psíquico que requiere atención o investigación penal.",
+        "<h4 class=\"article-subhead\">Qué significa exactamente esta situación judicial</h4>",
+        "Cuando un juzgado pone a dos personas bajo la etiqueta de investigadas —el término que sustituyó hace años al antiguo «imputado»—, no está declarando a nadie culpable ni dictando sentencia. Significa que existen indicios suficientes para abrir diligencias (es decir, recabar partes médicos, declaraciones y pruebas) permitiendo a ambas partes defenderse con abogado desde el primer minuto.",
+        "Del mismo modo, la orden de alejamiento mutuo no es una condena definitiva, sino una medida cautelar: una precaución temporal que obliga a los implicados a no acercarse ni comunicarse entre sí para evitar nuevos enfrentamientos mientras el juzgado determina qué ocurrió exactamente.",
+        "<h4 class=\"article-subhead\">Qué puede pasar ahora</h4>",
+        "Durante las próximas semanas, el juzgado reunirá los informes policiales y médicos para reconstruir cómo empezó la agresión y qué papel desempeñó cada persona. A partir de ahí decidirá si el caso se archiva, si se juzga por separado o si llega finalmente a juicio oral."
+      ],
+      "beginnerBox": {
+        "title": "«Investigado» no significa culpable",
+        "text": "En España, estar investigado es una garantía legal: te permite saber por qué te estudia un juez y contar con abogado desde el principio. Solo una sentencia firme tras un juicio puede declarar a alguien culpable de un delito."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Delito de lesiones y orden de alejamiento:</strong> el Código Penal castiga causar daño a la salud física o mental de otra persona. Para proteger la seguridad durante la investigación, el juez puede prohibir acercarse a un domicilio, centro de trabajo o persona a una distancia determinada.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Investigación en Poio",
+          "url": "https://www.atlantico.net/pontevedra/investigan-miembros-pareja-agresion-poio_1_20261229-4546581.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/53cc1992-9722-424f-ae77-b0290aa797f9_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "Choque político en Boiro por el contrato de ayuda a domicilio para mayores y dependientes",
+      "shortSummary": "El grupo municipal opositor Boiro Novo denuncia que el Ayuntamiento termina 2026 sin sacar a concurso el nuevo contrato del SAF, el servicio público que cuida en casa a personas mayores o dependientes. La queja pone el foco en cómo se planifica una prestación esencial para decenas de familias.",
+      "longTitle": "Boiro Novo acusa al Ayuntamiento de cerrar el año sin licitar el nuevo contrato de ayuda a domicilio",
+      "longLead": "El reloj de 2026 se agota y la oposición municipal en Boiro señala un pendiente sensible: el concurso público para renovar el Servicio de Ayuda en el Hogar (SAF) sigue sin lanzarse.",
+      "longParagraphs": [
+        "El servicio que permite a muchas personas mayores y dependientes seguir viviendo en sus propias casas ha saltado al primer plano político en Boiro. El partido opositor Boiro Novo ha denunciado públicamente que el Ayuntamiento llega al final del año sin haber licitado el nuevo contrato del Servicio de Ayuda en el Hogar (SAF).",
+        "En la administración local, licitar un contrato significa sacar a concurso abierto un servicio público: el consistorio redacta unas condiciones de calidad y un presupuesto, y abre un plazo para que las empresas especializadas presenten sus ofertas en igualdad de condiciones.",
+        "<h4 class=\"article-subhead\">De qué va esto (por qué importa el SAF)</h4>",
+        "Aunque se conozca habitualmente por sus siglas —SAF—, se trata de una de las herramientas sociales más cercanas que existen en un municipio gallego. Trabajadoras formadas acuden al domicilio de vecinos con movilidad reducida, problemas de salud o edad avanzada para ayudarles con el aseo, las comidas, la medicación o tareas básicas del hogar.",
+        "Cuando el contrato de un servicio tan delicado no se renueva a tiempo antes de vencer, suele generar inquietud entre las familias usuarias y entre las propias trabajadoras, y puede obligar a funcionar mediante prórrogas provisionales mientras se completa la burocracia.",
+        "<h4 class=\"article-subhead\">Qué queda por ver ahora</h4>",
+        "La crítica de Boiro Novo refleja la posición de la oposición municipal al cierre de diciembre y deja la pelota en el tejado del gobierno local para aclarar qué calendario maneja de cara a 2027. De momento, los plazos exactos de la futura licitación serán uno de los primeros asuntos sociales a seguir en el nuevo año en el municipio."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es «licitar» un servicio público?",
+        "text": "Un ayuntamiento no puede elegir a dedo a la empresa que presta un servicio caro o esencial. Tiene que «licitarlo»: publicar las condiciones y el dinero disponible para que cualquier empresa que cumpla los requisitos pueda competir de forma transparente."
+      },
+      "whoIsWho": [
+        {
+          "name": "Boiro Novo",
+          "role": "Grupo municipal de la oposición en Boiro",
+          "desc": "Formación política local con representación en el Ayuntamiento de Boiro que ha hecho pública la denuncia por el retraso en la licitación del nuevo contrato de ayuda a domicilio.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Diario de Arousa — Crítica de Boiro Novo por el SAF",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPY2pmTzJXdzE4bUM3cnJ5SGxRanVZNE1TUWptVzFiSTFoMURsOXhxRElzZFJaV0p6SHZWTEMwSVljQnowOHFUZXZxTmxwQmFyRDdXMW5lX2tKUVNPY3ZET0lDUzJuZHM2clNkYTFRallzcHdLTnA5amdaZWtINHFGOWZPU3F2UFBrTUpQUFNEMmg0MTFpdEh5Mklncjdad1pUQVNFdjB3TE9vbjlzUWh1RFU1Y0tSQnVjSHUxLXB0djRfT1NhU1FYdDROUmRkOGkwaktBb1pINzkxUUdtb0UyOF85anVMY1p5cjJFT29yZVpxRVFSZGFNcnktcWtXd0U?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ori-7",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La reforma de la Casa de Cultura de Boiro entra en la recta final tras acabar la estructura del auditorio",
+      "shortSummary": "Las obras de rehabilitación del principal edificio cultural boirense han dado un paso decisivo al completarse el armazón del auditorio. El avance acerca la reapertura de un espacio clave para el teatro, las charlas, la música y las asociaciones del municipio.",
+      "longTitle": "La Casa de Cultura de Boiro encara el final de su reforma con la estructura del auditorio ya completada",
+      "longLead": "Uno de los equipamientos más utilizados por la vida cultural de O Barbanza supera su fase constructiva más pesada y enfila los últimos trabajos de rehabilitación.",
+      "longParagraphs": [
+        "La transformación de la Casa de Cultura de Boiro avanza hacia su desenlace. Tras completar la estructura de su auditorio —el esqueleto esencial del salón donde se celebran conciertos, obras de teatro y actos públicos—, las obras entran oficialmente en su recta final.",
+        "La rehabilitación de edificios culturales suele vivir un antes y un después cuando concluye la parte estructural: a partir de ese momento se deja atrás la obra más ruidosa y compleja para dar paso a los acabados interiores, la acústica, la iluminación y la puesta a punto de las salas.",
+        "<h4 class=\"article-subhead\">Un corazón cívico para todo el municipio</h4>",
+        "En localidades de tamaño medio como Boiro, la Casa de Cultura funciona como mucho más que un escenario. Es el punto de encuentro habitual donde se cruzan agrupaciones musicales, clubes de lectura, conferencias vecinales, ciclos de cine y actividades formativas durante los meses de invierno.",
+        "Recuperar unas instalaciones modernizadas y seguras permite ampliar la programación anual sin depender de carpas ni de salas pequeñas, además de ofrecer mejores condiciones de accesibilidad para mayores y personas con movilidad reducida.",
+        "<h4 class=\"article-subhead\">Qué falta para reabrir las puertas</h4>",
+        "Con el armazón del auditorio terminado, la atención se centra ahora en el ritmo de los remates finales que permitan devolver el edificio al día a día de los vecinos en 2027."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Reforma de la Casa de Cultura",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQUhJNl9LaGU3dVdmWUF6Z1pHRlNSM09QODJOdXBVWXFOMVhpMjhNRUJmb2Q3WWt3ZmpCRERGaGpiTkZVVVdtOGFVSXp3bnAzbTZDanBoczR0RU1qNGVILVB4YXJBbTRTWU1YQ2tMX3U3NlU5alA4eThTMnRFb3FzZFlUMkN6dmdPeGlMLUlHN212MTBWR1Z6Q3pobXNJT0RXbGc1YnI1RmtFVXFYbXVyY1YwRDZHTE1RbzJYWkt3S29sRjdNdFQtbGxPME9mYVhwLUgzbUJFcUFhQ05veVpxc21jNElkSF91MDU3MUpRaU1lZHFfT2F6RGZxbDUxLWNTWGhVV2d30gGiAkFVX3lxTE1HQmpqYzlOazRlcHZsaFRlYkx4bVZUYlRlN1FmWUZKSEVfWXN2Qy15TEIza2RlSVIwOFg1WmV4Q1F5Z29pRmVkY0wzS3VNd19HbUxyQzdRZjBxRUYxQmp6R2lFU2hFMzh3XzFQUld4WVhoM05kZkhrT2NHNEJHVmYtRFJHeVJwWmtkb2pSVnhhUGo1eHZzcEdCY0NuenlUaEd2MkprTVo5c2xkSGliNkxkVjltTHZNR0dpZDIyUHBocDVVbDc1RmUtcE11ZWY0ckdocHp4RDF6ZVVfOG1ZbS13MF9HZEpudmFWclFjNUdTamQzeWx3LTZwWHg1QU1mdVNVZmpJU1BXb3pZcHFhRzRua1VhMjl1ZWs3SlJhYk1WVlpB?oc=5"
+        },
+        {
+          "name": "Diario de Santiago — Rehabilitación en Boiro",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTllieXpRZnlJS0x6T2VrVC16ekdyMnV1TGxKT3ZRMlVDTThZRENZdTVJdFNDN1Y5NzRKcVdTck5wLXlpLVRGSDBqUURZOGVJQ3Vuamh0UWJmTTRSVUhZc2JMR25qTUJJWk1sclFSak9ZaTN2R2FIZUgtcXFQalhEenk2VVNtNm5oZEs4TF8tem5qcDltaW9IbDRpeWdZTEtBRnN1STc3ZGh6eTdjVUxyQThR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ori-8",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Cierra en Boiro la joyería Lauri tras más de 40 años por falta de relevo",
+      "shortSummary": "El segundo negocio más antiguo del sector en el municipio baja la verja después de cuatro décadas formando parte de la historia cotidiana de sus vecinos. El adiós refleja un problema común en muchas villas gallegas: el cierre de comercios históricos cuando no aparece nadie dispuesto a tomar el testigo.",
+      "longTitle": "Adiós a más de cuatro décadas de mostrador: la joyería Lauri baja la verja en Boiro sin relevo generacional",
+      "longLead": "«Más vale comprarte un regalo que te guste que pagar un psiquiatra»: con ese humor se despide un negocio clásico que durante más de 40 años acompañó celebraciones familiares en Boiro.",
+      "longParagraphs": [
+        "La segunda joyería más antigua de Boiro se prepara para cerrar sus puertas definitivamente. Después de más de cuatro décadas abierta al público, Lauri baja la verja por un motivo cada vez más habitual en los cascos urbanos de toda España: la falta de relevo profesional.",
+        "Detrás del escaparate no solo se apagan las vitrinas de relojes, alianzas y pendientes, sino un comercio de confianza donde varias generaciones del municipio acudieron a escoger regalos para bautizos, bodas, cumpleaños o aniversarios.",
+        "<h4 class=\"article-subhead\">El síntoma silencioso del comercio de siempre</h4>",
+        "En negocios pequeños y especializados como una joyería, una mercería o una ferretería familiar, encontrar a alguien que continúe la labor es más difícil que hace treinta años. Exige aprender un oficio que se gana con paciencia, asumir horas de atención presencial y competir con las compras rápidas por internet.",
+        "La despedida de Lauri resume también el carácter de su dueña, resumido en la frase con la que se despide en las páginas locales: «Más vale comprarte un regalo que te guste que pagar un psiquiatra», una defensa espontánea de los pequeños caprichos que alegran el ánimo.",
+        "<h4 class=\"article-subhead\">Qué pierde el pueblo cuando cierra un clásico</h4>",
+        "Cada vez que un comercio veterano echa el cierre sin sucesor, las calles pierden luz, trato cercano y memoria compartida. El reto para las villas gallegas en los próximos años pasa por facilitar que jóvenes emprendedores y negocios históricos se encuentren antes de que las verjas bajen para siempre."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Cierre de la joyería Lauri",
+          "url": "https://www.lavozdegalicia.es/noticia/barbanza/boiro/2026/12/30/adios-joyeria-lauri-vale-comprarte-regalo-guste-pagar-psiquiatra/0003_202612B30C2991.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/105pLxscaFRJUCRatwLMlE3PkhE=/768x/2026/12/29/00121798565463740984624/Foto/b_20261229_150634001.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Fecha cerrada para el relevo en la Moncloa: el Rey encarga a Feijóo intentar la investidura el 12 y 13 de enero",
+      "shortSummary": "El rey Felipe VI ha propuesto formalmente a Alberto Núñez Feijóo como candidato a presidente del Gobierno, y la presidenta del Congreso ha fijado la votación para el 12 y 13 de enero. El líder del PP parte con 186 votos asegurados —diez por encima de la mayoría absoluta— gracias a Vox y UPN, aunque persiste la incógnita sobre si habrá un Gobierno de coalición o solo un pacto externo.",
+      "longTitle": "Cuenta atrás hacia la Moncloa: Feijóo ya tiene fecha para su investidura con 186 votos, pero el pacto con Vox sigue bajo llave",
+      "longLead": "España ya sabe qué día votará el Congreso a su próximo presidente: el 12 y 13 de enero. Con el encargo del Rey sobre la mesa y el respaldo asegurado de 52 diputados de Vox, la gran duda de estas dos semanas no es si habrá relevo, sino bajo qué fórmula gobernarán.",
+      "longParagraphs": [
+        "El calendario político se ha acelerado justo antes de las uvas. Tras cerrar la ronda de consultas con los grupos parlamentarios, el rey Felipe VI ha propuesto este martes a Alberto Núñez Feijóo como candidato a la presidencia del Gobierno. Horas después, la presidenta del Congreso, Cayetana Álvarez de Toledo, ha convocado el Pleno de investidura —la sesión solemne en la que los diputados eligen al jefe del Ejecutivo— para los días 12 y 13 de enero.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Hace un mes se celebraron elecciones generales que abrieron la XVI Legislatura. El líder del PP suma 186 apoyos comprometidos tras contar con Vox y UPN, una cifra holgada si se recuerda que la mayoría absoluta en el Congreso (donde hay 350 escaños) es de 176. Con esos números sobre el papel, la elección está prácticamente decidida en la primera votación. Por su parte, el PSOE —ahora con una gestora provisional encabezada por Francina Armengol— ha rechazado apoyar lo que define como un Gobierno «entregado a la extrema derecha» y reprocha la falta de transparencia en las conversaciones entre PP y Vox.",
+        "<h4 class=\"article-subhead\">El «sí» asegurado y el misterio de las carteras</h4>",
+        "El dirigente de Vox, Santiago Abascal, ha despejado la duda sobre el sentido de su voto con una frase llamativa: confirmó que sus 52 diputados respaldarán a Feijóo «en cualquier circunstancia», «aunque me lance adoquines a la cabeza en la investidura». Sin embargo, sigue en el aire si Vox entrará en el Consejo de Ministros mediante un Gobierno de coalición o si apoyará desde fuera. Feijóo presiona para acelerar las conversaciones, mientras que las diferencias han aflorado en política exterior: ante el reciente ataque de Estados Unidos a Cuba, el líder del PP pidió «contención y respeto al Derecho Internacional», mientras Abascal reclamó apoyar medidas que frenen al régimen cubano.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El martes 12 de enero, Feijóo expondrá su programa de gobierno sin límite de tiempo y después intervendrán los portavoces de los grupos parlamentarios —el PSOE prevé que sea Patxi López quien se encargue de interrogarlo en las futuras sesiones de control—. El miércoles 13 tendrá lugar la primera votación: si alcanza al menos 176 votos afirmativos, saldrá elegido presidente ese mismo día. De fallar por sorpresa esa mayoría absoluta, la Constitución prevé una segunda votación 48 horas después, donde bastaría mayoría simple (más «síes» que «noes»)."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es exactamente la investidura y la mayoría absoluta?",
+        "text": "En España la ciudadanía no elige directamente al presidente del Gobierno en la urna, sino a 350 diputados. Luego el Rey propone al candidato con más opciones tras hablar con los partidos. La mayoría absoluta significa lograr la mitad más uno de toda la Cámara (176 votos): si se alcanza el primer día, hay presidente de inmediato; si no, se repite la votación a las 48 horas y basta con sacar más votos a favor que en contra."
+      },
+      "whoIsWho": [
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Presidenta del Congreso de los Diputados",
+          "desc": "Como máxima autoridad de la Cámara Baja, dirige los debates y es la encargada de fijar la fecha oficial de la investidura tras hablar con el candidato y los grupos.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Francina Armengol",
+          "role": "Presidenta de la gestora del PSOE",
+          "desc": "Trasladó al Rey la postura contraria de los socialistas al próximo Gobierno y criticó el secretismo de las negociaciones entre PP y Vox.",
+          "wiki": "https://es.wikipedia.org/wiki/Francina_Armengol"
+        },
+        {
+          "name": "Patxi López",
+          "role": "Portavoz del Grupo Socialista en el Congreso",
+          "desc": "Según prevé el PSOE, será la cara encargada de interpelar al futuro presidente en las sesiones semanales de control al Gobierno.",
+          "wiki": "https://es.wikipedia.org/wiki/Patxi_L%C3%B3pez"
+        }
+      ],
+      "moreContext": "<p><strong>El calendario constitucional:</strong> entre la designación real y el debate pueden negociarse pactos de última hora. Lo pactado en la Mesa del Congreso en Nochebuena ya anticipó el entendimiento parlamentario entre PP y Vox, pero un acuerdo de Gobierno suele requerir repartir ministerios, líneas rojas económicas y estrategia en asuntos europeos y exteriores.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — El Rey designa a Feijóo",
+          "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html"
+        },
+        {
+          "name": "La Vanguardia — Cómo será el debate",
+          "url": "https://www.lavanguardia.com/politica/20261229/11718981/como-desarrollara-debate-investidura-feijoo.html"
+        },
+        {
+          "name": "El Periódico — Feijóo apremia a Abascal",
+          "url": "https://www.elperiodico.com/es/politica/20261229/feijoo-apremia-abascal-investidura-semanas-137918389?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "elDiario.es — Abascal garantiza su voto",
+          "url": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html"
+        },
+        {
+          "name": "La Vanguardia — Postura del PSOE ante el Rey",
+          "url": "https://www.lavanguardia.com/politica/20261229/11718856/armengol-traslada-rey-preocupacion-psoe-gobierno-entregado-extrema-derecha.html"
+        },
+        {
+          "name": "El Periódico — Patxi López en el control",
+          "url": "https://www.elperiodico.com/es/politica/20261229/psoe-preve-patxi-lopez-encargue-137919105?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "elDiario.es — Diferencias sobre Cuba",
+          "url": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/C5LHALDWJBBV3NR6MFSPIYFI7M.jpg?auth=ed8ab5a9c83abb570319012079a848ec6ae93887547587f2972f497f746011ba",
+      "imageCaption": "Imagen vía El País",
+      "chartId": "chartInvestidura"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Un juez cinturón negro de kárate dirigirá el juicio a Begoña Gómez: qué pasa ahora pese al cambio de Gobierno",
+      "shortSummary": "El magistrado Ignacio de Torres Guajardo, con más de 25 años de carrera, llevará en la Audiencia Provincial de Madrid el proceso contra la esposa del presidente en funciones, que afronta una petición de 13 años de cárcel y otro frente en la Fiscalía Europea. El calendario judicial avanza al margen de la política.",
+      "longTitle": "El magistrado cinturón negro al frente del juicio a Begoña Gómez: así se prepara la Audiencia de Madrid para un proceso independiente del relevo político",
+      "longLead": "Mientras los partidos cuentan votos para la investidura en el Congreso, el reloj de los tribunales no se detiene. El caso contra Begoña Gómez ya tiene rostro en la Audiencia Provincial de Madrid: el de Ignacio de Torres Guajardo, un juez veterano de perfil moderado.",
+      "longParagraphs": [
+        "El nombre de Ignacio de Torres Guajardo acaba de saltar al primer plano informativo. Este magistrado de la Audiencia Provincial de Madrid —un tribunal superior al juzgado de instrucción encargado de juzgar los delitos más graves— ha sido designado para ponerse al frente del juicio contra Begoña Gómez, esposa del presidente del Gobierno en funciones. Con más de 25 años en la carrera judicial, es miembro de la asociación profesional moderada Francisco de Vitoria, redactó una tesis doctoral sobre las víctimas de delitos sexuales y, fuera de la toga, es cinturón negro de kárate.",
+        "<h4 class=\"article-subhead\">El caso explicado desde cero</h4>",
+        "La causa judicial contra Begoña Gómez lleva tiempo ocupando portadas por su enorme repercusión política al afectar a la pareja del jefe del Ejecutivo en funciones. Según recuerdan las informaciones publicadas hoy, la acusación reclama una pena de hasta 13 años de prisión y, además del proceso en la Audiencia de Madrid, sigue pendiente la actuación paralela de la Fiscalía Europea —el organismo comunitario independiente encargado de investigar posibles delitos que afecten a fondos de la Unión Europea—. Como en todo proceso penal, las acusaciones sostienen que existen hechos que deben juzgarse en sala, mientras que la defensa defiende su inocencia y el tribunal debe decidir con independencia en base a las pruebas admitidas.",
+        "<h4 class=\"article-subhead\">Por qué el cambio de inquilino en la Moncloa no frena el juicio</h4>",
+        "En España existe una separación estricta entre el poder ejecutivo y el judicial. Eso significa que, aunque haya habido elecciones y el Congreso elija a un nuevo presidente el próximo enero, las causas penales siguen exactamente su curso marcado por los plazos procesales: ni un relevo gubernamental anula un proceso en marcha ni la condición personal de los investigados congela el calendario de la Audiencia.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Con el magistrado ya al mando, el siguiente paso será conducir las actuaciones previas y las sesiones del juicio, donde tanto las acusaciones como la defensa expondrán sus pruebas y testigos. Contar con un juez de larga trayectoria y adscripción moderada aporta foco sobre el rigor técnico de una vista que despertará una atención mediática extraordinaria en los próximos meses."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué hacen la Audiencia Provincial y la Fiscalía Europea?",
+        "text": "Imagina la justicia como una escalera: primero un juez de instrucción investiga si hay indicios de delito; si cree que sí, manda el caso a un tribunal superior para juzgarlo —en delitos graves, la Audiencia Provincial—. La Fiscalía Europea, por su parte, es una especie de fiscal común de la Unión Europea que interviene únicamente cuando podría haberse perjudicado el dinero público europeo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Ignacio de Torres Guajardo",
+          "role": "Magistrado de la Audiencia Provincial de Madrid",
+          "desc": "Juez con más de 25 años de ejercicio, perteneciente a la asociación judicial moderada Francisco de Vitoria y doctorado con una tesis sobre víctimas de delitos sexuales. Presidirá el juicio contra Begoña Gómez.",
+          "wiki": ""
+        },
+        {
+          "name": "Begoña Gómez",
+          "role": "Esposa del presidente del Gobierno en funciones",
+          "desc": "Se enfrenta a un juicio penal en la Audiencia Provincial de Madrid en el que afronta una petición de 13 años de prisión y sigue pendiente de la Fiscalía Europea.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué es la Asociación Judicial Francisco de Vitoria?</strong> En España los jueces no pueden militar en partidos políticos, pero sí agruparse en asociaciones profesionales. Existen principalmente tres grandes corrientes: una considerada conservadora, otra progresista y la Asociación Judicial Francisco de Vitoria (AJFV), habitualmente situada en una posición centrista o moderada.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Perfil del juez De Torres Guajardo",
+          "url": "https://elpais.com/espana/2026-12-30/el-juez-ignacio-de-torres-guajardo-un-karateka-de-cinturon-negro-al-frente-del-juicio-contra-begona-gomez.html"
+        },
+        {
+          "name": "El Mundo — De la Moncloa al banquillo",
+          "url": "https://www.elmundo.es/espana/2026/12/30/6b33ff10e4d4d8951d8b4587.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/MGTK2Z3MTNGC3HQLPP2OK73P6E.jpg?auth=a051f2c5b52214b39a9ac7979e6f4c720674d9ef9333a1c64ba25e4d68d44c29",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Detenido en Barcelona el presunto autor del ciberataque contra los servidores de Tráfico",
+      "shortSummary": "La Guardia Civil ha arrestado en Barcelona al sospechoso de haber atacado este mes de diciembre los sistemas informáticos de la Dirección General de Tráfico (DGT). La operación contó con el rastreo técnico del Centro Criptológico Nacional, la división de ciberseguridad del servicio de inteligencia español.",
+      "longTitle": "Golpe contra un ciberataque estatal: cae en Barcelona el sospechoso de asaltar los servidores de la DGT",
+      "longLead": "Las huellas digitales no siempre se borran fácilmente. Tras semanas de rastreo técnico desde los servicios de ciberseguridad del Estado, agentes de la Guardia Civil han detenido este martes en Barcelona al presunto responsable de los ataques informáticos sufridos por la Dirección General de Tráfico en diciembre.",
+      "longParagraphs": [
+        "La operación se ejecutó a primera hora de la mañana del martes en la capital catalana. La pista clave no surgió de un patrullaje convencional, sino del trabajo técnico del Centro Criptológico Nacional (CCN) —la rama de ciberseguridad del Centro Nacional de Inteligencia (CNI), el servicio secreto español—, que aportó los datos necesarios para identificar y localizar al supuesto pirata informático.",
+        "<h4 class=\"article-subhead\">Un ataque en un organismo sensible</h4>",
+        "La Dirección General de Tráfico (DGT) no es una web cualquiera: gestiona los registros de millones de vehículos, permisos de conducir, multas y el estado en tiempo real de las carreteras españolas. Por eso, cualquier intrusión o bloqueo en sus servidores a lo largo de este mes de diciembre activa de inmediato los protocolos de defensa estatal, al afectar a un servicio público esencial para la ciudadanía.",
+        "<h4 class=\"article-subhead\">Cómo colaboran los espías digitales y la policía</h4>",
+        "Cuando se produce una intrusión grave en un ministerio o agencia pública, el Centro Criptológico Nacional actúa primero como bombero y perito: contiene el ataque, protege los sistemas afectados y sigue el rastro técnico de la conexión. Una vez que recopila los indicios digitales suficientes, cede el testigo a cuerpos policiales con capacidad de investigación judicial —en este caso la Guardia Civil— para proceder al arresto y poner al sospechoso a disposición de un juez.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "Cada vez son más frecuentes los intentos de vulnerar organismos públicos para robar datos o paralizar servicios. Resolver con rapidez el incidente de la DGT y llegar hasta una detención física en cuestión de semanas envía una señal clara sobre la capacidad de rastreo e intervención coordinada entre los organismos de ciberdefensa y las fuerzas de seguridad."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el Centro Criptológico Nacional (CCN)?",
+        "text": "Es el equipo de especialistas en seguridad informática integrado dentro del CNI (el servicio de inteligencia español). Su misión principal es defender las redes y ordenadores del Estado —ministerios, ayuntamientos, agencias como la DGT— frente a ciberataques, espionaje digital o secuestros de datos."
+      },
+      "whoIsWho": [
+        {
+          "name": "Centro Criptológico Nacional (CCN)",
+          "role": "División de ciberseguridad del CNI",
+          "desc": "Identificó la pista técnica tras los ataques informáticos contra la DGT en diciembre y trasladó la información clave a la Guardia Civil.",
+          "wiki": "https://es.wikipedia.org/wiki/Centro_Criptol%C3%B3gico_Nacional"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — Detenido el presunto atacante de la DGT",
+          "url": "https://www.elperiodico.com/es/sociedad/20261229/cae-barcelona-supuesto-autor-ciberataque-dgt-137923046?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/9fe3460c-b543-44f7-bf5b-b7580b47b12e_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "te-economico",
+      "shortTitle": "España entra dos veces en la lista mundial de desastres climáticos más caros de 2026: solo el fuego costó 3.750 millones",
+      "shortSummary": "Las inundaciones invernales de febrero y los grandes incendios de julio en España figuran entre las diez catástrofes meteorológicas más costosas del planeta en 2026, según el informe anual de la organización internacional Christian Aid. Solo la campaña de incendios dejó pérdidas estimadas de unos 3.750 millones de euros.",
+      "longTitle": "Inundados en febrero y arrasados por el fuego en julio: el golpe económico de 3.750 millones que mete a España en el «top 10» climático mundial",
+      "longLead": "Dos extremos del termómetro en apenas cinco meses. La factura de las borrascas del pasado invierno y de los incendios del verano ha sido tan abultada que ha colocado a España dos veces en la clasificación mundial de las diez catástrofes más costosas de 2026.",
+      "longParagraphs": [
+        "El dato procede del informe anual que elabora la organización internacional Christian Aid para medir el impacto financiero de los fenómenos meteorológicos extremos en todo el mundo. En una lista dominada habitualmente por huracanes continentales o tifones asiáticos, este año aparecen dos episodios ocurridos en territorio español: el tren de borrascas e inundaciones de febrero y los devastadores incendios forestales registrados en julio.",
+        "<h4 class=\"article-subhead\">Qué significa perder 3.750 millones en un solo verano</h4>",
+        "Solo el fuego de julio costó al país alrededor de 3.750 millones de euros. Esa factura no refleja únicamente los árboles quemados o los dispositivos de extinción desplegados: suma viviendas y negocios destruidos, cosechas arruinadas, cortes de carreteras e infraestructuras, pérdidas de ingresos turísticos en las comarcas afectadas y el enorme gasto posterior en tareas de recuperación y reforestación.",
+        "<h4 class=\"article-subhead\">Dos caras de un mismo fenómeno</h4>",
+        "Pasar de inundaciones torrenciales en pleno invierno a una oleada extrema de incendios apenas unos meses después ilustra la paradoja climática que describen los meteorólogos en la península ibérica. Cuando llueve con gran violencia tras periodos secos, el agua no se infiltra con calma y desborda cauces y zonas urbanas; y esa vegetación extra que brota en primavera puede convertirse después, con olas de calor intensas, en un combustible muy fácil de prender.",
+        "<h4 class=\"article-subhead\">Por qué importa para tu bolsillo</h4>",
+        "Los desastres climáticos no solo se pagan sobre el terreno. A medio plazo encarecen los seguros de hogar y agrícolas, obligan a los gobiernos y ayuntamientos a destinar miles de millones a reparaciones de emergencia en lugar de otras inversiones y elevan el precio de ciertos alimentos cuando se pierden cosechas enteras."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo se calcula el coste económico de un desastre natural?",
+        "text": "Los informes internacionales suman tanto los daños asegurados (lo que pagan las compañías por casas, coches o negocios cubiertos) como las pérdidas no aseguradas en infraestructuras públicas, campo o paralización de la actividad. Por eso la cifra suele ser mucho mayor que el coste inmediato del rescate."
+      },
+      "whoIsWho": [
+        {
+          "name": "Christian Aid",
+          "role": "Organización internacional de cooperación",
+          "desc": "Elabora cada final de año el recuento global de los diez desastres meteorológicos más caros del planeta, en el que en 2026 figuran dos episodios españoles.",
+          "wiki": "https://es.wikipedia.org/wiki/Christian_Aid"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Dos desastres españoles entre los más caros del mundo",
+          "url": "https://www.elconfidencial.com/espana/2026-12-30/espana-inundaciones-costes-incendios-millones-euros_4495790/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/jv5nVIh674wlDcrkg9gxeK8VyO8=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F850%2Ffaf%2F048%2F850faf0484787bce4e55f74076d73f89.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Un año trágico en el mar: 5.735 personas murieron en 2026 intentando llegar a España",
+      "shortSummary": "La organización Caminando Fronteras ha documentado 5.735 fallecimientos en las rutas migratorias hacia costas españolas durante 2026. Un año más, la travesía atlántica hacia Canarias ha sido con diferencia la más mortal, concentrando 3.893 víctimas.",
+      "longTitle": "5.735 vidas perdidas camino a España en 2026: por qué la ruta canaria sigue concentrando dos de cada tres muertes",
+      "longLead": "Más de quince personas muertas o desaparecidas cada día de media durante todo un año. El balance anual de la ONG Caminando Fronteras deja una fotografía estremecedora de la migración por mar hacia España en 2026: 5.735 víctimas documentadas.",
+      "longParagraphs": [
+        "El dato no procede de una estadística oficial cerrada de puertos o aduanas, sino de un trabajo de recopilación continua que la organización Caminando Fronteras realiza a partir de llamadas de auxilio, familias que buscan a sus seres queridos y registros de rescates en el mar. De las 5.735 muertes registradas en el trayecto hacia España durante 2026, 3.893 ocurrieron en la ruta atlántica hacia las islas Canarias.",
+        "<h4 class=\"article-subhead\">Por qué la ruta canaria es tan peligrosa</h4>",
+        "Cruzar hacia el archipiélago canario desde la costa africana no se parece a un trayecto corto por un estrecho: implica navegar en embarcaciones frágiles (cayucos o pateras) durante días enteros en mar abierto, enfrentándose a fuertes corrientes atlánticas, frío nocturno, deshidratación y motores precarios que pueden fallar sin cobertura telefónica ni barcos cerca. Cuando una embarcación se desvía unos pocos grados, puede perderse en mitad del océano rumbo al vacío.",
+        "<h4 class=\"article-subhead\">El debate político que sigue abierto</h4>",
+        "Estas cifras vuelven a situar la gestión migratoria en el centro del debate español y europeo. Quienes defienden un mayor control en origen insisten en reforzar la vigilancia marítima, los acuerdos con terceros países y la lucha contra las redes de tráfico de personas para disuadir las salidas. Al mismo tiempo, las organizaciones humanitarias subrayan que cerrar las vías legales y seguras empuja a miles de migrantes hacia trayectos cada vez más largos y mortales, y reclaman más medios de salvamento."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué las cifras de las ONG suelen diferir de las oficiales?",
+        "text": "Los gobiernos suelen contar únicamente los cuerpos recuperados o los naufragios confirmados por equipos de rescate. Organizaciones como Caminando Fronteras documentan también embarcaciones enteras que desaparecen en el mar sin dejar rastro a través del contacto directo con las familias en los países de origen."
+      },
+      "whoIsWho": [
+        {
+          "name": "Caminando Fronteras",
+          "role": "Organización de derechos humanos",
+          "desc": "Colectivo especializado en el acompañamiento a víctimas en fronteras marítimas y en el recuento anual de muertes y desapariciones en el acceso a España.",
+          "wiki": "https://es.wikipedia.org/wiki/Caminando_Fronteras"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — 5.735 muertes documentadas en 2026",
+          "url": "https://www.lavanguardia.com/politica/20261229/11719008/oenege-caminando-fronteras-documenta-5-735-muertes-viaje-espana-2026.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/01/6ae738bf08f93.r_d.468-229-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia",
+      "chartId": "chartMigracion2026"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Fin definitivo al «caso Prestige» 25 años después: España y Francia cierran el pacto con la aseguradora del petrolero",
+      "shortSummary": "La Audiencia Provincial de A Coruña ha dado por liquidados los derechos de cobro que correspondían al Estado español tras el acuerdo extrajudicial firmado por España y Francia con la aseguradora del petrolero Prestige. Se cierra así uno de los pleitos ambientales más largos de la historia europea.",
+      "longTitle": "Un cuarto de siglo después de la marea negra: el acuerdo entre España, Francia y la aseguradora pone punto final al «caso Prestige»",
+      "longLead": "Ha hecho falta casi una generación entera de batallas en juzgados de varios países, pero el mayor desastre ecológico de la historia reciente de España acaba de cerrar su último capítulo judicial.",
+      "longParagraphs": [
+        "La Audiencia Provincial de A Coruña ha emitido la resolución que da por «liquidados los derechos de cobro» reconocidos a favor del Estado español por el hundimiento del petrolero Prestige. El cierre definitivo llega tras un acuerdo extrajudicial —un pacto cerrado fuera de una nueva sentencia de tribunal— alcanzado por los gobiernos de España y Francia con la aseguradora del buque.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "El Prestige era un viejo petrolero cargado de fuel que sufrió una grave avería en pleno temporal frente a la costa gallega en noviembre de 2002 y terminó partiéndose y hundiéndose. Su carga provocó una inmensa marea negra que tiñó kilómetros de playas en Galicia, el resto del norte peninsular y el suroeste de Francia, arrasó la pesca y movilizó a decenas de miles de voluntarios para limpiar la costa. Tras el desastre arrancó un larguísimo laberinto judicial para determinar quién tenía la culpa penal y quién debía pagar la multimillonaria factura de la limpieza.",
+        "<h4 class=\"article-subhead\">Por qué duró tanto un juicio por un accidente de mar</h4>",
+        "El transporte marítimo internacional es un rompecabezas legal: un barco suele tener bandera de un país, armador en otro, cargamento propiedad de una empresa distinta y aseguradora con sede en el extranjero. Incluso después de que la Justicia española reconociera el derecho del Estado a cobrar indemnizaciones, reclamar efectivamente ese dinero frente a la aseguradora internacional —especialmente en tribunales extranjeros— provocó recursos, bloqueos y negociaciones que se alargaron durante un cuarto de siglo.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "El acuerdo entre España, Francia y la aseguradora no devuelve el tiempo perdido ni el impacto histórico sobre el ecosistema y el marisqueo, pero pone fin a una incertidumbre jurídica sin final a la vista. Además, sentó precedentes clave en Europa sobre la necesidad de reforzar la seguridad de los buques monocasco y exigir garantías económicas antes de que grandes petroleros naveguen cerca de la costa."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un acuerdo extrajudicial?",
+        "text": "Es una solución pactada entre las dos partes de un pleito (en este caso, dos Estados y una aseguradora) para cerrar una disputa sin esperar a nuevas sentencias o recursos interminables. Ambas partes ceden un poco para obtener una compensación rápida y segura."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Un hito de la historia reciente:</strong> el accidente del Prestige (noviembre de 2002) marcó un antes y un después en la memoria colectiva española y francesa, dando origen a un gran movimiento voluntario de limpieza y endureciendo la normativa europea para prohibir la circulación de petroleros de casco único cerca del litoral comunitario.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Se cierra el caso Prestige",
+          "url": "https://www.elmundo.es/espana/2026/12/29/6b33f4c4e85ece1d6f8b457e.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985672869347.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Arrestados dos menores tutelados y una joven de 24 años por la muerte de la pianista de Vilassar",
+      "shortSummary": "Los dos adolescentes, de 15 y 17 años, se habían fugado de un centro de protección y ya están internados en régimen cerrado por orden judicial. Una tercera detenida, de 24 años, está investigada por utilizar las pertenencias personales de la fallecida.",
+      "longTitle": "Tres arrestos por la muerte de la pianista de Vilassar: dos menores fugados de un centro ingresan en régimen cerrado",
+      "longLead": "La investigación por la muerte de la pianista de la localidad barcelonesa de Vilassar ha dado un giro decisivo con tres detenciones. Dos de los implicados son menores de 15 y 17 años que estaban bajo tutela pública y se habían escapado de su centro.",
+      "longParagraphs": [
+        "Los agentes han arrestado a los dos adolescentes en relación con el fallecimiento de la mujer y, paralelamente, a una joven de 24 años acusada de haber usado enseres personales pertenecientes a la víctima. Tras pasar a disposición de la Justicia, la Sección de Menores de Barcelona ha ordenado el internamiento en régimen cerrado para los dos chicos.",
+        "<h4 class=\"article-subhead\">Cómo actúa la justicia cuando hay menores implicados</h4>",
+        "En España, los jóvenes de entre 14 y 17 años no son juzgados por el mismo Código Penal que los adultos, sino por la Ley del Menor. Cuando el delito que se investiga es de extrema gravedad, un juez especializado puede acordar su internamiento cautelar en un centro de régimen cerrado —lo más parecido a una prisión adaptada a menores, con privación de libertad, vigilancia constante y programas educativos y terapéuticos obligatorios— mientras avanza la instrucción.",
+        "<h4 class=\"article-subhead\">Qué ocurre con los menores tutelados que se fugan</h4>",
+        "El hecho de que los dos adolescentes fueran menores tutelados —es decir, chicos cuya guarda y cuidado corresponde a la administración pública por decisión judicial o administrativa— y hubieran huido de su residencia reabre una pregunta habitual en este tipo de sucesos: qué protocolos de control y acompañamiento se aplican en estos centros abiertos cuando un menor decide marcharse."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué significa «internamiento en régimen cerrado»?",
+        "text": "Es la medida cautelar más dura prevista en la ley española para jóvenes de 14 a 17 años. El menor queda ingresado en un centro especializado sin poder salir libremente, con el doble objetivo de asegurar la investigación y trabajar en su reeducación."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Arrestados dos menores y una joven",
+          "url": "https://www.elmundo.es/cataluna/2026/12/29/6b339a42e4d4d8951d8b456e.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983671119942.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "¿Puente o túnel bajo el Guadalquivir? Sevilla reabre una obra atascada desde el año 2000",
+      "shortSummary": "El alcalde de Sevilla ha pedido al próximo presidente del Gobierno que cancele el puente previsto para cerrar la segunda ronda de circunvalación (SE-40) y retome el antiguo plan del túnel bajo el río. El proyecto lleva 26 años dando tumbos entre gobiernos de distinto color.",
+      "longTitle": "La obra eterna del Guadalquivir: una idea de Aznar que cambió Zapatero y que ahora hereda Feijóo",
+      "longLead": "Hay carreteras en España que sobreviven a generaciones enteras de políticos sin terminar de dibujarse en el mapa. El último episodio llega desde Sevilla, donde la batalla sobre si cruzar el Guadalquivir por debajo del agua o por encima en puente acaba de volver a la casilla de salida.",
+      "longParagraphs": [
+        "El alcalde de Sevilla ha trasladado al próximo jefe del Ejecutivo una petición directa: frenar el proyecto del puente diseñado para completar la SE-40 —la segunda carretera de circunvalación que rodea la capital andaluza— y recuperar la idea original de construir un túnel por debajo del cauce del río Guadalquivir. La solicitud añade un nuevo grado de incertidumbre a una infraestructura que no logra cerrarse desde hace más de un cuarto de siglo.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La SE-40 comenzó a idearse en el año 2000, durante el Gobierno de José María Aznar, con la promesa de sacar el tráfico pesado de la saturada primera ronda de Sevilla. El diseño inicial apostaba por salvar el río con túneles para no estropear el paisaje ni interferir en la navegación fluvial hacia el puerto de la ciudad. Sin embargo, los sobrecostes y la complejidad técnica del terreno llevaron posteriormente a gobiernos distintos —desde la etapa de José Luis Rodríguez Zapatero en adelante— a descartar esa solución y sustituirla por un gran puente, una decisión que nunca terminó de contentar a todos en la capital andaluza.",
+        "<h4 class=\"article-subhead\">Por qué importa más allá de Sevilla</h4>",
+        "El pulso por la SE-40 es un ejemplo de manual del gran problema de la obra pública en España: cuando un proyecto multimillonario tarda décadas en ejecutarse, cada relevo político en la Moncloa o en los ayuntamientos puede reabrir el plano desde cero, multiplicando los retrasos, las indemnizaciones y la factura para el contribuyente. Ahora corresponderá al nuevo Ministerio de Transportes decidir si sigue adelante con el puente o vuelve a meter el túnel en la mesa de estudio."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué una circunvalación es tan importante para una ciudad?",
+        "text": "Es una carretera en anillo que rodea el casco urbano para que los camiones y coches que solo están de paso —o que van de un barrio periférico a otro— no tengan que atravesar el centro ni colapsar las avenidas principales."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — El retorno del túnel bajo el Guadalquivir",
+          "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-30/el-retorno-del-tunel-bajo-el-guadalquivir-una-obra-de-aznar-que-tumbo-zapatero-y-ahora-hereda-feijoo_4495616/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/GBFkbGJlRvVEkdLLOGDC3battMI=/0x0:2272x1679/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbe3%2Fe04%2Faae%2Fbe3e04aaebaa607adb91475fc3129472.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Tormenta política tras el bombardeo a Cuba: choque en la ONU y rebelión por los fondos en Washington",
+      "shortSummary": "El ataque ordenado por Donald Trump contra instalaciones militares en La Habana ha desatado una doble crisis: la abrumadora mayoría del Consejo de Seguridad de la ONU tacha la acción de ilegal, mientras en Washington los demócratas preparan el bloqueo del presupuesto militar para impedir nuevas incursiones bélicas sin permiso del Congreso.",
+      "longTitle": "Aislamiento en la ONU y amenaza de cierre de fondos en Washington: el terremoto político tras los bombardeos a Cuba",
+      "longLead": "La orden de bombardear suelo cubano no solo ha puesto en alerta máxima al Caribe, sino que ha abierto un frente diplomático global y una dura batalla legal en el Congreso estadounidense.",
+      "longParagraphs": [
+        "Apenas 48 horas después de que los proyectiles estadounidenses impactaran contra instalaciones militares en el puerto de La Habana, las consecuencias políticas se multiplican en varios frentes. En Nueva York, el Consejo de Seguridad de las Naciones Unidas celebró una tensa reunión de urgencia donde la delegación estadounidense se quedó prácticamente sola frente a las críticas de aliados europeos y potencias rivales, que señalaron que el ataque vulnera el derecho internacional.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>EE. UU. justificó su bombardeo alegando que el régimen cubano almacenaba armamento avanzado que amenazaba su seguridad nacional, en plena resaca de la caída de Nicolás Maduro en Venezuela. Sin embargo, la Carta de la ONU prohíbe el uso de la fuerza contra la soberanía territorial de cualquier Estado salvo en legítima defensa inmediata ante una agresión armada o con el aval expreso del Consejo de Seguridad, dos requisitos que en este caso no se cumplían según la mayoría de los miembros.",
+        "<h4 class=\"article-subhead\">Rebelión en los pasillos del Congreso</h4>Mientras Trump reunía en su residencia de Mar-a-Lago a representantes de catorce países latinoamericanos afines para defender la operación, en Washington estallaba la pólvora interna. La oposición demócrata, que a partir de enero presidirá comisiones clave en el Senado, acusó a la Casa Blanca de violar la Ley de Poderes de Guerra —la norma que exige consultar al Parlamento antes de iniciar hostilidades— y amenazó con cortar la financiación presupuestaria del Pentágono si se ordenan nuevos ataques.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>En La Habana, mientras tanto, el ejército cubano ha comenzado a dispersar sus cazas y helicópteros por zonas rurales para evitar que queden destruidos ante una hipotética segunda oleada. La incertidumbre también ha alcanzado al comercio marítimo del golfo de México, por donde transitan los mayores cargueros de gas licuado del continente, obligando a las aseguradoras a elevar sus tarifas de riesgo."
+      ],
+      "beginnerBox": {
+        "title": "La Ley de Poderes de Guerra",
+        "text": "Aprobada en EE. UU. en 1973 tras la guerra de Vietnam, esta ley establece que el presidente no puede embarcar al país en acciones bélicas en el extranjero sin autorización del Congreso, salvo en caso de emergencia por un ataque directo. Si actúa por sorpresa, dispone de 48 horas para informar a las cámaras y de un máximo de 60 días para retirar las tropas si los legisladores no aprueban la intervención."
+      },
+      "whoIsWho": [
+        {
+          "name": "Mark Warner",
+          "role": "Senador demócrata por Virginia",
+          "desc": "Futuro presidente de la comisión de Inteligencia del Senado estadounidense, ha liderado las críticas contra la Casa Blanca por lanzar una operación militar en Cuba sin avisar previamente al Congreso.",
+          "wiki": "https://es.wikipedia.org/wiki/Mark_Warner"
+        },
+        {
+          "name": "Marco Rubio",
+          "role": "Secretario de Estado de EE. UU.",
+          "desc": "Jefe de la diplomacia estadounidense y figura clave en la estrategia de máxima presión hacia los gobiernos de Cuba y Venezuela.",
+          "wiki": "https://es.wikipedia.org/wiki/Marco_Rubio"
+        }
+      ],
+      "moreContext": "<p><strong>Rutas comerciales en alerta:</strong> Las aguas del estrecho de Florida y el canal de Yucatán concentran gran parte del tráfico marítimo de gas natural licuado estadounidense con destino a Europa y Asia. La tensión militar en la zona ya ha encarecido los fletes y seguros de carga.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — La ONU escenifica el aislamiento de Trump",
+          "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html"
+        },
+        {
+          "name": "ABC — Los demócratas amenazan con cortar fondos a Trump",
+          "url": "https://www.abc.es/internacional/democratas-amenazan-cortar-fondos-trump-impedir-ataques-20261230011505-nt.html"
+        },
+        {
+          "name": "BBC Mundo — Por qué los expertos ven ilegal el ataque a Cuba",
+          "url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/5FFVJ3II3ZAEZBHMW5LSC2SWRA.JPG?auth=fd9401652718782ff7ba9b0b741c37e1c2b66076624c6d99095127521bc58942",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Inédita disculpa de Moscú: por qué Rusia reconoce por primera vez que un misil se desvió hacia la OTAN",
+      "shortSummary": "En un giro diplomático sin precedentes desde el inicio de la guerra, el Kremlin ha admitido públicamente un fallo técnico tras el derribo de un misil de crucero ruso que penetró en el espacio aéreo de Finlandia, disculpándose formalmente ante Helsinki para evitar una escalada directa con la Alianza Atlántica.",
+      "longTitle": "La insólita disculpa de Putin: el Kremlin admite por primera vez el error de un misil sobre territorio de la OTAN",
+      "longLead": "Rusia ha roto su tradicional manual de negar cualquier incidente bélico con una sorprendente asunción de culpa que busca calmar la tensión en la frontera nórdica.",
+      "longParagraphs": [
+        "Durante años, la respuesta del Kremlin ante cualquier incursión o resto de armamento caído en territorio vecino había sido invariable: el silencio absoluto o la acusación directa a Occidente de escenificar un montaje. Por eso ha causado enorme sorpresa en las cancillerías europeas el comunicado en el que el Ministerio de Defensa ruso reconoció un «grave fallo de navegación» en uno de sus misiles y trasladó una disculpa oficial al gobierno de Finlandia.",
+        "<h4 class=\"article-subhead\">Cómo ocurrió el derribo en la frontera</h4>El proyectil, lanzado durante una oleada nocturna contra objetivos en el noroeste de Ucrania, perdió el rumbo programado y se internó varios kilómetros en la provincia finlandesa de Laponia. Los sistemas de defensa antiaérea nórdicos, integrados en la red defensiva de la OTAN desde el ingreso del país en la Alianza, detectaron la trayectoria anómala e interceptaron el aparato en pleno vuelo, cayendo los restos en una zona forestal deshabitada.",
+        "<h4 class=\"article-subhead\">Por qué el Kremlin ha reaccionado así</h4>Analistas militares coinciden en que admitir el fallo de inmediato responde a una estrategia calculada: neutralizar en el acto cualquier intento de invocar consultas bajo el paraguas de la OTAN. Moscú es consciente de que una violación deliberada de la soberanía aérea en la frontera ártica obligaría a una respuesta coordinada de los aliados, un escenario de confrontación directa que Rusia prefiere eludir mientras mantiene atascada su ofensiva terrestre.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Aunque el derribo no causó víctimas, ha puesto a prueba por primera vez con fuego real los escudos antimisiles desplegados en la frontera este de Finlandia. Helsinki ha anunciado que mantendrá la máxima alerta aérea en su frontera septentrional y solicitará un informe técnico exhaustivo a través de los canales de enlace militar que aún conectan ambos países."
+      ],
+      "beginnerBox": {
+        "title": "Policía aérea e intercepción",
+        "text": "La defensa del espacio aéreo es el sistema permanente de vigilancia militar mediante radares y cazas en alerta continua las 24 horas. Cuando una aeronave o misil no identificado entra en el espacio de un país sin plan de vuelo ni autorización, los cazas despegan de urgencia para identificarlo, desviarlo o, si representa una amenaza inminente, derribarlo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Alexander Stubb",
+          "role": "Presidente de Finlandia",
+          "desc": "Máximo responsable de la política exterior y de defensa finlandesa, ha gestionado la respuesta tras la neutralización del misil ruso en su frontera norte.",
+          "wiki": "https://es.wikipedia.org/wiki/Alexander_Stubb"
+        }
+      ],
+      "moreContext": "<p><strong>Finlandia en la OTAN:</strong> Tras compartir más de 1.300 kilómetros de frontera con Rusia bajo décadas de neutralidad militar, Finlandia formalizó su adhesión a la OTAN en abril de 2023, blindando su espacio aéreo bajo el mando unificado de la Alianza.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La insólita disculpa de Putin tras el misil sobre la OTAN",
+          "url": "https://www.elmundo.es/internacional/2026/12/30/6b33b39efdddffcd7b8b457b.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985683651748.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "El arsenal huérfano de Siria: cómo Hezbolá aprovecha las ruinas del régimen de Asad para rearmarse",
+      "shortSummary": "Una investigación internacional destapa cómo la milicia chií libanesa Hezbolá ha logrado recuperar y trasladar a sus bases clandestinas miles de cohetes, drones y misiles antibuque abandonados en los polvorines del ejército sirio tras el colapso del gobierno de Bashar al Asad a comienzos de diciembre.",
+      "longTitle": "El botín del caos en Siria: Hezbolá se rearma saqueando los grandes depósitos militares abandonados por Asad",
+      "longLead": "La precipitada huida del dictador sirio dejó cientos de bases militares a merced de quien llegara primero, y la milicia libanesa ha sido la más rápida en llenar sus arsenales.",
+      "longParagraphs": [
+        "Cuando el régimen de Bashar al Asad se desmoronó hace unas semanas, muchos analistas vaticinaron que Hezbolá, su aliado histórico más estrecho en el Líbano, quedaría aislado y sin suministros. Sin embargo, la realidad sobre el terreno ha tomado un rumbo muy diferente: comandos de la milicia libanesa aprovecharon el vacío de poder para saquear de forma sistemática los mayores complejos armamentísticos del ejército sirio antes de que los grupos rebeldes pudieran tomar el control.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>Durante décadas, Siria fue el puente terrestre por el que Irán enviaba armamento a Hezbolá en el sur del Líbano. Cuando las fuerzas insurgentes entraron en Damasco y provocaron la fuga de Asad, el ejército regular sirio desertó en masa, dejando abiertas puertas de cuarteles, búnkeres subterráneos y almacenes repletos de tecnología militar rusa e iraní de última generación.",
+        "<h4 class=\"article-subhead\">Transporte nocturno por rutas de montaña</h4>Informes de inteligencia y rastreos por satélite confirman que convoyes de camiones pesados operaron sin descanso a través de pasos fronterizos clandestinos en la cordillera del Antilíbano. Entre el material incautado figuran misiles antitanque teledirigidos, proyectiles de precisión de medio alcance y sistemas portátiles de defensa aérea que Hezbolá ha distribuido en túneles reforzados dentro del territorio libanés.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Este rearme a gran escala frustra las expectativas de que Hezbolá quedara desarmada o debilitada tras los intensos bombardeos israelíes del último año. La acumulación de este arsenal de origen sirio aumenta el riesgo de que la frágil tregua en la frontera entre Líbano e Israel vuelva a romperse en cualquier momento con enfrentamientos de mayor alcance destructivo."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es Hezbolá?",
+        "text": "Es una organización política y militar libanesa fundada en los años ochenta con respaldo de Irán. Aunque opera dentro del sistema parlamentario de Líbano, cuenta con una fuerza armada propia muy superior a la del ejército estatal libanés, lo que le permite actuar de facto como un Estado dentro del Estado."
+      },
+      "whoIsWho": [
+        {
+          "name": "Naim Qassem",
+          "role": "Secretario general de Hezbolá",
+          "desc": "Líder de la milicia libanesa desde el otoño de 2024, coordina la reorganización militar del grupo tras los golpes recibidos en la cúpula operativa.",
+          "wiki": "https://es.wikipedia.org/wiki/Naim_Qassem"
+        }
+      ],
+      "moreContext": "<p><strong>La cordillera del Antilíbano:</strong> Esta frontera montañosa y escarpada de más de 150 kilómetros entre Siria y Líbano ha sido históricamente una de las rutas de contrabando militar más difíciles de vigilar por tierra o desde el aire.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "The New York Times — Hezbollah Rebuilt With Assad’s Arms in Syria",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+        }
+      ],
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X-v2.jpg",
+      "imageCaption": "Imagen vía The New York Times"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "El libro del ADN por fin se lee entero: la madre del genoma humano alerta de la brecha sanitaria que viene",
+      "shortSummary": "Científicos internacionales liderados por la genetista Karen Miga han completado la lectura del 100 % del ADN humano sin dejar una sola laguna. El histórico avance permitirá anticipar enfermedades raras y diseñar terapias a la carta, pero Miga advierte: si los sistemas públicos no lo financian, la medicina personalizada solo beneficiará a los más ricos.",
+      "longTitle": "Genoma humano completo al 100 %: el hito médico que descifra todo nuestro ADN pero destapa el miedo a la desigualdad",
+      "longLead": "Veinticinco años después del primer borrador, la ciencia ha terminado de leer cada letra de nuestra genética, abriendo una revolución médica llena de dilemas éticos.",
+      "longParagraphs": [
+        "En el año 2000, el mundo celebró con bombos y platillos la presentación del genoma humano, pero aquel anuncio tenía truco: en realidad faltaba cerca de un 8 % del mapa genético, las partes más enrevesadas y repetitivas que la tecnología de la época era incapaz de descifrar. Ahora, un consorcio internacional liderado por la genetista Karen Miga ha cerrado definitivamente todas esas lagunas, logrando leer por primera vez una secuencia completa de principio a fin.",
+        "<h4 class=\"article-subhead\">Qué escondían las páginas que faltaban</h4>Las regiones que antes eran invisibles para los secuenciadores —denominadas heterocromatina y centrómeros— no eran «basura genética» como se pensaba antiguamente. Esas partes albergan las instrucciones que controlan cómo se dividen las células sin volverse cancerosas y cómo responde nuestro sistema inmune ante infecciones graves. Saber exactamente qué hay ahí permitirá detectar predisposiciones a enfermedades raras antes de que den síntomas.",
+        "<h4 class=\"article-subhead\">La alerta sobre los pacientes de segunda categoría</h4>Sin embargo, la propia investigadora ha alzado la voz para advertir del peligro social de este salto. Si descifrar el genoma completo cuesta miles de euros y solo lo cubren los seguros privados más exclusivos, surgirá una profunda brecha sanitaria: quienes puedan pagarlo recibirán tratamientos adaptados con precisión milimétrica a sus moléculas, mientras la sanidad pública estándar tardará años en poder costearlo para todos.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Completar el genoma marca el inicio de una medicina preventiva real: fármacos diseñados específicamente para el perfil biológico de cada paciente que no provocan efectos secundarios. El gran reto a partir de hoy no es técnico, sino político: garantizar que este inmenso mapa de la vida no se convierta en un privilegio reservado a unos pocos."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el genoma humano?",
+        "text": "Es el manual de instrucciones completo de nuestro cuerpo. Está compuesto por más de 3.000 millones de pares de letras químicas (A, T, C y G) repartidas en 23 pares de cromosomas. Esas letras determinan desde el color de nuestros ojos hasta cómo metabolizamos una pastilla o el riesgo de padecer ciertas dolencias."
+      },
+      "whoIsWho": [
+        {
+          "name": "Karen Miga",
+          "role": "Genetista de la Universidad de California en Santa Cruz",
+          "desc": "Líder del consorcio internacional Telómero a Telómero (T2T), pionera en el desarrollo de técnicas para leer las zonas más complejas del ADN humano.",
+          "wiki": "https://en.wikipedia.org/wiki/Karen_Miga"
+        }
+      ],
+      "moreContext": "<p><strong>El consorcio T2T:</strong> Esta alianza global de científicos utilizó nuevas máquinas de secuenciación de lectura larga, capaces de procesar decenas de miles de letras de ADN del tirón sin perder el hilo de las repeticiones moleculares.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Karen Miga, madre del genoma humano",
+          "url": "https://elpais.com/ciencia/2026-12-30/karen-miga-madre-del-genoma-humano-habra-personas-con-peor-atencion-sanitaria-porque-no-tendran-acceso-a-su-propia-informacion-genetica.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/WAD5PHWNKNCRJJSOP2KW72UDHU.JPG?auth=a5eb030149124c24dd6f22b7a5edb3c3c4fa23a02ff5f4cc66119f03452c8ada",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Golpe al corazón de Google: 'hackers' roban en Navidad el código secreto de sus modelos de inteligencia artificial",
+      "shortSummary": "Piratas informáticos han logrado sustraer parte del código fuente de Gemini 4 Hydrogen y Carbon, los modelos más potentes de inteligencia artificial lanzados por Google. La compañía ha confirmado la filtración y asegura que los datos personales de los usuarios están a salvo, pero el robo supone un serio revés en la feroz carrera tecnológica frente a OpenAI.",
+      "longTitle": "Alarma en Silicon Valley: unos piratas informáticos vulneran los servidores de Google y roban el código de su última IA",
+      "longLead": "Aprovechando la guardia baja de las vacaciones navideñas, un grupo no identificado accedió a los almacenes de programación más restringidos del gigante tecnológico.",
+      "longParagraphs": [
+        "La guerra por liderar la inteligencia artificial acaba de vivir uno de sus episodios más oscuros. Google ha tenido que admitir oficialmente que sufrió una intrusión cibernética durante el fin de semana de Navidad que le ha costado la sustracción de fragmentos críticos del código de desarrollo de sus dos modelos de última generación, bautizados como Gemini 4 Hydrogen y Gemini 4 Carbon.",
+        "<h4 class=\"article-subhead\">Qué se han llevado exactamente</h4>Aunque Google se ha apresurado a aclarar que los asaltantes no accedieron a correos, fotos ni tarjetas de crédito de sus usuarios, el botín tiene un valor estratégico incalculable. Lo robado no son las consultas de la gente, sino el «recetario interno»: la arquitectura de programación y los algoritmos que determinan cómo razonan estos modelos y cómo gestionan su consumo de memoria y computación.",
+        "<h4 class=\"article-subhead\">La sospecha del espionaje corporativo</h4>En el sector tecnológico nadie cree que se trate de simples aficionados en busca de notoriedad. La precisión del ataque apunta a grupos de ciberdelincuencia organizada respaldados por competidores o incluso por agencias de inteligencia extranjeras deseosas de replicar los avances punteros de Google sin invertir los miles de millones de euros que cuesta entrenar estas redes neuronales desde cero.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Tener el código fuente de un modelo puntero permite dos cosas muy peligrosas: aprender sus trucos de optimización para copiarlos y, sobre todo, buscarle vulnerabilidades ocultas para engañarlo o saltarse sus filtros de seguridad. Google ha iniciado una auditoría interna de emergencia para sellar la brecha y revisar los certificados de acceso de miles de ingenieros."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el código fuente de una IA?",
+        "text": "Es el conjunto de instrucciones escritas por programadores que le dicen a la máquina cómo debe estructurarse, procesar la información y aprender. Robar el código fuente equivale a robar los planos y la fórmula matemática secreta con la que se construyó el motor de la inteligencia artificial."
+      },
+      "whoIsWho": [
+        {
+          "name": "Sundar Pichai",
+          "role": "Director ejecutivo de Alphabet y Google",
+          "desc": "Máximo responsable del gigante tecnológico, lidera la reorganización interna de seguridad tras confirmarse el ciberataque contra los modelos Gemini.",
+          "wiki": "https://es.wikipedia.org/wiki/Sundar_Pichai"
+        }
+      ],
+      "moreContext": "<p><strong>La saga Gemini 4:</strong> Presentada a finales de noviembre de 2026, esta familia de modelos se diseñó específicamente para realizar tareas de razonamiento lógico complejo y resolución de código en tiempo real.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Google anuncia que unos hackers le roban código de IA",
+          "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/KIBQB247JNHNDLDFUJ5SOGZE5Q.jpg?auth=7cec4a886b64da94ab198b8f419e7202ad290e00a16b6940ab23c39b60a135d9",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "La rebelión de los tejados solares en Pakistán: por qué millones de placas baratas hunden la demanda de la red",
+      "shortSummary": "Hastiados de los continuos apagones y del encarecimiento desmedido de las tarifas eléctricas oficiales, millones de ciudadanos y pequeñas fábricas en Pakistán han llenado sus techos con placas fotovoltaicas importadas de China. La desconexión masiva ha hecho caer la demanda de la red nacional a niveles no vistos desde 2021.",
+      "longTitle": "El milagro solar que desborda a Pakistán: cómo la energía en los tejados ha dejado sin clientes a las eléctricas",
+      "longLead": "Cansados de pagar fortunas por una luz que se corta a diario, los pakistaníes han protagonizado la mayor transición energética ciudadana del mundo en desarrollo.",
+      "longParagraphs": [
+        "Lo que los planes gubernamentales no consiguieron en dos décadas lo ha logrado el bolsillo de la gente corriente. En apenas tres años, los tejados de las principales ciudades y pueblos de Pakistán se han transformado en un mar continuo de silicio azul. La instalación de paneles solares particulares se ha disparado a un ritmo tan vertiginoso que la demanda de electricidad procedente de la red estatal se ha desplomado por debajo de las cifras de 2021.",
+        "<h4 class=\"article-subhead\">El hartazgo detrás de la desconexión</h4>El origen de este fenómeno radica en una red eléctrica nacional obsoleta y endeudada. Hasta hace poco, una familia de clase media pakistaní sufría cortes de luz de hasta ocho horas diarias mientras sus recibos no paraban de subir para pagar los costes de infraestructuras ineficientes. Ante ese panorama, el abaratamiento histórico de los paneles solares fabricados en la vecina China ofreció una salida imbatible: una inversión accesible para ser energéticamente libres.",
+        "<h4 class=\"article-subhead\">La paradoja del sistema eléctrico tradicional</h4>Pero este auge ciudadano ha generado un dilema inesperado para el Estado. Las compañías eléctricas tenían firmados contratos a largo plazo con centrales térmicas de gas y carbón a las que deben seguir pagando aunque no generen luz. Al perder a sus clientes más solventes —las fábricas y los hogares que ahora se autoabastecen—, las empresas públicas se quedan sin ingresos para mantener el tendido, lo que amenaza con encarecer aún más el servicio para los más pobres que no tienen tejado propio.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>El caso pakistaní es un aviso para todo el planeta sobre la velocidad a la que la energía solar distribuida puede transformar la economía de un país de 240 millones de habitantes. Los gobiernos de los países en desarrollo ya no pueden planificar gigantescas centrales centralizadas sin contar con que los ciudadanos tienen ahora la tecnología a su alcance para montar su propia central en el techo."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la energía solar distribuida?",
+        "text": "Es el modelo donde la electricidad se genera en el mismo sitio donde se consume (en el tejado de una vivienda, un taller o un colegio) mediante paneles fotovoltaicos, en lugar de producirse en una gran central lejana y transportarse por cientos de kilómetros de cables de alta tensión."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La caída del precio fotovoltaico:</strong> Gracias a la sobreproducción en las fábricas asiáticas, el coste de los paneles solares ha caído más de un 60 % a nivel mundial en el último trienio, haciéndolos rentables en plazos inferiores a dos años en países con alta radiación solar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Xataka — Pakistán instala tantos paneles solares que hunde la red",
+          "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021"
+        }
+      ],
+      "image": "https://i.blogs.es/0a6556/tahamie-farooqui-uyii6q9yxli-unsplash/1024_2000.jpeg",
+      "imageCaption": "Imagen vía Xataka"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "El niño de 11 años entronizado en Mongolia que desafía el pulso de Pekín sobre el budismo tibetano",
+      "shortSummary": "Mongolia ha formalizado la entronización de un niño de 11 años como décima reencarnación del Jebtsundamba Khutughtu, la tercera autoridad más sagrada del budismo tibetano. La ceremonia, bendecida por el Dalái Lama, ha enfurecido a Pekín, que exige controlar por ley la elección de los líderes espirituales para asegurarse su lealtad política.",
+      "longTitle": "Tensión en Asia Central: la entronización de un niño de 11 años como líder budista en Mongolia desata la furia de China",
+      "longLead": "Una ceremonia religiosa en Ulán Bator ha reabierto una de las batallas geopolíticas más sensibles de Asia: quién tiene la potestad de nombrar a los líderes espirituales del Tíbet.",
+      "longParagraphs": [
+        "En un solemne ritual celebrado en el monasterio de Gandan, en la capital de Mongolia, un niño de 11 años nacido en Ulán Bator fue investido formalmente con los ropajes dorados del décimo Jebtsundamba Khutughtu. Esta figura ostenta el tercer rango más sagrado de la jerarquía del budismo tibetano, solo por detrás del Dalái Lama y del Panchen Lama, convirtiéndose en el guía espiritual de millones de creyentes en toda la región mongola y siberiana.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>El niño había sido reconocido discretamente por el propio Dalái Lama hace unos años tras un riguroso proceso de búsqueda tradicional budista. Sin embargo, el Partido Comunista Chino sostiene desde hace décadas que cualquier reencarnación de los grandes lamas debe ser aprobada obligatoriamente por el gobierno de Pekín, utilizando un método burocrático de selección mediante una urna de oro que las autoridades chinas diseñaron para vetar a candidatos independientes.",
+        "<h4 class=\"article-subhead\">El pulso por la futura sucesión del Dalái Lama</h4>Lo que está en juego trasciende la devoción religiosa. Con el Dalái Lama rozando ya los 92 años, el régimen chino pretende nombrar a su propio sucesor dócil para extinguir la resistencia política tibetana en el exilio. Al entronizar a un líder joven e independiente en un país vecino como Mongolia, los budistas garantizan que existirá una autoridad religiosa legítima fuera de las garras de Pekín con poder para validar al próximo Dalái Lama cuando llegue el momento.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Mongolia, encajada geográficamente entre gigantes como Rusia y China y económicamente dependiente de las exportaciones de carbón a Pekín, se enfrenta ahora a posibles represalias comerciales. Pekín ya impuso en el pasado aranceles y bloqueos de transporte a los mongoles tras las visitas del Dalái Lama, y este desafío religioso promete tensar la diplomacia regional en los próximos meses."
+      ],
+      "beginnerBox": {
+        "title": "¿Quién es el Dalái Lama y cómo funciona la sucesión?",
+        "text": "Es el líder espiritual histórico del Tíbet. Según la tradición budista tántrica, cuando un lama fallece, su alma no muere sino que se reencarna en un recién nacido. Monjes veteranos buscan señales místicas y prueban a los niños candidatos con objetos del difunto para identificar al sucesor legítimo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Tenzin Gyatso",
+          "role": "Decimocuarto Dalái Lama",
+          "desc": "Líder espiritual del budismo tibetano y premio Nobel de la Paz, exiliado en la India desde 1959 tras la ocupación militar china del Tíbet.",
+          "wiki": "https://es.wikipedia.org/wiki/Dal%C3%A1i_lama"
+        }
+      ],
+      "moreContext": "<p><strong>El precedente del Panchen Lama:</strong> En 1995, el Dalái Lama reconoció a un niño tibetano de seis años como Panchen Lama. Tres días después, el gobierno chino lo secuestró —continúa en paradero desconocido— e impuso a otro candidato afín al régimen.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La entronización de un niño de 11 años pone en jarras a China",
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33d946e85ececb4b8b4573.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985600955465.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-8",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Por qué tus ojos mandan sobre tus oídos: la fascinante trampa mental del «efecto McGurk»",
+      "shortSummary": "Si ves a una persona pronunciar con la boca la sílaba «ga-ga» pero por los altavoces suena «ba-ba», tu cerebro se inventa una solución y te hace escuchar con total claridad «da-da». Este fascinante cortocircuito perceptivo demuestra que oímos con todo el cuerpo y que el cerebro prefiere mentirte antes que admitir una contradicción sensorial.",
+      "longTitle": "La ilusión que hackea tu mente: cómo el «efecto McGurk» demuestra que tus ojos deciden lo que escuchas",
+      "longLead": "Crees que tus oídos registran la realidad de forma fiel, pero un simple juego visual basta para que tu cerebro reescriba los sonidos sin avisarte.",
+      "longParagraphs": [
+        "Imagina que te sientas frente a una pantalla y ves el vídeo en primer plano de una persona moviendo los labios. El movimiento de su boca y garganta corresponde inequívocamente al sonido «ga-ga». Sin embargo, el archivo de audio que suena por los auriculares es una pista nítida que dice «ba-ba». Lo lógico sería que tu oído detectara el sonido real y tus ojos vieran el gesto falso. Pero tu cerebro hace algo completamente insólito: fusiona ambos estímulos y te hace escuchar de forma rotunda e indiscutible la sílaba «da-da».",
+        "<h4 class=\"article-subhead\">Un descubrimiento accidental en los setenta</h4>Este fenómeno fue descubierto en 1976 por los psicólogos cognitivos Harry McGurk y John MacDonald mientras estudiaban cómo aprenden a hablar los bebés. Al sincronizar por error una pista de vídeo con una voz diferente, descubrieron atónitos que incluso los adultos más entrenados caían en el engaño. Lo más asombroso del efecto McGurk es que no desaparece aunque sepas exactamente cómo funciona el truco: basta con mirar la pantalla para escuchar «da-da», y si cierras los ojos, vuelves a oír al instante el auténtico «ba-ba».",
+        "<h4 class=\"article-subhead\">La zona del cerebro donde se mezclan los sentidos</h4>Los estudios de neuroimagen moderna han desvelado qué ocurre dentro de nuestro cráneo. La información visual y la auditiva viajan por autopistas neuronales separadas, pero confluyen en una región llamada surco temporal superior. En la vida salvaje, la vista y el oído solían coincidir siempre al observar a un animal o a un interlocutor. Ante una discrepancia artificial como la del experimento, el cerebro asume que los ojos no se equivocan y recalcula el sonido intermedio para que todo encaje en una experiencia coherente.",
+        "<h4 class=\"article-subhead\">Por qué importa en tu día a día</h4>Este mecanismo explica por qué nos cuesta tanto entender a alguien en un bar ruidoso si no podemos verle la boca, o por qué las personas con mascarilla durante la pandemia sentían que «oían peor». No leemos los labios solo cuando perdemos audición: todos usamos la información visual como un filtro imprescindible para descifrar las conversaciones humanas a diario."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "«The Jinx» (El gafe): la docuserie que destapó a un asesino millonario con el descuido más escalofriante de la televisión",
+      "shortSummary": "A lo largo de seis episodios hipnóticos disponibles en Max, el director Andrew Jarecki investiga a Robert Durst, el excéntrico heredero de un imperio inmobiliario de Nueva York vinculado a tres asesinatos sin resolver durante tres décadas, hasta desembocar en una confesión accidental a micrófono abierto que ya es historia del periodismo de investigación.",
+      "longTitle": "El tropiezo que cazó al multimillonario: por qué «The Jinx» sigue siendo la cúspide absoluta del 'true crime'",
+      "longLead": "Robert Durst creyó que podía torear a las cámaras para limpiar su nombre, pero un descuido en el baño delante de un micrófono encendido dinamitó tres décadas de impunidad.",
+      "longParagraphs": [
+        "Pocas veces una producción televisiva ha alterado el curso de la justicia en la vida real con tanta contundencia como lo hizo *The Jinx: The Life and Deaths of Robert Durst* (*El gafe*). A comienzos de la década de 2010, el heredero de una de las familias más poderosas de rascacielos de Manhattan aceptó voluntariamente sentarse a hablar durante más de veinte horas ante el cineasta Andrew Jarecki. Durst estaba obsesionado con contar su versión sobre tres crímenes con los que siempre se le relacionó: la extraña evaporación de su esposa Kathie en 1982, el asesinato a tiros de su mejor amiga Susan Berman en Los Ángeles y el descuartizamiento de un vecino en Texas.",
+        "<h4 class=\"article-subhead\">El caso explicado desde cero</h4>Robert Durst era un hombre multimillonario, esquivo y con tics nerviosos que había logrado esquivar la cárcel en Texas en 2003 tras admitir que había cortado en pedazos el cadáver de su vecino y arrojado los restos al mar, alegando que actuó en defensa propia durante un forcejeo. La policía llevaba más de treinta años sabiendo que era el nexo común de todas las tragedias que le rodeaban, pero su inmensa fortuna y los mejores abogados de EE. UU. lo habían mantenido siempre en libertad sin pruebas definitivas.",
+        "<h4 class=\"article-subhead\">La carta que acorraló al sospechoso</h4>El gran mérito de la docuserie radica en el rigor implacable de la investigación del equipo de rodaje. Revisando cajas de archivos olvidadas, los realizadores encontraron una carta antigua enviada por Durst a Berman con una falta de ortografía idéntica a una nota anónima que el asesino envió a la policía tras cometer el crimen. Cuando Jarecki le puso ambas cartas delante de los ojos durante la entrevista final, la expresión corporal de Durst cambió por completo, dejando al espectador al borde del asiento.",
+        "<h4 class=\"article-subhead\">Un micrófono que nunca se apagó</h4>El desenlace del sexto capítulo es uno de los momentos más impactantes de la historia documental. Tras terminar la tensa entrevista, Durst se levantó y fue al baño sin quitarse el micrófono de solapa inalámbrico. Creyéndose a solas en el cubículo, comenzó a murmurar para sí mismo una serie de frases entrecortadas que culminaron en un susurro demoledor: «¿Qué demonios hice? Los maté a todos, por supuesto». Las autoridades detuvieron a Durst apenas unas horas antes de que se emitiera el episodio final."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Andrew Jarecki",
+          "role": "Director y documentalista",
+          "desc": "Cineasta estadounidense responsable de la docuserie 'The Jinx' en HBO/Max, cuya meticulosa recopilación de pruebas condujo al arresto y condena de Robert Durst.",
+          "wiki": "https://es.wikipedia.org/wiki/Andrew_Jarecki"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Rocío Vidal («La gata de Schrödinger»): la divulgadora que planta cara a los bulos y a las pseudociencias en YouTube",
+      "shortSummary": "Con más de 700.000 seguidores en YouTube, la periodista y divulgadora científica Rocío Vidal se ha consolidado como una de las voces más valientes de las redes en España, infiltrándose en ferias de terapias alternativas y desmontando conspiraciones con humor ácido, datos empíricos y pedagogía de primer nivel.",
+      "longTitle": "Periodismo sin filtros frente a las supercherías: así combate los bulos Rocío Vidal desde «La gata de Schrödinger»",
+      "longLead": "Meterse en un congreso de terraplanistas o desmontar los timos de las dietas milagro requiere valor y rigor, las dos señas de identidad del canal de divulgación más rebelde de España.",
+      "longParagraphs": [
+        "En un ecosistema digital a menudo dominado por polémicas artificiales y algoritmos que premian la desinformación más disparatada, el canal de Rocío Vidal, *La gata de Schrödinger*, se ha convertido en un auténtico oasis de pensamiento crítico. Periodista de formación y especializada en comunicación científica, esta creadora valenciana ha demostrado que divulgar ciencia no tiene por qué limitarse a leer manuales en una pizarra: puede ser divertido, punzante y con pulso de reportera de calle.",
+        "<h4 class=\"article-subhead\">Infiltrada en el corazón de los disparates</h4>Uno de los formatos que disparó su popularidad fue su serie de reportajes cámara en mano colándose en congresos de pseudociencias. Rocío ha acudido en persona a convenciones de creyentes en la Tierra plana, ferias de terapias con lejía milagrosa y encuentros de gurús emocionales que prometen curar enfermedades graves con la mente. En lugar de limitarse a ridiculizarlos desde la distancia, los entrevista cara a cara con educación impecable para, acto seguido, contraponer cada disparate con la literatura médica oficial.",
+        "<h4 class=\"article-subhead\">Pedagogía frente a la crispación de las redes</h4>Lejos de la soberbia académica que a veces aleja al público general, su estilo conecta gracias a un lenguaje fresco y sin tecnicismos innecesarios. Vidal aborda temas complejos —desde el funcionamiento real de las vacunas o el impacto psicológico del consumo de pornografía hasta el auge de las estafas con criptomonedas entre los más jóvenes— invitando siempre a que el espectador cuestione sus propios sesgos cognitivos antes de compartir cualquier titular sensacionalista.",
+        "<h4 class=\"article-subhead\">Un referente de cultura y pensamiento crítico</h4>Con varios libros publicados y colaboraciones habituales en programas de radio y televisión nacional, *La gata de Schrödinger* representa una generación de divulgadores españoles que han sabido utilizar las mismas herramientas de las redes sociales para construir un escudo frente al engaño. Un canal indispensable para quienes quieren entender la ciencia que nos rodea sin aburrirse ni dejarse engañar por promesas mágicas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Rocío Vidal",
+          "role": "Periodista y divulgadora científica",
+          "desc": "Creadora del canal 'La gata de Schrödinger', referente en España en la lucha contra las pseudociencias, las estafas sanitarias y la desinformación en internet.",
+          "wiki": "https://es.wikipedia.org/wiki/Roc%C3%ADo_Vidal"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "bombonTopic": "YouTube España / Divulgación",
+      "sources": []
+    },
+    {
+      "id": "cib-yt-5qDanyxk5aU",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "5qDanyxk5aU",
+        "title": "El caso Susan Rohde: ¿Gaslighting o celos desmedidos? ¿Realmente se quitó la v1da?",
+        "channelName": "Martha Caballero",
+        "handle": "@MarthaCaballero",
+        "url": "https://www.youtube.com/watch?v=5qDanyxk5aU",
+        "publishedMadrid": "28/12 a las 18:00"
+      },
+      "shortTitle": "Martha Caballero (@MarthaCaballero): «El caso Susan Rohde: ¿Gaslighting o celos desmedidos? ¿Realmente se quitó la v1da?»",
+      "shortSummary": "Nuevo vídeo subido el 28/12 a las 18:00 por Martha Caballero (@MarthaCaballero). En julio de 2016, Susan Rohde, madre de tres hijas, aparece sin vida en el baño de un hotel de lujo en Sudáfrica. Su marido, un exitoso empresario, asegura que Susan se había quitado la vida tras descubrir que él seguía manteniendo una…",
+      "longTitle": "Nuevo vídeo en YouTube de Martha Caballero (@MarthaCaballero): «El caso Susan Rohde: ¿Gaslighting o celos desmedidos? ¿Realmente se quitó la v1da?»",
+      "longLead": "Martha Caballero (@MarthaCaballero) ha publicado nuevo vídeo el 28/12 a las 18:00.",
+      "longParagraphs": [
+        "En julio de 2016, Susan Rohde, madre de tres hijas, aparece sin vida en el baño de un hotel de lujo en Sudáfrica. Su marido, un exitoso empresario, asegura que Susan se había quitado la vida tras descubrir que él seguía manteniendo una…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Martha Caballero (@MarthaCaballero)",
+          "url": "https://www.youtube.com/watch?v=5qDanyxk5aU"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · 4DX",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Jumanji: Mundo abierto",
+      "synopsis": "Aventura dirigida por Jake Kasdan (120 min), continuación de «Jumanji: Siguiente nivel» (2019). Los protagonistas ya lograron escapar de las peligrosas selvas del juego, pero esta vez es Jumanji quien se libera de la consola y desata el caos en nuestro mundo. Pases hoy (miércoles 30): 15:30, 16:00, 17:00, 17:30, 18:45, 19:45, 20:30 y 22:30.",
+      "why": "Entretenimiento ágil y ligero para despejarse una tarde de invierno, disponible tanto en versión original subtitulada (VOSE) como en sala 4DX con efectos físicos.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Puedes verlo todo (You Can See Everything)",
+      "synopsis": "Documental dirigido por Nathan Fielder y Lance Oppenheim (174 min). Treinta y cuatro días antes de ingresar once años en prisión por fraude, Elizabeth Holmes —la célebre fundadora de la empresa tecnológica de análisis de sangre Theranos— invita a un equipo de rodaje escéptico a grabar cada uno de sus movimientos. Lo que empieza como un retrato íntimo deriva en un alucinante viaje de tres años. Pases hoy (miércoles 30): 19:30 y 21:30.",
+      "why": "Una propuesta fascinante si te atraen los casos reales de estafas tecnológicas, los juicios mediáticos y los retratos psicológicos incómodos que juegan con lo que es real y lo que es puesta en escena.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Año cero: El nacimiento de Cristo",
+      "synopsis": "Drama histórico dirigido por Alejandro Monteverde (115 min). Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido; alarmado por perder el trono, Herodes desata la persecución de los inocentes y María deberá proteger al niño anunciado por las profecías. Pase hoy (miércoles 30): 17:00.",
+      "why": "Relato histórico de corte clásico estrenado estas navidades, pensado para una sesión tranquila de tarde en pantalla grande.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Laser Ultra · IMAX · VOSE",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune: Parte Tres",
+      "synopsis": "Ciencia ficción dirigida por Denis Villeneuve (152 min). Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre se ha cobrado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentarse a una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial, mientras Chani rechaza un imperio que no reconoce y el regreso de un espectro del pasado amenaza con desestabilizarlo todo. Pases hoy (miércoles 30): 15:00, 15:30, 16:00, 16:30, 17:00, 18:15, 18:45, 19:15, 19:45, 20:30, 21:30, 22:15 y 22:30.",
+      "why": "Intriga política, conspiraciones y espectáculo visual de primer nivel pensados para exprimir al máximo las salas IMAX o Laser Ultra de Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Talento para matar",
+      "synopsis": "Intriga psicológica dirigida por Anton Corbijn (106 min). Un joven agente literario (Alden Ehrenreich) viaja a Suiza con la misión de convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de escribir una última entrega de la antología de Ripley. El choque inicial entre autora y editor derivará pronto en una relación cada vez más extraña y retorcida. Pase hoy (miércoles 30): 15:00.",
+      "why": "Suspense elegante con aroma a novela negra y un duelo actoral de altura entre Helen Mirren y Alden Ehrenreich: ideal si disfrutas del misterio de sobremesa con calma.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · 4DX · 3D · ScreenX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Superproducción dirigida por Anthony y Joe Russo (151 min) que abre la Fase 6 de Marvel. El Doctor Doom irrumpe como la mayor amenaza del multiverso y pone en jaque todas las realidades, obligando a los Vengadores, los Cuatro Fantásticos y otros héroes clave a unirse por primera vez a gran escala en el preludio de «Avengers: Secret Wars». Pases hoy (miércoles 30): 15:00, 15:10, 15:30, 15:40, 15:45, 15:50, 16:00, 16:30, 17:00, 17:30, 18:30, 18:35, 18:50, 19:00, 19:10, 19:15, 19:45, 20:00, 20:30, 21:10, 21:45, 21:50, 22:00, 22:15, 22:30 y 22:35.",
+      "why": "El gran despliegue de ciencia ficción y acción de estas fiestas, con muchísimos horarios y formatos inmersivos (3D, 4DX o ScreenX) para desconectar sin mirar el reloj.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "synopsis": "Película de animación y fantasía dirigida por Fawn Veerasunthorn y Jason Hand (110 min). Billie, una adolescente impulsiva y poco convencional, libera por accidente unos poderes mágicos secretos y acaba transportada al reino de Hexe, donde la reciben Ms. Quill y Elias Quire mientras descubre misterios familiares capaces de cambiar el mundo de las brujas. Antes de la película se proyecta el corto «Lilo & Scratch». Pases hoy (miércoles 30): 15:30, 17:00 y 18:00.",
+      "why": "La incluimos para reflejar sin omisiones la cartelera real de hoy en Kinépolis Ciudad de la Imagen; aviso honesto: es una cinta animada de corte juvenil y familiar.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "synopsis": "Ciencia ficción dirigida por Francis Lawrence (150 min). Retrocede al mundo de Panem 24 años antes de la primera película, concretamente a la mañana de la cosecha de los 50.º Juegos del Hambre —el llamado «Segundo Vasallaje de los Veinticinco»—, en los que participa un joven Haymitch Abernathy. Pases hoy (miércoles 30): 15:50, 19:00 y 22:15.",
+      "why": "Buen gancho si te gustó el ingenio, las alianzas y la tensión de la saga original, además de desvelar la historia previa de uno de sus personajes más carismáticos.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Drama español dirigido por Los Javis y Javier Calvo (155 min). Entrelaza las vidas de tres hombres en tres épocas distintas, unidas por la sexualidad y el deseo, el dolor y la herencia, y por una de las últimas obras inacabadas de Federico García Lorca. Llegará a Movistar+ en España el 1 de enero de 2027. Pase hoy (miércoles 30): 20:30.",
+      "why": "Una de las propuestas españolas más comentadas del cierre de año —y el último día para verla en sala antes de su estreno doméstico el día de Año Nuevo—.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Las Bárbaras",
+      "synopsis": "Comedia escrita por Lucía Carballal y dirigida por David Selvas que retrata, desde el humor y sin solemnidad, a una generación de mujeres que desafió las normas cuando el feminismo aún no tenía nombre: sus batallas cotidianas, sus derrotas íntimas y una libertad ganada a pulso.",
+      "why": "Teatro adulto e inteligente con humor afilado y personajes de carne y hueso; llega al Infanta Isabel del 27 de enero al 14 de marzo, así que conviene reservar anticipada para arrancar el año con un buen plan cultural.",
+      "place": "Teatro Infanta Isabel (C/ Barquillo, 24, Chueca)",
+      "price": "Desde ~18 € – 35 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/las-barbaras-de-lucia-carballal-en-madrid"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "La cena de los idiotas (en formato musical)",
+      "synopsis": "La célebre comedia teatral de Francis Veber da por primera vez el salto al género musical, manteniendo su humor sobre los enredos humanos y reivindicando —según sus responsables— la risa como refugio frente a los golpes de la vida.",
+      "why": "Un estreno distinto y ágil si te apetece descubrir un clásico moderno de la comedia revisitado con música en directo; consulta el reportaje para conocer el teatro y las fechas exactas.",
+      "place": "Madrid (consultar teatro y funciones en el artículo)",
+      "price": "Consultar entradas en la noticia",
+      "cta": "🎭 Leer entrevista en 20 Minutos ↗",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcmxpNHEzVm5DV2t0ZmI3NEc4ZlE0d1lSekdDdWJUbGp1S1lQWmVuRGlYM2RkUXI4aGpnQThCRE9lVW01dW9UYjh0Qkk1d3UyY2VNNEZzZ2VvdldOcGt3OXBXTVFjUVI2Z0wxdTNDSXZ3MUVraHBxdUM1LUJGNVJOUU5qQWw5UkpCTDNLS1l6MWhaTS1DVEpaelQzV1pMR0FCTFRQYnhoWjVreFZ3aDllYXdtOU40UVRZUloyZ2NHSElvZlB5alN0UUhqenBybU5ObWhaaHR3RzROOF9PYlNPbENISWE2QV81NnJ6U3hUQQ?oc=5"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical de éxito internacional en formato concierto pop en el que las seis esposas de Enrique VIII toman el micrófono para contar su propia versión de la historia británica con sarcasmo brillante, réplicas afiladas y coreografías vibrantes.",
+      "why": "Uno de los montajes más frescos e ingeniosos de la Gran Vía madrileña, perfecto para disfrutar de un musical ágil, divertido y distinto.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Monumental puesta en escena del clásico basado en la novela de Victor Hugo sobre la lucha por la redención de Jean Valjean y la implacable persecución del inspector Javert en la convulsa Francia del siglo XIX, con orquesta completa en directo.",
+      "why": "Cita ineludible si te emocionan los grandes dramas musicales: partitura épica, escenografía majestuosa y un nivel interpretativo sobresaliente.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Aclamado drama contemporáneo de los compositores de «La La Land» que explora la soledad y la necesidad de pertenencia a través de un joven con fobia social envuelto en un malentendido viral tras un trágico suceso.",
+      "why": "Teatro musical adulto, reflexivo y de enorme sensibilidad emocional que deja huella y da pie a una buena conversación al salir de la sala.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de improvisación y monólogo cómico en el que Galder Varas interactúa con el público para convertir detalles cotidianos, pequeñas manías humanas y anécdotas absurdas en un torrente de risas continuas.",
+      "why": "Humor cercano, rápido y sin poses: una opción estupenda para desconectar una tarde en plena Gran Vía y soltar carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-c1",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad: Circo Raluy Legacy",
+      "synopsis": "La histórica pista de Ronda de Atocha acoge hasta el 6 de enero a la célebre familia Raluy Legacy con un montaje que combina estética de época, acrobacias, equilibrios, humor elegante y música en directo.",
+      "why": "Un clásico madrileño con el encanto artesanal del circo europeo de carpa y una producción muy cuidada que se disfruta plenamente como plan adulto en Navidad.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35, Madrid)",
+      "price": "Consultar disponibilidad y tarifas en web",
+      "cta": "🎪 Ver funciones en Circo Price ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-c2",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Farra (Lucas Escobedo)",
+      "synopsis": "Encuentro escénico singular en la Sala Principal de la Comedia donde la poesía y el verso del Siglo de Oro dialogan con el circo contemporáneo: malabares poéticos, equilibrios y música en vivo en un canto a la alegría y el festejo.",
+      "why": "Una propuesta artística refinada y luminosa que une destreza acrobática y literatura clásica, pensada para público adulto sin caer en infantilismos.",
+      "place": "Teatro de la Comedia (C/ del Príncipe, 14, Centro)",
+      "price": "Desde ~12 € – 30 €",
+      "cta": "🎪 Entrevista y detalles en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/lucas-escobedo-farra-es-un-canto-a-la-vida-y-a-celebrarla"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Luz y láseres",
+      "title": "Auroras boreales y lluvias de estrellas con 40 láseres en Conde Duque",
+      "synopsis": "Hoy miércoles 30 de diciembre —última oportunidad para verlo—, un patio histórico del centro de Madrid transforma el cielo nocturno en una bóveda celeste artificial: cuarenta láseres proyectan auroras boreales y lluvias de estrellas con acceso gratuito.",
+      "why": "Un plan invernal gratuito, sorprendente y muy visual para pasear al caer la tarde sin prisas ni alcohol, antes de que cierre definitivamente sus puertas hoy.",
+      "place": "Patio histórico de Conde Duque (Centro de Cultura Contemporánea, Madrid)",
+      "price": "Entrada gratuita (consultar horarios y accesos en el reportaje)",
+      "cta": "❄️ Leer horarios y acceso en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/madrid-cielos-boveda-celeste-conde-duque-40-laseres-abre-cada/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Barrio",
+      "title": "La calle Leiza de Orcasitas convertida en el Polo Norte vecinal",
+      "synopsis": "Vecinos del barrio de Orcasitas llevan trabajando desde septiembre —en ocasiones hasta las cuatro de la madrugada— para levantar en plena calle un poblado invernal artesanal con nieve artificial, un tren Polar Express e iglús.",
+      "why": "Un plan navideño cercano, gratuito y lleno de ingenio popular fuera de los circuitos saturados del centro, ideal para acercarse a pasear al atardecer.",
+      "place": "Calle Leiza (Orcasitas, Madrid)",
+      "price": "Acceso libre y gratuito",
+      "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/ni-las-grandes-instalaciones-del-centro-de-madrid-los-vecinos-de-la-calle-leiza/"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Drones",
+      "title": "El mayor espectáculo navideño con más de 2.000 drones en el Hipódromo de la Zarzuela",
+      "synopsis": "El Hipódromo de la Zarzuela abre sus puertas estas fiestas con caminos iluminados al aire libre y un despliegue aéreo protagonizado por más de 2.000 drones sincronizados que dibujan figuras navideñas en el cielo nocturno.",
+      "why": "Tecnología e ilusión invernal en una alternativa silenciosa y muy visual a la pirotecnia clásica, perfecta para disfrutar abrigada y mirando hacia arriba.",
+      "place": "Hipódromo de la Zarzuela (Av. del Padre Huidobro, s/n, Moncloa-Aravaca)",
+      "price": "Consultar entradas y pases en el reportaje",
+      "cta": "❄️ Ver fechas y entradas en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/entradas-espectaculo-drones-navidad-hipodromo-skymas-christmas-drone-shows/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Nochevieja",
+      "title": "Ana Torroja despedirá el año gratis en la Puerta del Sol",
+      "synopsis": "La voz de Mecano encabezará mañana jueves 31 de diciembre la Nochevieja madrileña con un concierto gratuito al aire libre en la Puerta del Sol, repasando sus grandes éxitos horas antes de las campanadas.",
+      "why": "Una forma muy madrileña de cerrar 2026 con música en directo y las doce uvas en la calle, sin reservas ni fiestas privadas; conviene abrigo y llegar con margen.",
+      "place": "Puerta del Sol (Centro de Madrid)",
+      "price": "Entrada libre hasta completar el aforo de la plaza",
+      "cta": "❄️ Horarios y accesos en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/ana-torroja-cantara-gratis-puerta-sol-nochevieja-hora-empieza-mecano/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Pista de hielo",
+      "title": "Nevada diaria y pista de hielo en Matadero Madrid",
+      "synopsis": "El centro de creación de Legazpi acoge hasta el 4 de enero una pista de hielo al aire libre de 600 metros cuadrados, autómatas históricos restaurados del Ayuntamiento y una nevada artificial controlada cada tarde al caer el sol.",
+      "why": "Un entorno invernal con encanto arquitectónico junto al río, perfecto para patinar con tranquilidad o pasear al atardecer lejos de las aglomeraciones de la Puerta del Sol.",
+      "place": "Matadero Madrid (Plaza de Legazpi, 8, Arganzuela)",
+      "price": "Pase de patinaje: 6,50 € (acceso a la plaza libre)",
+      "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🚄 Escapada de Navidad",
+      "title": "Escapada de luces en AVE: la Navidad encendida del Alcázar de Córdoba",
+      "synopsis": "A menos de dos horas en tren desde Madrid, Córdoba ilumina los jardines del Alcázar de los Reyes Cristianos —monumento Patrimonio de la Humanidad— con miles de luces entre la vegetación en un recorrido nocturno de estética andalusí.",
+      "why": "Una escapada invernal sin madrugones ni alcohol: historia milenaria, buena mesa y un paseo nocturno muy especial para hacer de ida y vuelta en el día desde Atocha.",
+      "place": "Alcázar de los Reyes Cristianos (Córdoba; AVE desde Madrid-Puerta de Atocha)",
+      "price": "Consultar tarifas de la entrada en el reportaje (billete de AVE aparte)",
+      "cta": "❄️ Leer la escapada en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-navidad-alcazar-reyes-cristianos-cordoba/"
+    },
+    {
+      "id": "esp-t7",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Artesanía",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Muestra tradicional instalada en los bulevares de Recoletos con más de 150 talleres oficiales de orfebrería, cerámica contemporánea, marroquinería y encuadernación artística procedentes de toda España.",
+      "why": "Plan sosegado para pasear por el centro, descubrir piezas hechas a mano y resolver los regalos de Reyes apoyando a pequeños artesanos.",
+      "place": "Paseo de Recoletos (entre Colón y Cibeles)",
+      "price": "Acceso libre y gratuito",
+      "cta": "❄️ Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t8",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎻 Música clásica · Enero",
+      "title": "Conciertos de música clásica para dar la bienvenida a 2027 en Madrid",
+      "synopsis": "La capital arranca enero con una agenda especial de música clásica en escenarios con historia y acústica privilegiada como el Teatro Real, el Palacio de los Duques de Santoña o la llamada «Capilla Sixtina» de Madrid.",
+      "why": "Un plan sereno, elegante y sin alcohol para empezar el año escuchando buena música en directo dentro de algunos de los interiores más bonitos de la ciudad.",
+      "place": "Teatro Real, Palacio de los Duques de Santoña y otras sedes históricas de Madrid",
+      "price": "Consultar fechas y entradas por sala en el reportaje",
+      "cta": "🎻 Ver agenda en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/conciertos-musica-clasica-madrid/"
+    },
+    {
+      "id": "esp-o1",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🎨 Arte urbano · Mural",
+      "title": "El mural en Moratalaz de PichiAvo, el dúo que trabajó dos años para GTA VI",
+      "synopsis": "Los artistas urbanos valencianos PichiAvo —que colaboraron en secreto durante dos años con el videojuego «Grand Theft Auto VI»— firman una gran obra al aire libre visitable en el distrito madrileño de Moratalaz.",
+      "why": "Un paseo curioso y gratuito para descubrir arte urbano monumental a cielo abierto sin aglomeraciones ni alcohol, con una historia sorprendente detrás.",
+      "place": "Distrito de Moratalaz, Madrid (ubicación exacta en el reportaje)",
+      "price": "Acceso libre y gratuito",
+      "cta": "🎨 Ver ubicación en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/ni-en-miami-ni-en-vice-city-los-grafiteros-valencianos-que-trabajaron-dos-anos-e/"
+    },
+    {
+      "id": "esp-o2",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🧭 Nuevo museo · Exploradores",
+      "title": "Preventa del nuevo museo para exploradores: del Salto Ángel a las auroras boreales",
+      "synopsis": "Acaba de arrancar en Madrid la preventa de un nuevo espacio expositivo dedicado a los exploradores, concebido para viajar sin salir de la ciudad desde el Salto Ángel hasta las auroras boreales.",
+      "why": "Una novedad invernal distinta y curiosa —con descuento de lanzamiento del 40 % en preventa— ideal para una tarde de descubrimiento sin prisas y a resguardo del frío.",
+      "place": "Madrid (consultar ubicación exacta y fechas de apertura en el reportaje)",
+      "price": "Entradas desde 9 € (con un 40 % de descuento en preventa)",
+      "cta": "🧭 Ver detalles y preventa en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/astroland-museo-exploradores-entradas/"
+    },
+    {
+      "id": "esp-o3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🖼️ Exposición · Museo",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Monográfica que reúne más de 130 piezas maestras del pintor ampurdanés junto a documentos y bocetos que indagan en el impacto del psicoanálisis y los sueños en el surrealismo.",
+      "why": "Un refugio cultural cálido e impecable para una tarde de invierno en el Paseo del Prado, con opción de acceso nocturno gratuito los sábados.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8)",
+      "price": "General 14 € (gratis sábados 21:00 a 23:00 h)",
+      "cta": "❄️ Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-o4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🏺 Alfarería y cerámica",
+      "title": "Iniciación a la alfarería y el torno en Lumbre y Barro",
+      "synopsis": "Taller emblemático en Chamberí con cursos de iniciación tanto al torno alfarero (centrar el barro y levantar tazas o cuencos) como al modelado manual (pellizco, churros y planchas). Ofrecen intensivos de fin de semana y clases regulares para empezar desde cero con materiales y cocciones incluidos.",
+      "why": "Ideal para desconectar con las manos, probar la alfarería sin experiencia previa y llevarte a casa tus propias piezas cocidas y esmaltadas.",
+      "place": "Lumbre y Barro (C/ de Gaztambide, 24, Chamberí, Madrid)",
+      "price": "Consultar tarifa de intensivo o bono mensual",
+      "cta": "🏺 Ver cursos en Lumbre y Barro ↗",
+      "url": "https://www.lumbreybarro.com/"
+    },
+    {
+      "id": "esp-o5",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🧶 Manualidades · Tufting",
+      "title": "Taller creativo de tufting (alfombras artesanales) en Apachucharte",
+      "synopsis": "Experiencia práctica de unas 3 horas en la que aprendes a usar la pistola eléctrica de tufting sobre bastidor tensado para crear tu propia alfombra o tapiz de lana personalizado paso a paso, con todos los materiales incluidos.",
+      "why": "Una manualidad distinta y muy adictiva para pasar una tarde entretenida: no exige saber dibujar ni coser y sales con una pieza hecha por ti.",
+      "place": "Apachucharte Espacio Artesano (Arganzuela / Retiro, Madrid)",
+      "price": "Desde ~75 € (bastidor 50×50 / 60×70 cm)",
+      "cta": "🧶 Ver plazas en Apachucharte ↗",
+      "url": "https://www.apachucharte.com/"
+    },
+    {
+      "id": "esp-o6",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🕯️ Velas y jabones",
+      "title": "Taller de velas y jabones artesanales en Soap & Candles",
+      "synopsis": "Sesión guiada de unas 2 horas en un ático de Gran Vía donde trabajas ceras vegetales, aceites esenciales, aromas y colorantes para elaborar tus propias velas aromáticas y jabones personalizados y llevártelos listos para casa.",
+      "why": "Plan creativo, tranquilo y sensorial para desconectar sin prisas en pleno centro de Madrid, perfecto tanto para ir sola como en compañía.",
+      "place": "Soap & Candles (Gran Vía, Centro, Madrid)",
+      "price": "Desde ~38,99 € por persona (materiales incluidos)",
+      "cta": "🕯️ Ver talleres en Soap & Candles ↗",
+      "url": "https://soapandcandles.es/"
+    },
+    {
+      "id": "esp-o7",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🎭 Curso de teatro",
+      "title": "Curso de iniciación al teatro e improvisación en Estudio Teatro Madrid",
+      "synopsis": "Clases prácticas para adultos sin experiencia previa centradas en la desinhibición, la voz, el juego dramático y la improvisación en grupo, con ambiente cercano y grupos reducidos.",
+      "why": "Si te apetece probar interpretación desde cero, es una forma genial de soltarse, reírse, conocer gente nueva y vivir el teatro desde dentro.",
+      "place": "Estudio Teatro Madrid (Madrid — consultar sede exacta del grupo)",
+      "price": "Consultar clase de prueba y cuota mensual en web",
+      "cta": "🎭 Ver cursos en Estudio Teatro Madrid ↗",
+      "url": "https://estudioteatromadrid.com/"
+    },
+    {
+      "id": "esp-esc-1",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Mastermind» — Fox in a Box Madrid",
+      "synopsis": "Thriller de investigación criminal centrado en la deducción y la estrategia: deberéis anticiparos a los movimientos de una mente criminal muy peligrosa siguiendo pistas y atando cabos a contrarreloj, completamente sin miedo, sin sustos y sin actores.",
+      "why": "Encaja al 100 % con lo que más te gusta: trama de crimen e investigación estilo serie policiaca, ritmo tenso pero puramente mental y cero terror.",
+      "place": "Fox in a Box Madrid (zona Atocha / Palos de la Frontera, Madrid)",
+      "price": "Desde ~20 € – 30 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver disponibilidad en Fox in a Box ↗",
+      "url": "https://foxinaboxmadrid.com/"
+    },
+    {
+      "id": "esp-esc-2",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Callejón Diggón» — Freak Room",
+      "synopsis": "Aventura mágica inspirada en el universo de Harry Potter y las tiendas secretas ocultas al mundo muggle. Destaca por una ambientación muy cuidada y mecanismos con tecnología integrados para que los hechizos y enigmas cobren vida sin un solo susto.",
+      "why": "Plan redondo de fantasía, magia e ingenio tecnológico en pleno centro de Madrid, con ambiente inmersivo y 0 % terror.",
+      "place": "Freak Room (C/ del Olmo, Centro, Madrid)",
+      "price": "Desde ~20 € – 28 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver reservas en Freak Room ↗",
+      "url": "https://freakroom.es/"
+    },
+    {
+      "id": "esp-esc-3",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Misterio del Quijote» — EXIT Game Madrid",
+      "synopsis": "Juego clásico de misterio e investigación literaria en una de las salas más veteranas y queridas de Madrid: pruebas lógicas impecables, pistas ocultas y una ambientación cuidada al detalle (incluso tiene modo competición en dos salas gemelas).",
+      "why": "Perfecto para disfrutar de pura deducción, calma y buen diseño de enigmas en Chamberí, sin terror ni sobresaltos.",
+      "place": "EXIT Game Madrid (Chamberí, Madrid)",
+      "price": "Desde ~20 € – 30 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver sesiones en EXIT Game ↗",
+      "url": "https://exit-game.es/"
+    },
+    {
+      "id": "esp-g1",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico Navideño de Nuevos Ministerios",
+      "synopsis": "Espacio al aire libre con casetas gourmet y puestos gastronómicos que congrega a obradores de referencia como Alex Cordobés, The Cookie Lab y los churros clásicos de San Ginés, junto a bocados salados de Lhardy y Arzábal.",
+      "why": "Excelente excusa para merendar repostería artesana o tomar un chocolate caliente de calidad en una parada rápida y sin alcohol.",
+      "place": "Explanada de El Corte Inglés Castellana (C/ Raimundo Fernández Villaverde, 65)",
+      "price": "Entrada libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    }
+  ]
+}
