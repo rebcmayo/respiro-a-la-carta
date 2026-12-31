@@ -1,0 +1,1754 @@
+{
+  "meta": {
+    "dateFull": "Jueves, 31 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "invierno",
+    "seasonIcon": "❄️",
+    "seasonLabel": "Novedades de invierno"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Madrid despide 2026 con la vivienda y la movilidad en el centro: luz verde a 5.500 pisos nuevos en Pozuelo, pulso legal contra el Gobierno y abonos de transporte congelados pese a la subida oficial del 4 %."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "España cierra ocho años de gobierno con 378 iniciativas aprobadas —más de la mitad por decreto—, mientras Santiago abre hoy el Año Santo Xacobeo 2027 y los funcionarios valencianos estrenan mañana la semana de 35 horas."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "El mundo llega a Nochevieja en tensión: Rusia y Ucrania arrancan una tregua de 48 horas tras nuevos ataques, Trump estudia golpear a Irán y Snapchat pondrá un tope diario de 90 minutos a los adolescentes en Estados Unidos."
+    }
+  ],
+  "funFact": {
+    "category": "Historia tech",
+    "emoji": "☕",
+    "stat": "1991",
+    "headline": "La primera webcam del mundo nació para no ir en balde a por café",
+    "text": "En 1991, varios investigadores de la Universidad de Cambridge se hartaron de recorrer el edificio hasta la sala de descanso solo para descubrir que la cafetera estaba vacía. Conectaron una cámara a su red interna que mostraba una minúscula imagen en blanco y negro de la jarra; en 1993 la subieron a internet y la convirtieron en la primera webcam de la historia, activa hasta 2001.",
+    "analogy": "Es como desplegar tecnología de vigilancia en la oficina únicamente para comprobar desde la silla si queda café antes de levantarte."
+  },
+  "charts": {
+    "chartPozuelo": {
+      "title": "🏠 Reparto de las 5.500 nuevas viviendas en Pozuelo",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " pisos",
+      "labels": [
+        "Precio limitado",
+        "Resto del barrio"
+      ],
+      "values": [
+        2900,
+        2600
+      ],
+      "colors": [
+        "#2d7d6e",
+        "#8f5c38"
+      ]
+    },
+    "chartA5": {
+      "title": "⏱️ Tiempo para salir del barrio tras el túnel de la A-5",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " min",
+      "labels": [
+        "Antes",
+        "Ahora"
+      ],
+      "values": [
+        5,
+        20
+      ],
+      "colors": [
+        "#2d7d6e",
+        "#c04c38"
+      ]
+    },
+    "chartJornada": {
+      "title": "🕒 Semana laboral de empleados públicos en C. Valenciana",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " h",
+      "labels": [
+        "Jornada anterior",
+        "Desde el 1 de enero"
+      ],
+      "values": [
+        37.5,
+        35
+      ],
+      "colors": [
+        "#664891",
+        "#2d7d6e"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Luz verde al megabarrio de Pozuelo: 5.500 nuevas viviendas tras seis años de espera",
+      "shortSummary": "El futuro barrio de ARPO, en Pozuelo de Alarcón, por fin salva el último obstáculo en las carreteras: el Ministerio de Transportes ha emitido el informe favorable que faltaba para empezar a preparar el terreno a principios de 2027. Más de la mitad de los pisos (2.900) tendrán precio limitado para facilitar el acceso a la vivienda.",
+      "longTitle": "Desbloqueo histórico en el oeste de Madrid: así será el nuevo barrio de 5.500 viviendas que Pozuelo esperaba desde hace seis años",
+      "longLead": "Un terreno enorme de 240 hectáreas llevaba más de seis años encallado entre papeles y cruces de carreteras. Ahora, un visto bueno clave del Gobierno central abre la puerta a que las primeras grúas lleguen a principios de 2027.",
+      "longParagraphs": [
+        "Después de seis años de tramitación administrativa, el oeste de la región desbloquea una de sus mayores operaciones de vivienda. El proyecto se conoce como ARPO —siglas de Área de Reparto Pozuelo Oeste— y tiene espacio para levantar unas 5.500 viviendas y acoger a alrededor de 20.000 nuevos vecinos en Pozuelo de Alarcón.",
+        "La pieza que faltaba no dependía solo del ayuntamiento: varias carreteras estatales cruzan esa zona y el proyecto no podía avanzar sin la autorización del Ministerio de Transportes. Este martes llegó por fin ese informe favorable, que actúa como llave maestra antes de la aprobación definitiva del consistorio para arrancar la urbanización —es decir, abrir calles, instalar tuberías, luz y aceras antes de construir los edificios—.",
+        "<h4 class=\"article-subhead\">Qué tipo de viviendas se van a construir</h4>",
+        "Uno de los datos más relevantes para quien busca casa en una zona tradicionalmente cara es la proporción de vivienda asequible. Según los datos del proyecto, más de la mitad de los pisos —2.900 de los 5.500 previstos— serán VPPL, siglas de «vivienda de protección pública de precio limitado».",
+        "En la práctica, eso significa que no se pueden vender al precio libre del mercado: tienen un tope fijado por la administración y están reservadas para compradores que cumplen unos requisitos de ingresos, como medida para evitar que solo puedan acceder las rentas más altas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "En plena tensión por la escasez de vivienda en la Comunidad de Madrid, sumar un barrio del tamaño de una ciudad pequeña supone un alivio potencial a medio plazo. Eso sí, el calendario real requiere paciencia: el informe favorable permite iniciar los trámites finales para urbanizar a primeros de 2027, pero las casas tardan aún varios años en levantarse y entregarse."
+      ],
+      "beginnerBox": {
+        "title": "Cómo nace un barrio nuevo (sin perderse en la jerga)",
+        "text": "Antes de poner un solo ladrillo, un terreno agrícola o vacío necesita pasar por años de «tramitación urbanística». Primero se aprueba el plan, luego el reparto de suelo entre propietarios (eso significa «área de reparto»), después se consiguen informes de carreteras, agua y electricidad, y solo al final se urbaniza (aceras y redes) para poder edificar. Un solo informe atascado puede frenar el proceso años enteros."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Los números clave de ARPO:</strong> 240 hectáreas de superficie, alrededor de 5.500 viviendas proyectadas (2.900 de precio limitado o VPPL) y capacidad estimada para unos 20.000 habitantes en el término municipal de Pozuelo de Alarcón.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Luz verde a las 5.500 viviendas de Arpo",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b352f51e9cf4ab8098b45ac.html"
+        },
+        {
+          "name": "ABC Madrid — Pozuelo desbloquea un barrio con 5.500 viviendas",
+          "url": "https://www.abc.es/espana/madrid/pozuelo-logra-desbloquear-construccion-barrio-5500-viviendas-20261231002801-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986476873283.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "chartId": "chartPozuelo"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "Choque por la vivienda en el Constitucional: Madrid recurre el decreto estatal",
+      "shortSummary": "El Gobierno de la Comunidad de Madrid ha llevado ante el Tribunal Constitucional el llamado «decreto Maricarmen», la norma estatal de vivienda. Madrid sostiene que invade sus competencias autonómicas, le impone nuevos gastos y cambia las reglas de acceso a la vivienda pública, abriendo un pulso legal que deberán resolver los magistrados.",
+      "longTitle": "La guerra de la vivienda llega al Constitucional: por qué la Comunidad de Madrid recurre el decreto estatal",
+      "longLead": "Quién decide las reglas de la vivienda pública y quién paga la factura. Ese es el fondo del recurso que el Ejecutivo madrileño acaba de presentar ante el Tribunal Constitucional contra la nueva norma estatal.",
+      "longParagraphs": [
+        "La Comunidad de Madrid ha decidido llevar a los tribunales la política de vivienda del Gobierno central. En concreto, ha presentado un recurso ante el Tribunal Constitucional contra el decreto estatal conocido como «decreto Maricarmen».",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En España, tanto el Estado como las comunidades autónomas tienen márgenes de actuación en materia de vivienda, y no es raro que choquen cuando gobiernan partidos distintos. El Gobierno regional madrileño acusa a esta norma estatal de «invasión de competencias» —es decir, de regular cuestiones que, a su juicio, corresponden exclusivamente a la autonomía y no al Ejecutivo central—.",
+        "Además del choque sobre quién manda en vivienda, Madrid denuncia otros tres efectos prácticos: que el decreto vulnera su «autonomía financiera» al imponerle nuevas cargas económicas que tendría que asumir con su propio presupuesto, que genera «inseguridad jurídica» (dudas sobre qué norma aplicar en cada caso) y que altera los criterios de acceso a la vivienda pública.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Un recurso de este tipo no cambia la vida de los inquilinos ni de los compradores de un día para otro, pero congela o condiciona la seguridad con la que se aplican las normas hasta que el Constitucional se pronuncie. El tribunal tendrá que decidir si el Estado se ha extralimitado en sus funciones o si la norma encaja dentro del marco común de la Constitución."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el Tribunal Constitucional y qué significa «invadir competencias»",
+        "text": "Imagina la Constitución como el reglamento de una comunidad de pisos: fija qué decide la junta central (el Estado) y qué decide cada vecino en su casa (las comunidades autónomas). Cuando una autonomía cree que el Gobierno central se ha metido en sus asuntos —o le ha creado un gasto sin darle dinero—, acude al Tribunal Constitucional, que actúa como árbitro máximo para decidir si la ley respeta ese reparto."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Recurso ante el Constitucional por la norma de vivienda",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b34f758fdddff35208b45a5.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986334981430.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Detenidos nueve grafiteros de Cercanías acusados de frenar trenes y prender fuego a un pasajero",
+      "shortSummary": "La Policía Nacional ha arrestado a nueve jóvenes vinculados a una banda de grafitis en la red de Cercanías de Madrid. Según la investigación, tiraban del freno de emergencia para pintar los convoyes en menos de diez minutos y llegaron a agredir a dos viajeros que les recriminaron su actitud. El juez les ha prohibido acercarse a Cercanías.",
+      "longTitle": "Frenos de emergencia, pintadas exprés y fuego contra un viajero: caen nueve grafiteros de Cercanías",
+      "longLead": "Lo que empieza como una pintada rápida en un vagón puede acabar en un ataque brutal. Una operación policial ha terminado con nueve detenidos y una orden judicial que los veta de toda la red de Cercanías en Madrid.",
+      "longParagraphs": [
+        "La Policía Nacional ha desmantelado la actividad de nueve jóvenes varones relacionados principalmente con una banda —lo que en el argot del grafiti llaman una «crew»— con base en el norte de Madrid. Se les atribuyen pintadas en trenes de Cercanías, daños en las instalaciones ferroviarias y agresiones graves a usuarios.",
+        "<h4 class=\"article-subhead\">Cómo actuaban en cuestión de minutos</h4>",
+        "Según los datos de la investigación, su método buscaba paralizar el tren en pleno servicio: accionaban los frenos de emergencia para obligar a detener el convoy y aprovechaban ese parón inesperado para pintar los vagones en menos de diez minutos antes de huir.",
+        "Más allá de los retrasos y el coste de limpiar los convoyes, los arrestos destacan por la violencia empleada. Los sospechosos llegaron a atacar a dos pasajeros que les recriminaron lo que estaban haciendo; a uno de ellos, según la investigación recogida por los medios, le prendieron fuego en la ropa y el pelo.",
+        "<h4 class=\"article-subhead\">Qué ha decidido el juez ahora</h4>",
+        "Tras pasar a disposición judicial, el juez ha impuesto a los detenidos una orden de alejamiento de la red de Cercanías. Es una medida cautelar —es decir, una prohibición temporal mientras sigue adelante el proceso penal— que busca impedir que vuelvan a entrar en estaciones o trenes para repetir los sabotajes o intimidar a viajeros."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una «orden de alejamiento» en un caso así",
+        "text": "Aunque solemos asociar la orden de alejamiento a personas concretas, un juez también puede prohibir acercarse a un lugar o a toda una red de transporte si considera que existe riesgo de que se repitan los delitos. Si alguno de los acusados pisa una estación de Cercanías incumpliendo esa orden, se expone a un delito más grave y a perder la libertad provisional."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Nueve jóvenes detenidos por pintar trenes de Cercanías",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b34cffefc6c83ba668b45bb.html"
+        },
+        {
+          "name": "ABC Madrid — Orden de alejamiento de Cercanías para nueve grafiteros",
+          "url": "https://www.abc.es/espana/madrid/orden-alejamiento-cercanias-nueve-grafiteros-metieron-fuego-20261230115242-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — Detenidos por dañar trenes y agredir a viajeros",
+          "url": "https://www.20minutos.es/madrid/detenidos-nueve-jovenes-por-hacer-grafitis-trenes-cercanias-madrid-causar-danos-red-agredir-viajeros_7079102_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986569131250.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "Transporte en Madrid en 2027: los precios se congelan por ahora, pero la tarifa oficial sube un 4 %",
+      "shortSummary": "El Boletín Oficial de la Comunidad de Madrid ya ha publicado las tarifas que arrancan el 1 de enero de 2027. Los abonos mensuales y bonos de 10 viajes no subirán para el usuario gracias a los descuentos, pero el precio base oficial se encarece un 4 % y el billete sencillo de Metro en zona A costará siempre 1,50 euros. Además, se deja la puerta abierta a revisar precios en julio.",
+      "longTitle": "Cuánto pagarás por el Metro y el autobús en 2027: alivio en enero, aviso de posible subida en julio",
+      "longLead": "Si viajas con abono mensual o tarjeta de diez viajes, tu bolsillo no lo notará en enero. Pero la letra pequeña publicada en el boletín oficial esconde dos pistas importantes sobre lo que podría pasar a mitad de año.",
+      "longParagraphs": [
+        "La Comunidad de Madrid ha publicado este miércoles en su boletín oficial el cuadro de tarifas del transporte público que entra en vigor este viernes, 1 de enero de 2027. La buena noticia inmediata es que el usuario habitual seguirá pagando lo mismo que hasta ahora en sus abonos mensuales y en las tarjetas de diez viajes, porque se mantienen los descuentos ya aprobados.",
+        "<h4 class=\"article-subhead\">El único cambio inmediato: el billete sencillo de Metro</h4>",
+        "La excepción en la taquilla será el billete sencillo de Metro dentro de la zona A (el centro y la mayor parte de la capital): dejará de variar según el número de estaciones y pasará a tener un precio fijo de 1,50 euros en cualquier trayecto de esa zona.",
+        "<h4 class=\"article-subhead\">Por qué se habla de una subida del 4 % si pagas lo mismo</h4>",
+        "Aquí conviene distinguir entre dos cifras distintas: la «tarifa oficial» (el precio real sin ayudas) y el precio final de venta al público (lo que pagas tú tras restar las subvenciones). Por segundo año consecutivo, Madrid actualiza al alza esas tarifas oficiales en un 4 %, aunque de momento ese aumento lo absorben las ayudas públicas para que no repercuta en los viajeros.",
+        "<h4 class=\"article-subhead\">La fecha marcada en rojo: 1 de julio</h4>",
+        "El propio texto oficial incluye una advertencia clara: «Todos los precios referidos podrán ser objeto de revisión a partir del 1 de julio». Dicho en lenguaje llano, si a mitad de 2027 cambian o decaen los descuentos actuales, las tarifas más altas dejarían de estar amortiguadas por las bonificaciones."
+      ],
+      "beginnerBox": {
+        "title": "Tarifa oficial frente a precio bonificado: por qué importa la diferencia",
+        "text": "Es parecido a un cupón de descuento sobre un producto cuyo precio de etiqueta sigue subiendo cada año. Mientras el cupón cubre la diferencia, pagas poco; pero si algún día retiran el cupón, el salto en caja es mucho mayor porque se acumula toda la subida de las tarifas oficiales de años anteriores."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Mantiene descuentos pero avisa de posible subida en julio",
+          "url": "https://www.eldiario.es/madrid/somos/comunidad-madrid-mantiene-descuentos-transporte-publico-avisa-subir-precios-julio_1_13766069.html"
+        },
+        {
+          "name": "20minutos Madrid — Las tarifas suben un 4 % pero no repercuten al viajero",
+          "url": "https://www.20minutos.es/madrid/las-tarifas-transporte-madrid-subiran-un-4-2027-pero-encarecimiento-seguira-sin-repercutirse-los-viajeros_7079058_0.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/b0d11254-8bdb-43d6-9f56-1519c1a76bc0_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "La gripe acelera en Madrid y todavía faltan dos semanas para llegar al pico",
+      "shortSummary": "Las autoridades sanitarias prevén que los contagios de gripe sigan creciendo en la Comunidad de Madrid durante las próximas dos semanas. La incidencia en los centros de salud supera ya los 100 casos por cada 100.000 habitantes y los ingresos hospitalarios alcanzan los 11 por cada 100.000, concentrados sobre todo en mayores de 80 años.",
+      "longTitle": "Lo peor de la gripe aún no ha llegado: Madrid espera el pico de contagios en dos semanas",
+      "longLead": "Entre reuniones familiares, frío y celebraciones de fin de año, el virus sigue ganando terreno. Sanidad calcula que los casos seguirán subiendo durante los primeros compases de enero antes de empezar a remitir.",
+      "longParagraphs": [
+        "Si notas más tos, fiebre y bajas laborales alrededor, no es solo una impresión: la ola estacional de gripe avanza con fuerza en la Comunidad de Madrid. Según las previsiones sanitarias difundidas esta semana, la curva de contagios todavía no ha tocado techo y seguirá al alza durante unas dos semanas más.",
+        "<h4 class=\"article-subhead\">Qué dicen las cifras exactamente</h4>",
+        "En los centros de salud —lo que en sanidad se llama Atención Primaria—, la incidencia supera ya el centenar de casos por cada 100.000 habitantes: 105 según el balance recogido por El Mundo y 111,74 según los datos publicados por 20minutos. Esta medida sirve para poder comparar una semana con otra de forma justa, independientemente de cuánta gente viva en cada zona.",
+        "<h4 class=\"article-subhead\">Quiénes están sufriendo la parte más dura</h4>",
+        "Más allá de las molestias en casa, el indicador que más vigilan los hospitales son los ingresos. En Madrid han alcanzado los 11 pacientes hospitalizados por cada 100.000 habitantes. Como suele ocurrir en cada invierno, el grupo más golpeado son las personas mayores de 80 años, cuyo sistema inmunitario responde con menos fuerza a las complicaciones respiratorias.",
+        "<h4 class=\"article-subhead\">Por qué importa ahora</h4>",
+        "Que el pico coincida con la Nochevieja y el regreso a la rutina de enero explica por qué suele tensionarse primero la consulta del médico de cabecera y después las urgencias hospitalarias. Ventilar bien los espacios cerrados, evitar el contacto cercano si hay síntomas y extremar la precaución con las personas muy mayores siguen siendo las barreras cotidianas más sencillas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cómo leer la «incidencia por 100.000 habitantes»:</strong> Es una regla de tres que usan los epidemiólogos para medir la velocidad de un virus. En lugar de dar una cifra suelta en millones de vecinos, cuentan cuántos casos nuevos se registran en cada grupo de 100.000 personas. Así se puede saber de un vistazo si una ola va más rápida que la del mes pasado o la de otra región.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Sanidad prevé que la gripe suba dos semanas más",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b34d175e85ecec2698b458b.html"
+        },
+        {
+          "name": "20minutos Madrid — El pico de gripe se espera en las próximas dos semanas",
+          "url": "https://www.20minutos.es/madrid/gripe-continua-propagandose-por-madrid-pico-contagios-se-espera-alcanzar-las-proximas-dos-semanas_7079079_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986235688093.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Atascos en superficie tras abrir el túnel de la A-5: el Ayuntamiento amplía carriles ante las quejas vecinales",
+      "shortSummary": "El nuevo túnel de la A-5 ha sacado de la superficie buena parte del tráfico de paso, pero los vecinos de Campamento, Lucero, Batán y Puerta del Ángel denuncian que salir del barrio se ha vuelto un embudo. Ante las críticas —con trayectos que pasan de cinco a 20 minutos—, el Ayuntamiento amplía carriles arriba y promete estudiar mejoras mientras terminan las obras.",
+      "longTitle": "Alivio bajo tierra, atasco en el barrio: la A-5 estrena túnel entre quejas y ajustes de urgencia en los carriles",
+      "longLead": "«Tardamos 20 minutos en un trayecto que antes hacíamos en apenas cinco». Es la frustración que se repite en el suroeste de Madrid días después de abrir el nuevo túnel de la A-5, mientras el Consistorio corrige sobre la marcha el reparto de carriles.",
+      "longParagraphs": [
+        "La apertura del nuevo túnel de la A-5 era una de las escenas más esperadas para los barrios pegados a la carretera de Extremadura. El alcalde de Madrid, José Luis Martínez-Almeida, defendió esta semana que la infraestructura «ha hecho desaparecer el 80 % de los vehículos que antes circulaban por la zona» en superficie.",
+        "<h4 class=\"article-subhead\">La otra cara de la moneda en las calles del distrito</h4>",
+        "Sin embargo, moverse por el interior de barrios como Campamento, Lucero, Batán o Puerta del Ángel se ha complicado mucho para quienes viven allí. Decenas de vecinos han compartido imágenes y quejas por embotellamientos diarios, señalando la glorieta situada junto a Los Yébenes como uno de los puntos más atascados.",
+        "La queja principal es que, al reducirse el espacio y reorganizarse los accesos mientras continúan los trabajos, desplazamientos cortos de barrio se están multiplicando por cuatro en tiempo.",
+        "<h4 class=\"article-subhead\">La respuesta del Ayuntamiento</h4>",
+        "Ante el malestar vecinal, el Ayuntamiento ha empezado a ampliar carriles en superficie para desahogar la circulación y recuerda que la obra todavía no ha concluido. Desde el Consistorio aseguran estar abiertos a escuchar propuestas y estudiar alternativas de movilidad conforme avance la reforma."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "José Luis Martínez-Almeida",
+          "role": "Alcalde de Madrid",
+          "desc": "Encabeza el Ayuntamiento de Madrid, responsable de las obras de soterramiento de la A-5 y de la reordenación del tráfico en superficie que ahora genera quejas vecinales.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Mart%C3%ADnez-Almeida"
+        }
+      ],
+      "moreContext": "<p><strong>Los barrios más afectados:</strong> Las quejas se concentran en Campamento, Lucero, Batán y Puerta del Ángel, con especial foco en la glorieta junto a la calle de Los Yébenes.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Quejas vecinales por los atascos en superficie",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b33fc76fdddff89098b4588.html"
+        },
+        {
+          "name": "ABC Madrid — El Ayuntamiento amplía carriles en superficie en la A-5",
+          "url": "https://www.abc.es/espana/madrid/ayuntamiento-amplia-carriles-superficie-minimizar-atascos-tras-20261231002819-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — El Ayuntamiento estudia soluciones ante los atascos",
+          "url": "https://www.20minutos.es/madrid/los-vecinos-denuncian-atascos-tras-apertura-tunel-5-ayuntamiento-estudia-soluciones-salir-barrio-es-dificil_7079118_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985689430263.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "chartId": "chartA5"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Más de 400 pacientes afectados en Fuenlabrada por el cierre de dos clínicas dentales Vivanta",
+      "shortSummary": "El cierre de las dos clínicas de la cadena Vivanta en Fuenlabrada —situadas en las calles Lima y Móstoles— ha dejado en vilo a más de 400 pacientes que ya tenían tratamientos pagados y sin terminar. A esa cifra se suman además quienes ya habían concluido el procedimiento, pero tienen revisiones pendientes.",
+      "longTitle": "Sillas vacías y tratamientos pagados a medias: el cierre de dos clínicas Vivanta atrapa a más de 400 vecinos de Fuenlabrada",
+      "longLead": "Cuando una clínica dental baja la persiana de golpe, el problema no es solo buscar otro dentista: cientos de personas se quedan con dinero adelantado, implantes o empastes sin terminar y revisiones en el aire.",
+      "longParagraphs": [
+        "Fuenlabrada se ha convertido en uno de los puntos más golpeados por el cierre de las clínicas dentales Vivanta. Los dos centros que la cadena tenía en el municipio —uno en la calle Lima y otro en la calle Móstoles— acumulan en conjunto 408 pacientes con tratamientos ya abonados que se han quedado pendientes de realizar.",
+        "El desglose muestra el alcance del problema en pleno día a día del barrio: en la clínica de la calle Lima son 218 personas afectadas y en la de la calle Móstoles otras 190.",
+        "<h4 class=\"article-subhead\">Más gente pendiente de lo que dice la cifra oficial</h4>",
+        "Esa contabilidad de más de 400 afectados no incluye siquiera a todos los clientes perjudicados. A ellos hay que sumar a los pacientes que sí habían terminado su tratamiento principal, pero que dependían de la clínica para pasar revisiones periódicas o cubrir posibles ajustes incluidos en lo que contrataron.",
+        "<h4 class=\"article-subhead\">Qué conviene hacer si te ocurre un cierre así</h4>",
+        "Como pauta general ante el cierre repentino de una clínica privada, las organizaciones de consumidores suelen recomendar reunir cuanto antes toda la documentación: contratos, presupuestos firmados, justificantes de pago y el historial clínico. Si el tratamiento se pagó con un crédito vinculado a la propia clínica, también es clave notificarlo por escrito a la financiera para estudiar la paralización de las cuotas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Los datos en Fuenlabrada:</strong> Calle Lima (218 pacientes con tratamientos pagados pendientes) y calle Móstoles (190 pacientes en la misma situación), sin contar a quienes aguardan revisiones de trabajos ya finalizados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Más de 400 afectados en Fuenlabrada por Vivanta",
+          "url": "https://www.elmundo.es/madrid/2026/12/30/6b34d22cfc6c83af6b8b45aa.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986237481430.png",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Sol limpio y frío seco para despedir el año en Madrid: 10 °C de máxima y sin lluvia",
+      "shortSummary": "Madrid cierra 2026 con cielo despejado, sin alertas activas y una sensación térmica fresca de 4 °C por el viento suave de 8 km/h. Las temperaturas oscilarán hoy entre los 2 °C y los 10 °C, así que tocará abrigarse bien para salir a las campanadas. Mañana viernes se mantendrá seco pero con helada de -1 °C y el sábado llegará la lluvia (53 %).",
+      "longTitle": "Despedida de año despejada y fresca en Madrid antes de un fin de semana más nuboso y pasado por agua",
+      "longLead": "Nochevieja seca y luminosa en la capital, aunque el abrigo grueso será obligatorio al caer la noche. El tiempo cambiará de cara al sábado.",
+      "longParagraphs": [
+        "El jueves 31 de diciembre llega con cielo despejado, 0 mm de lluvia prevista y sin alertas meteorológicas activas (AEMET en nivel verde). La temperatura actual es de 7 °C —con sensación térmica de 4 °C debido a un viento flojo de 8 km/h—, con mínima de 2 °C y máxima de 10 °C.",
+        "Para los próximos días, Año Nuevo arrancará más nuboso y con helada nocturna (10 °C de máxima y -1 °C de mínima, sin lluvia). El sábado 2 se esperan chubascos (53 % de probabilidad, entre 4 °C y 10 °C), mientras que del domingo al miércoles irá remitiendo el agua y subirán gradualmente las máximas hasta alcanzar los 17 °C el martes, con niebla."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "7°C",
+        "nowIcon": "☀️",
+        "nowCondition": "Despejado",
+        "feelsLike": "4°C",
+        "maxTemp": "10°C",
+        "minTemp": "2°C",
+        "rain": "0 mm",
+        "wind": "8 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Vie 1",
+            "icon": "☁️",
+            "max": "10°",
+            "min": "-1°",
+            "rain": "0%"
+          },
+          {
+            "day": "Sáb 2",
+            "icon": "🌦️",
+            "max": "10°",
+            "min": "4°",
+            "rain": "53%"
+          },
+          {
+            "day": "Dom 3",
+            "icon": "☁️",
+            "max": "13°",
+            "min": "5°",
+            "rain": "23%"
+          },
+          {
+            "day": "Lun 4",
+            "icon": "☁️",
+            "max": "14°",
+            "min": "-1°",
+            "rain": "5%"
+          },
+          {
+            "day": "Mar 5",
+            "icon": "🌫️",
+            "max": "17°",
+            "min": "7°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mié 6",
+            "icon": "⛅",
+            "max": "15°",
+            "min": "6°",
+            "rain": "0%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Santiago abre hoy la Puerta Santa seis años después: así arranca el Xacobeo 2027",
+      "shortSummary": "Este jueves 31 de diciembre la catedral de Santiago abre la Puerta Santa en la plaza de la Quintana para dar paso al Año Santo Xacobeo 2027, el primero desde el ciclo 2021-2022. La Xunta prepara una agenda internacional con campañas de gastronomía y moda, mientras Alfonso Rueda sitúa el evento como gran motor del próximo año.",
+      "longTitle": "Seis años después vuelve el rito en la Quintana: Santiago abre la Puerta Santa para estrenar el Xacobeo 2027",
+      "longLead": "Esta tarde la catedral compostelana vuelve a abrir un acceso que permanece tapiado la mayor parte de la década. Con ese gesto arranca un año clave para el turismo, la cultura y la proyección exterior de toda Galicia.",
+      "longParagraphs": [
+        "El calendario marca una cita poco frecuente en Galicia. Este jueves 31 de diciembre se abre la Puerta Santa de la catedral de Santiago de Compostela, un rito que podrá seguirse en directo a través de un programa especial de la Televisión de Galicia (TVG) desde la plaza de la Quintana. Seis años después de la última apertura, la ciudad vuelve a encender oficialmente el contador de un nuevo Año Santo Xacobeo.",
+        "<h4 class=\"article-subhead\">De qué va esto (si no recuerdas cuándo toca Xacobeo)</h4>",
+        "El Año Santo Xacobeo no se celebra todos los años ni con un ritmo fijo: solo ocurre cuando el 25 de julio, festividad de Santiago Apóstol, cae en domingo. Eso sucede en 2027 por primera vez desde 2021 —un año santo que se prolongó de forma excepcional hasta 2022—. Por eso la Puerta Santa permanece cerrada en los años normales y se abre en la tarde de Nochevieja para inaugurar el año jubilar.",
+        "<h4 class=\"article-subhead\">La apuesta internacional de la Xunta</h4>",
+        "Más allá de la ceremonia religiosa, el Gobierno gallego quiere convertir 2027 en un escaparate global. Según la hoja de ruta prevista por la Xunta, el próximo año incluirá visitas de representantes internacionales y campañas específicas en el exterior para promocionar dos de sus grandes embajadores económicos: la gastronomía gallega y la moda producida en la comunidad.",
+        "En su balance previo al cambio de año, el presidente autonómico, Alfonso Rueda, auguró un 2027 «histórico» para Galicia con el Xacobeo como gran protagonista. En esa misma intervención, en clave política estatal, también recordó la victoria en las elecciones generales del expresidente gallego y líder nacional del Partido Popular, Alberto Núñez Feijóo."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Puerta Santa y por qué se habla tanto del Xacobeo?",
+        "text": "Es una entrada lateral de la catedral de Santiago situada en la plaza de la Quintana que solo se abre durante los Años Santos, cuando el 25 de julio cae en domingo (un patrón que alterna saltos de 6, 5, 6 y 11 años). Para los peregrinos tiene un profundo valor simbólico y religioso; para Galicia supone además uno de los mayores empujones turísticos, culturales y económicos de la década."
+      },
+      "whoIsWho": [
+        {
+          "name": "Alfonso Rueda",
+          "role": "Presidente de la Xunta de Galicia",
+          "desc": "Encabeza el Gobierno autonómico gallego por el Partido Popular. Ha señalado al Xacobeo 2027 como el gran eje de impulso económico y proyección exterior de la comunidad para el nuevo año.",
+          "wiki": "https://es.wikipedia.org/wiki/Alfonso_Rueda"
+        }
+      ],
+      "moreContext": "<p><strong>Por qué la fecha varía cada ciclo:</strong> Al depender de que el 25 de julio coincida con un domingo y teniendo en cuenta los años bisiestos, la espera entre un Año Santo y el siguiente nunca es uniforme. Tras 2021 y 2027, el próximo volverá en 2032.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — Apertura de la Puerta Santa en la TVG",
+          "url": "https://www.elcorreogallego.es/ocio/tv/2026/12/30/apertura-porta-santa-catedral-de-santiago-tvg-137949685.html"
+        },
+        {
+          "name": "La Voz de Galicia — Un 2027 para proyectar Galicia al mundo",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/30/2027-proyectar-galicia-mundo/00031798647980520845302.htm"
+        },
+        {
+          "name": "Atlántico Diario — Rueda augura un 2027 histórico",
+          "url": "https://www.atlantico.net/galicia/rueda-augura-2027-historico-galicia_1_20261230-4547266.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/46ff7c3f-a50f-4750-921b-83aefb83b5b3_16-9-aspect-ratio_default_0_x996y442.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "La gripe desborda las urgencias del Hospital de Barbanza: 131 pacientes en solo 24 horas",
+      "shortSummary": "El virus de la gripe ha disparado la presión asistencial en el Hospital de Barbanza, centro de referencia para Boiro y el resto de la comarca, hasta marcar un pico de 131 personas atendidas en urgencias en un solo día. El atasco llega agravado por las dificultades para conseguir cita en los centros de salud locales.",
+      "longTitle": "Pico de 131 urgencias en un solo día: la gripe pone al límite al Hospital de Barbanza en plena Navidad",
+      "longLead": "Cuando pedir cita con el médico de cabecera se convierte en una carrera de obstáculos, las salas de espera del hospital comarcal pagan el impacto. El Hospital de Barbanza acaba de registrar un pico de 131 pacientes en urgencias en 24 horas.",
+      "longParagraphs": [
+        "La oleada invernal de gripe ya se nota con fuerza en las camillas de O Barbanza. El servicio de urgencias del Hospital de Barbanza —el centro público que atiende a vecinos de municipios como Boiro, Ribeira, A Pobra do Caramiñal y Rianxo— ha llegado a registrar un pico de 131 pacientes en un intervalo de apenas 24 horas por el repunte de contagios.",
+        "<h4 class=\"article-subhead\">El efecto embudo desde los centros de salud</h4>",
+        "El problema no se explica solo por la circulación del virus en fechas de reuniones familiares. A la subida de la incidencia gripal se suman las dificultades que encuentran los pacientes para conseguir una cita en la atención primaria —es decir, en los ambulatorios o centros de salud más cercanos— en los distintos municipios de la comarca.",
+        "Cuando una persona con fiebre alta, tos persistente o malestar general no logra ser vista a tiempo por su médico de cabecera, la alternativa más habitual acaba siendo acudir directamente a las urgencias hospitalarias. Esa deriva multiplica la presión sobre un servicio pensado en origen para patologías más graves o imprevistas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué tener en cuenta ahora)</h4>",
+        "Este pico asistencial coincide con las celebraciones de fin de año y el aumento de contactos en espacios cerrados, un escenario propicio para que los virus respiratorios sigan circulando antes de estabilizarse. Para las familias de Boiro y la comarca, implica posibles demoras mayores en urgencias cuando no se trata de casos críticos."
+      ],
+      "beginnerBox": {
+        "title": "Atención primaria frente a urgencias hospitalarias",
+        "text": "La atención primaria es el primer filtro de la sanidad pública: tu médico de cabecera y enfermería en el centro de salud local. Si ese escalón se retrasa durante un pico de gripe, muchos pacientes acaban saltándose ese paso y saturando las urgencias del hospital, que deberían centrarse en casos graves, accidentes o cuadros que requieren pruebas inmediatas."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Área de influencia:</strong> El Hospital de Barbanza, dependiente del Servicio Gallego de Salud (Sergas), da cobertura hospitalaria básica a los cuatro ayuntamientos de la comarca de O Barbanza —Boiro, Ribeira, A Pobra do Caramiñal y Rianxo— evitando desplazamientos diarios a Santiago para ingresos y urgencias.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — La gripe satura las urgencias del Hospital de Barbanza",
+          "url": "https://www.lavozdegalicia.es/noticia/barbanza/2026/12/31/gripe-satura-urgencias-pico-131-pacientes-24-horas/0003_202612B31C3992.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/LBh4lE9GgGzXpMc6Wxu1pdgdr3k=/768x/2023/08/04/00121691150522590516111/Foto/B25Y2011.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Tres detenidos en el barrio vigués de Coia por tráfico de drogas con más de 5.300 euros en efectivo",
+      "shortSummary": "Los agentes han arrestado a tres personas en Vigo acusadas de tráfico de drogas tras una entrada y registro en el barrio de Coia. En el operativo se intervinieron distintas cantidades de sustancias estupefacientes y 5.379 euros en efectivo.",
+      "longTitle": "Golpe al menudeo en Coia: tres arrestos, droga incautada y 5.379 euros en efectivo en Vigo",
+      "longLead": "Una intervención policial en uno de los barrios más poblados de Vigo se ha saldado con tres detenciones y la incautación de droga y dinero en metálico. El caso queda ahora en manos de la autoridad judicial.",
+      "longParagraphs": [
+        "Tres personas han sido detenidas en el barrio vigués de Coia en relación con un presunto delito de tráfico de drogas. El operativo incluyó una entrada y registro —es decir, el acceso autorizado para inspeccionar un inmueble en busca de pruebas— donde los agentes encontraron distintas cantidades de sustancias estupefacientes.",
+        "Además de la droga incautada, los investigadores se llevaron 5.379 euros en efectivo. En este tipo de investigaciones, la presencia de dinero en metálico junto a sustancias ilegales suele incorporarse al atestado —el informe policial con todas las pruebas recogidas— para sustentar la acusación de venta frente a la de simple consumo propio.",
+        "<h4 class=\"article-subhead\">Qué diferencia hay ante la ley entre consumir y traficar</h4>",
+        "En España, poseer una pequeña cantidad de droga para consumo personal en la vía pública puede suponer una multa administrativa, pero no es un delito penal. Sin embargo, almacenar, preparar o vender sustancias estupefacientes a terceros sí entra en el llamado delito contra la salud pública, castigado con penas de prisión y fuertes multas.",
+        "<h4 class=\"article-subhead\">Qué pasa ahora con los detenidos</h4>",
+        "Una vez concluidas las diligencias policiales —las comprobaciones iniciales y el recuento de las pruebas intervenidas—, el procedimiento pasa a disposición judicial para decidir la situación personal de los tres arrestados y avanzar en la investigación."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es exactamente una «entrada y registro»?",
+        "text": "La Constitución protege el domicilio como un espacio inviolable: la policía no puede entrar en una casa simplemente por sospecha. Para registrar una vivienda en una investigación por tráfico de drogas necesita, por regla general, una orden previa de un juez (salvo casos extremos como estar cometiéndose un delito flagrante en ese preciso instante)."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Tres detenidos por tráfico de drogas en Coia",
+          "url": "https://www.atlantico.net/vigo/detenidas-tres-personas-trafico-drogas_1_20261230-4546945.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/f38916ee-7210-4570-9175-7581fed5a7db_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "Entra en vigor la ley europea contra la madera ilegal: qué dice la Xunta sobre el monte gallego",
+      "shortSummary": "El Reglamento Europeo de Lucha contra la Deforestación (EUDR) ya está en marcha para cerrar aún más el paso a la madera cortada de forma ilegal. Desde Galicia, la Consejería de Medio Rural recalca que la norma no modifica las reglas autonómicas que ya rigen la corta y aprovechamiento forestal.",
+      "longTitle": "Más lupa europea sobre la madera: entra en vigor la norma contra la deforestación sin cambiar las reglas del monte gallego",
+      "longLead": "Bruselas endurece el control sobre el origen de la madera que se vende y exporta en toda la Unión Europea. En Galicia, primera potencia forestal de España, la Xunta lanza un mensaje de tranquilidad a propietarios y empresas del sector.",
+      "longParagraphs": [
+        "La nueva norma europea para frenar la tala ilegal ya ha entrado en vigor. Se trata del Reglamento Europeo de Lucha contra la Deforestación, conocido por sus siglas en inglés como EUDR, que busca asegurar que la madera y otros productos que entran en el mercado europeo no proceden de terrenos deforestados o explotados fuera de la ley.",
+        "<h4 class=\"article-subhead\">De qué va esto (por qué le importa tanto a Galicia)</h4>",
+        "Galicia concentra buena parte de la producción maderera de España, desde pequeñas parcelas familiares hasta grandes industrias de tableros, pasta de papel o biomasa. Cualquier cambio legal que toque el comercio o la trazabilidad —el rastro documental que demuestra de qué monte concreto salió cada tronco— tiene un impacto directo en miles de propietarios rurales y empresas.",
+        "<h4 class=\"article-subhead\">El mensaje de la Xunta al sector</h4>",
+        "Ante las dudas que suelen generar los reglamentos comunitarios, la Consejería de Medio Rural de la Xunta ha aclarado que la entrada en vigor del EUDR no altera la normativa autonómica gallega de aprovechamientos madereros —las reglas propias que ya marcan cómo y cuándo se puede talar legalmente en la comunidad—.",
+        "En la práctica, el nuevo marco europeo añade una capa de verificación comercial para cortar de raíz la madera irregular que compite de forma desleal en el mercado, mientras los trámites cotidianos de gestión forestal en Galicia mantienen su esquema vigente."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un reglamento europeo (como el EUDR) y cómo se aplica?",
+        "text": "Un reglamento de la Unión Europea es una ley de obligado cumplimiento en todos los países miembros desde el día en que entra en vigor, sin que cada país tenga que aprobar antes otra ley propia para copiarla. En este caso, el EUDR exige trazabilidad: poder demostrar de qué parcela exacta procede la madera para garantizar que no proviene de talas ilegales o deforestación."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué significa EUDR:</strong> Son las siglas de <em>European Union Deforestation Regulation</em> (Reglamento Europeo de Lucha contra la Deforestación). Forma parte del paquete ambiental de la Unión Europea para evitar que el consumo comunitario impulse la pérdida de bosques tanto fuera como dentro de Europa.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Entra en vigor la norma europea contra la madera ilegal",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/forestal/2026/12/30/entra-vigor-norma-europea-acota-corta-madera-ilegal/00031798659637623129149.htm"
+        }
+      ],
+      "image": "https://img.lavdg.com/sc/sO2r4YN2rkqjNggxFBLnbiviitA=/1280x/2026/12/30/00121798663863529325220/Foto/elmapa.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Teo debate subir un 5 % su presupuesto hasta 23,4 millones con dinero para expropiar su futuro polígono",
+      "shortSummary": "El pleno municipal de Teo, junto a Santiago, ha llevado a debate unas cuentas para 2027 de 23,43 millones de euros, un 5 % más que en 2026. El gobierno local del PP subraya que el saneamiento de los últimos tres años ha reducido la deuda del ayuntamiento de 3,4 a 1,4 millones.",
+      "longTitle": "Más músculo para crecer junto a Santiago: Teo lleva a pleno 23,4 millones y fondos para expropiar su futuro polígono",
+      "longLead": "Las cuentas municipales deciden en qué se gasta cada euro público más cercano a los vecinos: desde carreteras y aceras hasta suelo para atraer empresas. En Teo, el ayuntamiento pone sobre la mesa un presupuesto un 5 % mayor para 2027.",
+      "longParagraphs": [
+        "El pleno del Ayuntamiento de Teo —municipio coruñés vecino de Santiago de Compostela— ha debatido el borrador de presupuestos municipales para 2027. La cifra total asciende exactamente a 23.436.792,45 euros, lo que supone algo más de un 5 % por encima de las cuentas de 2026.",
+        "<h4 class=\"article-subhead\">Suelo para empresas y menos deuda en la caja municipal</h4>",
+        "Uno de los pilares del proyecto presupuestario es reservar fondos para expropiar los terrenos necesarios de cara al futuro polígono industrial. Cuando un ayuntamiento no dispone de suelo propio para crear una zona de empresas y naves, puede recurrir a la expropiación: comprar obligatoriamente las fincas necesarias por interés público pagando a los dueños un precio justo fijado por ley.",
+        "El equipo de gobierno local —del Partido Popular, que cuenta con mayoría en la corporación— ha destacado además la evolución de sus finanzas en los últimos tres años. Según sus datos, la gestión económica desde junio de 2023 ha permitido recortar la deuda municipal desde 3,4 millones de euros hasta los 1,4 millones actuales.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué significa en la práctica)</h4>",
+        "Tener menos deuda reduce lo que el ayuntamiento paga cada año en intereses a los bancos y deja mayor margen para financiar servicios públicos, mejoras del patrimonio local o infraestructuras vinculadas a su entorno. A la vez, desbloquear suelo industrial busca retener empleo e inversión en un municipio en crecimiento pegado a la capital gallega."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la deuda municipal y por qué se vigila tanto?",
+        "text": "Igual que una familia pide una hipoteca para afrontar una gran reforma, un ayuntamiento pide préstamos a los bancos para hacer obras grandes que no caben en un solo año. Si la deuda baja (como en Teo, de 3,4 a 1,4 millones), significa que se paga menos en intereses y hay más dinero disponible en el presupuesto para obras, becas o mantenimiento."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El detalle de las cuentas:</strong> En un ayuntamiento, el presupuesto anual es una previsión equilibrada de ingresos (impuestos locales como el IBI, tasas y transferencias de otras administraciones) y gastos comprometidos durante el ejercicio, que debe debatirse y votarse en el pleno municipal.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — Presupuestos de Teo para 2027",
+          "url": "https://www.elcorreogallego.es/concellos/2026/12/30/teo-presupuestos-2027-23-4-millones-mejoras-del-patrimonio-acondicionamiento-del-camino-portugues-137938239.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/195d7994-5256-4ee0-a003-626f616aed2d_16-9-aspect-ratio_default_0_x720y360.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Obras en Vigo: los trenes regionales hacia Santiago y A Coruña salen temporalmente de Urzáiz en vez de Guixar",
+      "shortSummary": "Los trabajos que realiza Adif en la infraestructura ferroviaria de Vigo-Guixar obligan a Renfe a reorganizar temporalmente sus servicios. Los trenes regionales con destino a Santiago de Compostela y A Coruña pasarán a salir y llegar a la estación de Vigo-Urzáiz.",
+      "longTitle": "Cambio de estación en Vigo por obras en las vías: los trenes regionales a Santiago y A Coruña operarán desde Urzáiz",
+      "longLead": "Si sueles coger el tren regional desde Vigo hacia la capital gallega o A Coruña, conviene mirar bien el billete antes de salir de casa. Las obras de Adif en la estación de Guixar obligan a mover salidas y llegadas a Urzáiz.",
+      "longParagraphs": [
+        "Renfe adaptará de forma temporal su operativa en la estación de Vigo-Guixar debido a trabajos de mejora y mantenimiento en la infraestructura que ejecuta Adif. El cambio más relevante afecta directamente a quienes viajan en el Eje Atlántico mediante trenes regionales con destino a Santiago de Compostela y A Coruña.",
+        "Mientras duren estas actuaciones, esos convoyes regionales efectuarán sus salidas y llegadas en la otra gran estación ferroviaria de la ciudad: Vigo-Urzáiz, situada en una zona céntrica y conectada con el centro comercial Vialia y la estación de autobuses.",
+        "<h4 class=\"article-subhead\">Guixar y Urzáiz: por qué Vigo tiene dos estaciones</h4>",
+        "Aunque comparten la misma ciudad, las dos estaciones viguesas cumplen papeles distintos desde hace años. Vigo-Guixar suele absorber trenes regionales convencionales, líneas hacia Ourense y la conexión internacional con Oporto, mientras que Vigo-Urzáiz se diseñó originalmente para los trenes de alta velocidad del Eje Atlántico que enlazan rápido con Pontevedra, Santiago y A Coruña.",
+        "<h4 class=\"article-subhead\">Consejo práctico para viajeros</h4>",
+        "El traslado temporal busca mantener la continuidad del servicio sin cancelar rutas clave mientras se trabaja en las vías de Guixar. Aun así, quienes tengan billetes o abonos habituales deben revisar con antelación la estación asignada en el propio título de transporte para evitar carreras de última hora entre dos puntos separados por varios minutos a pie."
+      ],
+      "beginnerBox": {
+        "title": "Adif frente a Renfe: ¿quién hace qué en el tren?",
+        "text": "Es una confusión muy habitual. Imagina una autopista: Adif es la empresa pública dueña de las carreteras, las vías, las señales y las estaciones; Renfe es la compañía que conduce los coches (los trenes) y te vende el billete. Por eso, cuando Adif arregla la vía en Guixar, Renfe tiene que desviar sus trenes a Urzáiz."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Renfe adapta los servicios en Vigo-Guixar por obras",
+          "url": "https://www.atlantico.net/vigo/renfe-adaptara-temporalmente-servicios-guixar_1_20261230-4547081.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/0bd7154d-9d46-4abd-9a7c-80a456e0c468_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Ceuta, bajo la lupa judicial: qué hay detrás del mayor colapso fronterizo y el papel de Marruecos",
+      "shortSummary": "Cinco meses después del salto masivo en Ceuta, una reconstrucción con 40 documentos desclasificados y la investigación judicial señalan indicios sobre la actuación de Marruecos, sin descartar responsabilidades en el lado español. El episodio vuelve a mostrar hasta qué punto Rabat mantiene la llave del control migratorio en la frontera sur europea.",
+      "longTitle": "Cinco meses después del colapso en Ceuta: las pruebas que miran a Marruecos y las preguntas que aún pesan sobre España",
+      "longLead": "Un cruce masivo de personas, decenas de documentos que el Gobierno acaba de desclasificar y una investigación abierta en los tribunales. Cinco meses después, España intenta reconstruir hora a hora qué falló en la frontera de Ceuta.",
+      "longParagraphs": [
+        "El episodio migratorio más grave que ha vivido Ceuta sigue coleando tanto en los despachos políticos como en los juzgados. Una amplia reconstrucción periodística —que cruza testimonios de migrantes, policías y guardias civiles con 40 documentos desclasificados por el Ejecutivo y material de la investigación— dibuja un colapso en cadena en el que falló la anticipación y se desbordaron todos los dispositivos de la ciudad autónoma.",
+        "En paralelo, las imágenes y los testimonios recopilados durante la instrucción judicial (la fase en la que un juez investiga los hechos para decidir si hay delito y quién debe responder por él) refuerzan los indicios sobre la implicación de Marruecos en el desarrollo del salto masivo. Eso sí, las fuentes del caso subrayan que analizar la actitud de Rabat no exime ni impide investigar las posibles responsabilidades de cargos españoles.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Ceuta es una ciudad española situada en el norte de África, pegada físicamente a Marruecos y separada solo por una frontera terrestre que también marca el límite exterior de la Unión Europea. Hace cinco meses, esa frontera sufrió una entrada masiva de personas sin precedentes en su historia reciente. Desde entonces se discuten dos planos: por un lado, si las autoridades marroquíes relajaron o permitieron el paso como medida de presión diplomática; por otro, si el Gobierno central, la Delegación del Gobierno y las autoridades ceutíes gestionaron bien la crisis con los medios disponibles.",
+        "<h4 class=\"article-subhead\">La llave de la frontera sur</h4>",
+        "Fuentes policiales y de inteligencia llevan años advirtiendo de una realidad incómoda: ni las ayudas millonarias de la Unión Europea ni los intentos de mantener una buena sintonía desde la Moncloa han impedido que Marruecos utilice su posición como país de tránsito de la migración africana como «poder blando» —es decir, capacidad de influencia sin usar la fuerza militar— y, en momentos de tensión, «no tan blando». La relación con Rabat oscila así entre la cooperación imprescindible para frenar mafias y el pulso constante por la gestión fronteriza.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El caso no solo busca depurar responsabilidades por lo ocurrido hace cinco meses, sino que condiciona la política exterior y migratoria que heredará el próximo Gobierno en Madrid. Mientras avanza la causa judicial y salen a la luz nuevos detalles de los informes internos, el debate de fondo sigue abierto: cómo proteger una frontera europea tan sensible sin depender exclusivamente de la voluntad de un país vecino."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es «desclasificar» documentos e «instruir» una causa?",
+        "text": "Cuando un Gobierno guarda informes sensibles sobre seguridad o diplomacia bajo secreto oficial, solo pueden conocerse si los «desclasifica», es decir, si autoriza hacerlos públicos. Por su parte, la «instrucción judicial» es la primera etapa de un proceso penal: el juez recopila pruebas, vídeos y declaraciones para averiguar exactamente qué pasó antes de decidir si alguien debe sentarse en el banquillo."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Poder blando y frontera exterior:</strong> en relaciones internacionales, el «poder blando» consiste en influir en otro país mediante herramientas políticas, culturales o de cooperación, en lugar de usar el ejército. En el caso de Ceuta y Melilla, la cooperación diaria de Marruecos resulta clave porque ambas ciudades son las únicas fronteras terrestres de la Unión Europea en territorio africano.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País España — Ceuta: cronología del mayor colapso de la frontera",
+          "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html"
+        },
+        {
+          "name": "El Mundo España — Marruecos, bajo la lupa de la instrucción judicial",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3554dce9cf4a787b8b459b.html"
+        },
+        {
+          "name": "El Mundo España — Marruecos sigue teniendo la llave de la frontera sur",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/KZTNIKSKABFIZNGRAAX7WGOWMI.jpg?auth=3997fc6bfbb6160eedd115dc0a5d747ac998792eb8388cd038518e50c6d32d37",
+      "imageCaption": "Imagen vía El País España"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Pulso por el catalán, euskera y gallego en el Congreso: ¿puede su presidenta quitar los «pinganillos»?",
+      "shortSummary": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, ha reabierto el choque lingüístico al defender el uso del castellano y sugerir el fin de los auriculares de traducción simultánea. El PSOE le responde que dar ese paso sería un «error de calado» capaz de tensionar aún más la Cámara, mientras los expertos recuerdan que el reglamento no lo permite de forma unilateral.",
+      "longTitle": "Vuelve la guerra de los «pinganillos» al Congreso: por qué quitar el catalán, el euskera y el gallego no es tan sencillo",
+      "longLead": "Bastaron sus primeras palabras al frente del Congreso para que las lenguas cooficiales volvieran al centro del debate político. Pero entre anunciar un deseo y cambiar las normas del Parlamento hay un obstáculo legal muy concreto.",
+      "longParagraphs": [
+        "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha insistido en promover el uso del castellano para «dignificar la Cámara» y ha dejado entrever que quiere acabar con los llamados «pinganillos», los auriculares de traducción simultánea que permiten a los diputados intervenir en catalán, euskera o gallego y que el resto los entienda en tiempo real. La respuesta desde el PSOE no tardó en llegar: la expresidenta de la Cámara y actual presidenta de la gestora socialista, Francina Armengol, advirtió de que dar marcha atrás sería un «error de calado» que «puede radicalizar mucho» el clima político.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En España, además del castellano (oficial en todo el país), la Constitución reconoce como lenguas cooficiales el catalán, el euskera y el gallego en sus respectivas comunidades autónomas. Durante décadas, en el hemiciclo del Congreso solo se permitía intervenir en castellano. En la legislatura anterior se reformó el Reglamento del Congreso —el libro de reglas internas que ordena cómo funcionan los debates y votaciones— para autorizar el uso de esas lenguas mediante traducción simultánea.",
+        "<h4 class=\"article-subhead\">¿Puede prohibirlos solo con una orden?</h4>",
+        "La clave jurídica está precisamente en ese reglamento. Quienes defienden mantener los auriculares subrayan que una presidenta del Congreso no puede anular por sí sola un derecho ya fijado en la norma interna de la Cámara: para eliminar las lenguas cooficiales haría falta impulsar y aprobar una nueva reforma reglamentaria con mayoría suficiente en el Pleno. Por su parte, quienes apoyan revertir el sistema argumentan que el castellano es la lengua común que todos los parlamentarios conocen y que la traducción genera costes y dificulta el debate directo.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Aunque pueda parecer un detalle simbólico, el idioma toca una fibra muy sensible en las relaciones entre el Gobierno central y los partidos catalanes, vascos y gallegos. Si el nuevo bloque mayoritario decide abrir oficialmente la reforma del reglamento en los próximos meses, el debate sobre los auriculares se convertirá en uno de los primeros grandes choques territoriales de la legislatura."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el Reglamento del Congreso y para qué sirve?",
+        "text": "Imagina una comunidad de vecinos grande, pero con 350 diputados. El Reglamento del Congreso son las reglas de convivencia y funcionamiento: dice quién tiene la palabra, cuánto tiempo puede hablar, cómo se votan las leyes y qué lenguas se usan. Como se aprueba entre todos los grupos, quien preside la sesión (la Presidencia del Congreso) debe aplicarlo, no reescribirlo por su cuenta."
+      },
+      "whoIsWho": [
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Presidenta del Congreso de los Diputados",
+          "desc": "Dirigente del Partido Popular elegida para presidir la Cámara en la nueva legislatura. Desde su llegada ha defendido el uso exclusivo del castellano en el hemiciclo y cuestionado el sistema de traducción simultánea.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg/330px-Cayetana_%C3%81lvarez_de_Toledo_-_PP_mitin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Francina Armengol",
+          "role": "Presidenta de la gestora del PSOE y expresidenta del Congreso",
+          "desc": "Presidió la Cámara en la etapa anterior, cuando se implantaron los «pinganillos». Hoy ha advertido contra el riesgo de eliminar esa medida.",
+          "wiki": "https://es.wikipedia.org/wiki/Francina_Armengol"
+        }
+      ],
+      "moreContext": "<p><strong>El papel de los «pinganillos»:</strong> el término coloquial se refiere al auricular con el que cualquier diputado o periodista sigue en directo la traducción al castellano de un discurso pronunciado en catalán, euskera o gallego. También existe en el Parlamento Europeo y en otros parlamentos con varios idiomas oficiales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Álvarez de Toledo insiste en el castellano y Armengol advierte",
+          "url": "https://www.lavanguardia.com/politica/20261230/11719304/alvarez-toledo-insiste-castellano-dignificar-camara-armengol-advierte-feijoo.html"
+        },
+        {
+          "name": "El Periódico — ¿Puede prohibir el uso de lenguas cooficiales? Qué dice el reglamento",
+          "url": "https://www.elperiodico.com/es/politica/20261230/cayetana-alvarez-toledo-prohibir-lenguas-137937012?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/23/6b2bc9573af58.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Choque a la vista entre la Iglesia y Vox por la inmigración: dignidad humana frente a «remigración»",
+      "shortSummary": "Los obispos españoles defienden sin matices la regularización de migrantes que ya viven en España y apelan a la dignidad de las personas. Esa postura choca de frente con el discurso de Vox basado en la «remigración» y la «prioridad nacional», lo que anticipa un pulso incómodo para el próximo Gobierno.",
+      "longTitle": "La Iglesia marca línea roja ante Vox por la inmigración: por qué la regularización puede abrir un pulso inesperado",
+      "longLead": "En medio del relevo político en España, la Conferencia Episcopal y Vox están a punto de encontrarse en lados opuestos de una misma mesa. El motivo no es una reforma económica ni territorial, sino qué hacer con las personas migrantes que ya viven en el país.",
+      "longParagraphs": [
+        "La jerarquía católica española ha dejado clara una posición sin fisuras: los obispos defienden de manera firme los procesos de regularización —es decir, otorgar permisos legales de residencia y trabajo a personas extranjeras que viven y trabajan en España sin papeles— y apelan al respeto de la dignidad de toda persona. Ese planteamiento choca de lleno con conceptos defendidos por Vox como la «remigración» o la «prioridad nacional».",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En política española, el debate migratorio suele enfrentar dos visiones. Por un lado, quienes ponen el acento en la acogida, los derechos humanos y la integración laboral de migrantes que cubren puestos en sectores con falta de trabajadores. Por otro, partidos como Vox reclaman un control mucho más estricto de las fronteras, limitar las ayudas sociales bajo la fórmula de «prioridad nacional» (dar preferencia a los ciudadanos españoles) e impulsar la «remigración», un término usado para proponer el retorno de migrantes a sus países de origen, especialmente en casos de situación irregular o falta de integración.",
+        "<h4 class=\"article-subhead\">Un aliado incómodo en la derecha</h4>",
+        "Lo llamativo de este enfrentamiento es que tanto sectores del electorado conservador como parte de los votantes de Vox tienen un vínculo cercano con la tradición católica. Sin embargo, en materia migratoria, la Iglesia española lleva años alineada con las directrices del Vaticano y con organizaciones propias como Cáritas, que atienden sobre el terreno a miles de familias extranjeras. De ahí que la postura de los obispos resulte especialmente difícil de ignorar para el nuevo Ejecutivo si finalmente depende del respaldo parlamentario de Vox.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Más allá de las palabras, esta fricción muestra que las negociaciones para sacar adelante la política migratoria de la nueva legislatura no solo se librarán entre partidos políticos, sino también frente a instituciones con enorme peso social como la Iglesia. Si el futuro Gobierno endurece las reglas o frena regularizaciones para contentar a sus socios, tendrá que gestionar una crítica pública venida desde un espacio que rara vez suele chocar con la derecha."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué significan «regularización» y «remigración»?",
+        "text": "«Regularizar» significa dar papeles legales (permiso de residencia y trabajo) a una persona extranjera que ya lleva tiempo viviendo en un país de forma irregular, para que pueda trabajar con contrato y pagar impuestos. «Remigración» es una palabra más reciente en el debate político europeo que alude a promover la salida o el retorno de población inmigrante a sus países de origen."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País España — El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
+          "url": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/UMWUREF6LFGJHASA3S2Z7MGO3M.jpg?auth=956930c4a88194da63e64d186a4282532c21d314e2e7eda0163ad7af2471c0fc",
+      "imageCaption": "Imagen vía El País España"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Supremo frena otro intento de imputar a Sánchez por la amnistía: «No bastan conjeturas»",
+      "shortSummary": "La Sala de lo Penal del Tribunal Supremo ha inadmitido la última denuncia de Manos Limpias contra el presidente en funciones por negociar e impulsar la ley de amnistía. Los magistrados recuerdan que llevan dos años rechazando acciones similares y subrayan que unas declaraciones de Carles Puigdemont no bastan para abrir una investigación penal.",
+      "longTitle": "Portazo del Supremo a la nueva denuncia contra Sánchez por la amnistía: por qué exige pruebas y no «conjeturas»",
+      "longLead": "El Tribunal Supremo vuelve a trazar una línea muy clara entre la crítica política y el delito penal. En su último auto, cierra la puerta a investigar al presidente del Gobierno en funciones por la ley de amnistía.",
+      "longParagraphs": [
+        "La Sala de lo Penal del Tribunal Supremo —el órgano encargado de juzgar a altos cargos del Estado, entre ellos los miembros del Gobierno— ha decidido inadmitir (es decir, rechazar sin siquiera abrir juicio ni investigación) la última denuncia presentada por el colectivo Manos Limpias contra Pedro Sánchez. La acusación pretendía que se investigara penalmente al presidente en funciones por negociar e impulsar la ley de amnistía con los partidos independentistas catalanes.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La ley de amnistía fue el pacto central que permitió al Ejecutivo socialista revalidar el poder tras las anteriores elecciones generales: consistía en perdonar y borrar responsabilidades penales relacionadas con el proceso independentista catalán de 2017. Desde que empezó a negociarse, la organización Manos Limpias —un colectivo conocido por llevar numerosos asuntos políticos a los tribunales— ha presentado varias denuncias ante el Supremo acusando al Gobierno de haber cometido supuestos delitos al sacar adelante la norma. En esta ocasión, el denunciante invocó unas declaraciones de Carles Puigdemont para pedir que se reabriera el examen judicial.",
+        "<h4 class=\"article-subhead\">Qué responden los jueces</h4>",
+        "El Supremo ha sido tajante en su respuesta: «no bastan conjeturas» para poner en marcha una causa penal contra un cargo público. Los magistrados recuerdan que llevan dos años rechazando iniciativas penales prácticamente idénticas por este asunto y señalan que las palabras recientes del dirigente catalán no aportan ningún hecho nuevo ni indicio sólido de delito que justifique investigar al Ejecutivo.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "La resolución refuerza un principio básico del Estado de derecho: el desacuerdo sobre una ley —por muy polémica que resulte social o políticamente— se resuelve en el Parlamento o ante el Tribunal Constitucional si hay dudas sobre si encaja en la Constitución, pero no convirtiendo automáticamente una negociación política en un delito penal."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué diferencia hay entre una amnistía y un indulto?",
+        "text": "Un indulto es el perdón del Gobierno a una persona concreta que ya ha sido condenada por un juez, borrando total o parcialmente la pena (pero no el delito). Una amnistía es una ley aprobada por el Parlamento que afecta a todo un grupo de personas por unos hechos concretos y borra tanto la pena como la existencia misma del delito a ojos de la justicia."
+      },
+      "whoIsWho": [
+        {
+          "name": "Carles Puigdemont",
+          "role": "Expresident de la Generalitat de Catalunya",
+          "desc": "Principal dirigente del proceso independentista catalán de 2017. Sus declaraciones recientes fueron utilizadas por Manos Limpias como argumento para intentar reabrir una denuncia sobre la amnistía, extremo que el Supremo ha descartado.",
+          "wiki": "https://es.wikipedia.org/wiki/Carles_Puigdemont"
+        }
+      ],
+      "moreContext": "<p><strong>Inadmitir frente a absolver:</strong> cuando un tribunal «inadmite» una denuncia, significa que ni siquiera ve base legal suficiente para empezar a investigar; no hay imputación ni juicio. «Absolver», en cambio, ocurre al final de un juicio cuando el tribunal declara que no se ha probado la culpabilidad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía",
+          "url": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/aed68440-42e8-4747-8abb-b709d9ad71c6_16-9-discover-aspect-ratio_default_0_x757y593.jpg",
+      "imageCaption": "Imagen vía elDiario.es"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Ocho años en cifras: la «era Sánchez» termina con 378 iniciativas, más de la mitad por decreto",
+      "shortSummary": "Con la constitución de las nuevas Cortes el 23 de diciembre concluye un ciclo político de más de ocho años iniciado en junio de 2018. El balance legislativo deja 378 iniciativas aprobadas, aunque más de la mitad salieron adelante mediante decretos del Gobierno en lugar de seguir el trámite ordinario del Congreso.",
+      "longTitle": "Más de la mitad por decreto: el balance legal que deja la «era Sánchez» tras ocho años de mayorías ajustadas",
+      "longLead": "Un dato resume como pocos la última década de la política española: gobernar con un Congreso muy fragmentado ha obligado al Ejecutivo a tirar de la vía rápida legislativa en más de una de cada dos iniciativas.",
+      "longParagraphs": [
+        "La constitución de las nuevas Cortes Generales el pasado 23 de diciembre marcó el punto final parlamentario de la «era Sánchez», una etapa de más de ocho años que arrancó en junio de 2018. Según el recuento de toda esa etapa, el Gobierno ha sacado adelante 378 iniciativas legislativas apoyándose en una mayoría parlamentaria compleja y cambiante que obligaba a negociar casi cada votación.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En una democracia parlamentaria como la española, el camino normal para aprobar una ley es presentar un proyecto en el Congreso, debatir cambios entre todos los partidos (enmiendas) y votarlo después también en el Senado. Es un proceso lento, pensado para buscar consenso. Sin embargo, la Constitución permite otra fórmula más rápida: el real decreto-ley, una norma aprobada directamente por el Gobierno para casos de «extraordinaria y urgente necesidad» que entra en vigor enseguida, aunque el Congreso tiene que confirmarla (convalidarla) en el plazo de 30 días.",
+        "<h4 class=\"article-subhead\">Qué dice ese porcentaje</h4>",
+        "Que más de la mitad de las 378 iniciativas se aprobaran por decreto refleja dos lecturas contrapuestas que llevan años enfrentando a Gobierno y oposición. Quienes defienden su uso destacan que, ante crisis continuas y un Parlamento tan dividido, fue la herramienta que permitió aprobar con rapidez medidas urgentes y ayudas sociales. Quienes lo critican sostienen que abusar de esta vía recorta el debate parlamentario, reduce el margen de la oposición para introducir mejoras y concentra demasiado poder en el Ejecutivo.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Entender cómo se aprueban las leyes ayuda a leer el periódico con otros ojos: no es lo mismo pactar una reforma estable que sobrevivirá décadas que aprobar un decreto pensado para resolver una votación concreta. Con el inicio de una nueva etapa parlamentaria, las cifras de estos ocho años servirán de espejo para medir si el próximo Gobierno gobierna con mayor acuerdo o vuelve a recurrir a la vía de urgencia."
+      ],
+      "beginnerBox": {
+        "title": "Ley ordinaria vs. decreto-ley: ¿en qué se diferencian?",
+        "text": "Una ley ordinaria es como cocinar a fuego lento: todos los grupos parlamentarios opinan, proponen cambios y tardan meses en llegar al plato final. Un decreto-ley es como el microondas: el Gobierno lo saca rápido ante una urgencia para que se aplique ya, y el Congreso solo puede decir «sí» o «no» en bloque durante los 30 días siguientes (salvo que después acuerde tramitarlo como ley)."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Ocho años y medio de ciclo:</strong> esta etapa comenzó en junio de 2018 y se cerró administrativamente en el Parlamento el 23 de diciembre de 2026 con la puesta en marcha de las nuevas Cortes Generales, dejando paso al proceso de investidura del próximo presidente del Gobierno.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — La 'era Sánchez' concluye con 378 iniciativas legislativas, más de la mitad por decreto",
+          "url": "https://www.elperiodico.com/es/politica/20261230/sanchez-concluye-leyes-aprobadas-mitad-decretos-congreso-137817573?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/91cec8dd-47bf-42c6-af25-dca5f4b511d2_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Siete detenidos en Jumilla por vender droga junto a un colegio y un parque infantil",
+      "shortSummary": "La Guardia Civil ha desmantelado un grupo delictivo que gestionaba tres puntos de venta de estupefacientes en Jumilla (Murcia), ubicados cerca de un centro escolar y una zona de juegos. La operación se ha saldado con siete arrestos, cocaína intervenida, 22.000 euros en efectivo y material para preparar las dosis.",
+      "longTitle": "Cae un grupo de venta de droga en Jumilla que operaba pegado a un colegio y un parque infantil",
+      "longLead": "Tres puntos de venta activos en pleno casco urbano y a pocos pasos de donde juegan niños cada tarde. La Guardia Civil ha puesto fin a la actividad de la trama con siete detenciones y una importante incautación de dinero y droga.",
+      "longParagraphs": [
+        "La Guardia Civil ha dado por desarticulado un grupo delictivo dedicado al tráfico de drogas al menudeo en el municipio murciano de Jumilla. En el marco de la operación Greendoors, los agentes han detenido a siete personas sospechosas de dirigir y abastecer tres puntos distintos de venta de sustancias estupefacientes en la localidad.",
+        "<h4 class=\"article-subhead\">El peligro de la ubicación</h4>",
+        "Lo que más inquietud había generado en el entorno es el lugar elegido por la organización para despachar la droga: los puntos desmantelados estaban situados junto a un colegio y un parque infantil, una circunstancia que agrava la preocupación vecinal y que suele tener especial peso en la calificación penal de los delitos contra la salud pública.",
+        "<h4 class=\"article-subhead\">Qué se encontraron los agentes</h4>",
+        "Durante los registros practicados en el operativo, la Guardia Civil intervino diversas cantidades de cocaína, 22.000 euros en efectivo —presuntamente procedentes de la venta diaria— y abundante material empleado para cortar, pesar y preparar las dosis listas para su distribución.",
+        "<h4 class=\"article-subhead\">Qué pasa ahora</h4>",
+        "Tras los siete arrestos y la desactivación de los tres puntos de venta, el caso pasa a disposición judicial para determinar el grado de implicación de cada uno de los detenidos dentro de la estructura del grupo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — La Guardia Civil desmantela tres puntos de venta de droga en Jumilla",
+          "url": "https://www.elconfidencial.com/espana/2026-12-30/guardia-civil-desarticula-droga-jumilla-1tna-1tps_4496486/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/q8bOpN00h5f5zv34m26GjwcmcEo=/0x0:856x514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fec3%2F7a7%2Fcdb%2Fec37a7cdbe42b7dac7f8f64675a769d7.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Jornada de 35 horas desde mañana para profesores, sanitarios y funcionarios en la Comunidad Valenciana",
+      "shortSummary": "El año 2027 arranca con un cambio notable para miles de empleados públicos de la Generalitat Valenciana: su semana laboral pasa de 37 horas y media a 35 horas. La reducción alcanza a docentes, personal sanitario y trabajadores de la Administración autonómica incluidos en el acuerdo sindical.",
+      "longTitle": "El reloj laboral cambia el 1 de enero en la Comunidad Valenciana: así funcionará la semana de 35 horas en la pública",
+      "longLead": "Dos horas y media menos de trabajo a la semana, sin esperar a ningún decreto estatal. Desde este 1 de enero de 2027, miles de docentes, sanitarios y funcionarios valencianos estrenan la jornada de 35 horas.",
+      "longParagraphs": [
+        "El cambio en el calendario trae una mejora laboral directa para buena parte de la plantilla pública de la Generalitat Valenciana. A partir del 1 de enero de 2027, su jornada ordinaria deja atrás las 37 horas y media semanales para situarse en 35 horas, cumpliendo el acuerdo alcanzado tras un proceso de negociación en el ámbito autonómico.",
+        "<h4 class=\"article-subhead\">A quién beneficia exactamente</h4>",
+        "La medida abarca a los principales pilares de los servicios públicos autonómicos: profesores y personal docente, profesionales de la sanidad pública y empleados de la Administración autonómica incluidos en el pacto. Se trata de un colectivo de miles de trabajadores que llevaba tiempo reclamando recuperar o implantar ese horario para facilitar la conciliación y equipararse a otras administraciones.",
+        "<h4 class=\"article-subhead\">Un paso dentro del debate nacional</h4>",
+        "Aunque el cambio entra en vigor en la Comunidad Valenciana por decisión propia de la Generalitat, el recorte de la jornada laboral sigue siendo uno de los grandes debates económicos y laborales de toda España. Quienes apoyan avanzar hacia las 35 horas en lo público o reducir el tiempo de trabajo en el sector privado destacan sus beneficios en salud laboral, productividad y atracción de talento; quienes piden prudencia advierten sobre el coste económico y la necesidad de reorganizar turnos —sobre todo en hospitales y colegios— para no mermar la atención al ciudadano.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "Cada comunidad autónoma tiene margen para negociar las condiciones de su propio personal público. Lo que ocurra en la práctica con la reorganización de hospitales, centros de salud y aulas valencianas durante 2027 servirá como prueba real para otras autonomías que estudian cambios similares."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué unas autonomías tienen 35 horas y otras 37,5?",
+        "text": "En España, la gestión de colegios, hospitales y oficinas autonómicas depende de cada comunidad autónoma. Por eso, aunque exista una jornada general de referencia en el sector público, los gobiernos regionales pueden pactar con los sindicatos reducirla hasta las 35 horas semanales dentro de su presupuesto."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC España — Nueva jornada laboral para profesores, sanitarios y funcionarios de la Generalitat Valenciana",
+          "url": "https://www.abc.es/espana/comunidad-valenciana/nueva-jornada-laboral-profesores-sanitarios-funcionarios-generalitat-20261231050000-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/clase-valencia-RId3q6rquZrAPLiKsUD5KhI-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC España",
+      "chartId": "chartJornada"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-maquina",
+      "shortTitle": "Alerta por el auge de estafas digitales en compras y sorteos: las tiendas falsas se disparan un 250 %",
+      "shortSummary": "Con el pico de compras de fin de año y la antesala de las rebajas, las autoridades de ciberseguridad alertan de un salto en los fraudes por internet. Según datos de NordVPN, las tiendas falsas en línea crecieron un 250 % durante la última campaña de Black Friday y Navidades.",
+      "longTitle": "Gangas que salen caras: las tiendas falsas crecen un 250 % y disparan las alertas antes de Reyes y rebajas",
+      "longLead": "Un anuncio impecable en redes sociales, un descuento irresistible y un botón de compra rápida. En cuestión de minutos, una web clonada puede quedarse con tu dinero y los datos de tu tarjeta sin que ningún paquete salga jamás del almacén.",
+      "longParagraphs": [
+        "La época de regalos de Reyes y la llegada inminente de las rebajas de enero son el momento favorito de los estafadores digitales. Ante el repunte de fraudes, la Agencia de Ciberseguridad de Cataluña ha puesto en marcha una campaña informativa pensada para ayudar a cualquier comprador a detectar a tiempo webs engañosas y sorteos falsos en internet.",
+        "<h4 class=\"article-subhead\">Qué hay detrás de la alerta</h4>",
+        "Los datos respaldan el aviso: según la firma especializada NordVPN, durante la campaña del Black Friday y las Navidades de 2025 el número de tiendas falsas creadas en internet se disparó un 250 %. El motivo de este salto es que hoy resulta muy fácil y barato imitar el diseño, los colores y el logotipo de marcas conocidas, haciendo que una página fraudulenta parezca completamente auténtica a simple vista.",
+        "<h4 class=\"article-subhead\">Cómo nos engañan</h4>",
+        "El truco suele empezar con un precio demasiado bueno para ser cierto o con un mensaje urgente en el móvil anunciando un premio o un regalo en un sorteo en el que nunca participaste. Al hacer clic, la víctima aterriza en una copia casi exacta de una tienda real o de un servicio de mensajería. En ese paso no solo se pierde el importe de la supuesta compra: muchas veces el objetivo real es robar contraseñas y datos bancarios para hacer cargos mayores después.",
+        "<h4 class=\"article-subhead\">Qué hacer para no caer</h4>",
+        "Antes de pagar en cualquier página nueva conviene respirar cinco segundos y revisar tres pistas básicas: comprobar que la dirección web esté bien escrita y sin letras raras, desconfiar de las gangas extremas y evitar entrar desde enlaces de mensajes inesperados. Si ya has caído en un fraude, lo urgente es bloquear la tarjeta desde la aplicación del banco, guardar capturas de pantalla y presentar denuncia."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una tienda clonada o web de «phishing»?",
+        "text": "Es una página falsa que copia el aspecto de una tienda famosa, un banco o una empresa de reparto (como si le pusieran un disfraz perfecto). Su objetivo es que confíes y escribas tus datos personales o el número de tu tarjeta para robarlos o cobrar un pedido que no existe."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Tres comprobaciones rápidas antes de pagar:</strong> revisa que el dominio no tenga guiones ni faltas de ortografía extrañas, verifica que aparezcan los datos legales de la empresa (NIF, dirección física y política de devoluciones) y prioriza métodos de pago con protección al comprador frente a transferencias directas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Alerta de estafas digitales en Navidad y cómo evitarlas",
+          "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-31/prevencion-estafas-digitales-navidad-generalitat-bra_4494939/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/u5qnBLV2jlWS07GCQQiHbA9iwMc=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc0a%2Ff64%2F92d%2Fc0af6492d47e50fac3eb909dcb5e1cd6.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Rusia golpea la luz y la calefacción en Ucrania horas antes de iniciar una tregua de 48 horas por Año Nuevo",
+      "shortSummary": "Antes de que arrancara este miércoles el segundo alto el fuego temporal de 48 horas —que termina el viernes 1 de enero a las 22:01—, los bombardeos rusos dejaron sin luz a al menos nueve regiones ucranianas. Mientras tanto, ambos países comenzaron un canje de 1.400 prisioneros. La pausa busca un respiro mínimo para los civiles, aunque las dudas sobre su cumplimiento siguen abiertas.",
+      "longTitle": "Ataques a la red eléctrica y un canje de 1.400 prisioneros: la frágil tregua de Año Nuevo en Ucrania",
+      "longLead": "Un paréntesis de 48 horas en mitad de la guerra de invierno: justo antes de que los cañones callaran sobre el papel, los misiles rusos volvieron a dejar a oscuras a millones de ucranianos.",
+      "longParagraphs": [
+        "El reloj marcó el inicio de una tregua —es decir, un alto el fuego pactado de forma temporal— este miércoles por la noche, con fecha de caducidad fijada para el viernes 1 de enero a las 22:01 horas. Pero las horas previas estuvieron lejos de la calma: según han informado medios internacionales como *The New York Times*, *El Mundo* y la BBC, una oleada de ataques rusos golpeó Kiev y otras ciudades ucranianas, provocando graves cortes de electricidad y calefacción en al menos nueve regiones del país.",
+        "Al mismo tiempo que la población se preparaba para pasar la Nochevieja bajo el temor a los apagones, ambos bandos pusieron en marcha un intercambio de 1.400 prisioneros de guerra. La BBC subraya que se trata del segundo alto el fuego de 48 horas acordado recientemente tras semanas de ataques mortales desde ambos lados.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La guerra a gran escala comenzó en febrero de 2022, cuando Rusia invadió Ucrania en una ofensiva que ya camina hacia su quinto año. Desde el principio, Moscú ha dirigido parte de sus ataques contra las centrales eléctricas y las tuberías de calefacción ucranianas para desgastar la moral de la población y complicar el invierno. Kiev, por su parte, también responde con ataques sobre territorio ruso. En este pulso largo y muy destructivo, las treguas cortas e intercambios de prisioneros suelen negociarse para aliviar el desgaste humano en fechas señaladas, aunque no significan un acuerdo de paz.",
+        "<h4 class=\"article-subhead\">Dos lecturas distintas sobre la misma pausa</h4>",
+        "Los medios estadounidenses y europeos ponen el foco en la estrategia rusa de presionar a la población civil apagando la luz y el calor en pleno diciembre. En paralelo, el propio planteamiento de una tregua «al menos sobre el papel», como apunta *El Mundo*, refleja el escepticismo habitual en los dos frentes: ninguna de las partes confía plenamente en que el adversario respete cada minuto del silencio de las armas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Cuando el reloj marque las 22:01 del 1 de enero se comprobará si la tregua sirvió de respiro real y si el canje de 1.400 prisioneros llega a buen puerto. Más allá de las fiestas, estos pequeños acuerdos muestran que los canales de comunicación para cuestiones humanitarias siguen vivos, aunque un final duradero para el conflicto siga lejos."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una tregua y en qué se diferencia de la paz",
+        "text": "Una tregua (o alto el fuego) es una pausa acordada en los combates durante un tiempo concreto o en una zona específica, como estas 48 horas de Año Nuevo. Permite, por ejemplo, intercambiar prisioneros o reparar averías básicas, pero no resuelve el conflicto de fondo ni supone el fin de la guerra, que exigiría un tratado de paz."
+      },
+      "whoIsWho": [
+        {
+          "name": "Vladímir Putin",
+          "role": "Presidente de Rusia",
+          "desc": "Lidera el Kremlin desde el año 2000 y ordenó la invasión de Ucrania en febrero de 2022.",
+          "wiki": "https://es.wikipedia.org/wiki/Vlad%C3%ADmir_Putin"
+        },
+        {
+          "name": "Volodímir Zelenski",
+          "role": "Presidente de Ucrania",
+          "desc": "Dirige la respuesta militar y diplomática ucraniana desde el inicio de la invasión rusa.",
+          "wiki": "https://es.wikipedia.org/wiki/Volod%C3%ADmir_Zelenski"
+        }
+      ],
+      "moreContext": "<p><strong>Los números del paréntesis:</strong> La tregua cubre exactamente 48 horas hasta el viernes 1 de enero a las 22:01. Al menos nueve regiones ucranianas sufrieron apagones importantes en las horas previas, mientras arrancaba el intercambio de 1.400 prisioneros entre ambos bandos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Rusia ataca la red energética antes de la tregua",
+          "url": "https://www.elmundo.es/internacional/2026/12/30/6b351bc7fdddff79598b45ba.html"
+        },
+        {
+          "name": "BBC World — Segundo alto el fuego de 48 horas en Ucrania",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times — Misiles rusos sobre Kiev horas antes de la tregua",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986427531944.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Trump estudia lanzar nuevos ataques militares contra Irán pocos días después de bombardear Cuba",
+      "shortSummary": "Según revelan *The New York Times* y el portal *Axios*, el presidente de Estados Unidos evalúa abrir otro frente con nuevos ataques contra Irán. La filtración llega apenas unos días después del bombardeo estadounidense contra un astillero militar en La Habana y vuelve a disparar la incertidumbre en Oriente Medio y en las cancillerías de todo el mundo.",
+      "longTitle": "De La Habana a Teherán: por qué las filtraciones sobre un posible ataque a Irán inquietan al mundo",
+      "longLead": "Cuando el tablero internacional todavía digiere el bombardeo estadounidense en Cuba, la Casa Blanca vuelve a mirar hacia Oriente Medio: dos medios estadounidenses aseguran que Donald Trump sopesa nuevos ataques contra Irán.",
+      "longParagraphs": [
+        "La noticia saltó en la madrugada de este jueves de la mano de dos medios estadounidenses de referencia, *The New York Times* y *Axios*, recogidos en España por *ABC*. Según estas informaciones, el presidente de Estados Unidos, Donald Trump, contempla ordenar nuevos ataques militares contra Irán y convocó reuniones para valorar los siguientes pasos, aunque la Casa Blanca no ha confirmado oficialmente ninguna operación.",
+        "El momento elegido añade aún más nerviosismo. Han pasado solo unos días desde que Washington atacara una instalación militar en el puerto de La Habana, un movimiento inédito que ya ha abierto una brecha diplomática en América Latina y en la ONU. Que el Gobierno estadounidense valore al mismo tiempo una acción armada contra Irán sugiere una estrategia exterior mucho más agresiva y rápida al cierre de 2026.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Estados Unidos e Irán llevan décadas enfrentados, desde la revolución islámica iraní de 1979. Washington acusa a Teherán de financiar milicias armadas en Oriente Medio (como Hezbolá en Líbano o los hutíes en Yemen) y de acercarse demasiado a la fabricación de armas nucleares; Irán lo niega o sostiene que actúa en defensa propia frente a la presión estadounidense e israelí. Cada vez que se rumorea un ataque directo entre ambos países, el mundo contiene la respiración por el riesgo de una escalada militar en cadena.",
+        "<h4 class=\"article-subhead\">Lo que se sabe y lo que sigue siendo hipótesis</h4>",
+        "Conviene separar los hechos confirmados de los escenarios que aún se estudian. Que dos medios distintos con buenas fuentes en Washington publiquen la misma alerta indica que el debate existe dentro del círculo presidencial. Sin embargo, sopesar un ataque no equivale a haber apretado el botón: en política exterior, las filtraciones también sirven a veces para presionar al rival o medir reacciones antes de decidir.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Oriente Medio es uno de los grandes grifos energéticos del planeta. Cualquier choque militar con Irán suele encarecer el petróleo al instante y complicar rutas comerciales clave, lo que acaba notándose en la gasolina, la luz y la cesta de la compra incluso lejos del conflicto. Las próximas horas serán decisivas para saber si la Casa Blanca confirma, matiza o desmiente estas conversaciones."
+      ],
+      "beginnerBox": {
+        "title": "Por qué un choque con Irán nos afecta en España",
+        "text": "Aunque el conflicto esté a miles de kilómetros, Irán controla una parte estratégica del paso por el estrecho de Ormuz, por donde transita buena parte del petróleo mundial. Si el miedo a la guerra sube, los inversores encarecen el barril de petróleo por precaución, y eso acaba trasladándose a los carburantes y al transporte en Europa."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Ha endurecido la estrategia militar exterior de Washington en el cierre de 2026 tras el ataque contra una instalación en Cuba.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/June_2026_Portrait_of_Donald_J._Trump_by_Daniel_Torok_%28cropped_2%29.jpg/330px-June_2026_Portrait_of_Donald_J._Trump_by_Daniel_Torok_%28cropped_2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Trump sopesa nuevos ataques contra Irán según NYT",
+          "url": "https://www.abc.es/internacional/trump-sopesa-reavivar-pulso-iran-nuevos-ataques-20261231024336-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/31/1522180923-kr3-U401127147507vMC-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "La moneda de Bolivia se convierte en la que más cayó en todo el mundo en 2026 en plena crisis económica",
+      "shortSummary": "El país andino cierra el año con un giro brusco: tras años de estabilidad y prosperidad, la inflación y la recesión han golpeado con fuerza al peso boliviano, que se ha depreciado más que ninguna otra divisa del planeta en 2026. El bache económico pone a prueba desde ya al nuevo Gobierno de Rodrigo Paz.",
+      "longTitle": "Del boom a la tormenta: por qué la moneda de Bolivia fue la más castigada del planeta en 2026",
+      "longLead": "Durante años, Bolivia fue el ejemplo raro de moneda estable en Sudamérica. Ese capítulo acaba de romperse con fuerza: en 2026 su divisa ha sido la que más valor ha perdido en todo el mundo.",
+      "longParagraphs": [
+        "Según el balance recogido por *BBC Mundo*, la moneda boliviana encabeza en 2026 una lista ingrata: la de las divisas que más se han depreciado —es decir, que han perdido valor frente a otras monedas de referencia como el dólar— en todo el planeta. El golpe no ocurre en el vacío: el país atraviesa a la vez un episodio de inflación (subida generalizada de precios) y recesión (la economía se encoge en lugar de crecer).",
+        "El contraste resulta especialmente llamativo para los economistas de la región porque Bolivia venia de varios años de prosperidad y aparente calma cambiaria. Cuando el precio de una moneda cae con tanta velocidad, la factura la pagan primero las familias y los pequeños negocios, que ven cómo su sueldo compra menos productos importados, medicinas o combustible.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En economía, una moneda mantiene su valor cuando un país vende suficientes productos al exterior, tiene reservas de dólares guardadas en su banco central e inspira confianza a inversores y ciudadanos. Si esas reservas flaquean o los gastos públicos superan con creces los ingresos, la gente empieza a desconfiar de la moneda local y corre a cambiar sus ahorros por dólares. Esa estampida acelera la caída de la divisa y empuja los precios todavía más arriba.",
+        "<h4 class=\"article-subhead\">El examen inmediato para el nuevo Gobierno</h4>",
+        "Esta tormenta económica estalla justo cuando el país intenta abrir una nueva etapa política bajo la presidencia de Rodrigo Paz. El nuevo Ejecutivo hereda un equilibrio muy delicado: si recorta el gasto público demasiado rápido puede agravar la recesión y el malestar social; si no frena el agujero y la falta de dólares, corre el riesgo de que la desconfianza hacia la moneda se cronifique.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El caso boliviano ilustra un clásico de la economía global: las bonanzas no duran para siempre si no se preparan colchones para las vacas flacas. En 2027, los mercados internacionales y los vecinos sudamericanos vigilarán muy de cerca si las medidas de Rodrigo Paz logran devolver la confianza o si la crisis obliga a buscar rescates financieros."
+      ],
+      "beginnerBox": {
+        "title": "Qué significa que una moneda «se deprecie»",
+        "text": "Cuando la moneda de un país se deprecia, hace falta entregar más billetes locales para comprar un dólar o un euro. Por eso los productos que vienen de fuera (como ordenadores, medicinas o gasolina importada) se vuelven más caros de golpe, y los ahorros de la gente en moneda nacional pierden fuerza de compra."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Tres palabras clave de hoy:</strong> <em>Depreciación</em> (tu moneda vale menos frente al dólar o el euro), <em>inflación</em> (los precios en las tiendas suben de forma sostenida) y <em>recesión</em> (la actividad económica del país se contrae durante varios meses seguidos, frenando el empleo y los ingresos).</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — Por qué la moneda de Bolivia fue la que más cayó en 2026",
+          "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1587/live/f9ba8200-ff12-11f1-aebd-79a7a320d3e1.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Las Bolsas salvan 2026 con ganancias pese al petróleo y las dudas en la IA: el Ibex sube un 13 %",
+      "shortSummary": "Pese a los sustos de la inflación, la volatilidad del petróleo y las preguntas sobre si la inteligencia artificial cumplirá sus promesas, los grandes mercados financieros cierran el año en positivo. En España, el Ibex 35 avanza un 13 % y suma cuatro años seguidos al alza, aunque los bancos han perdido parte del empuje.",
+      "longTitle": "Un año de nervios que acaba con nota: cómo las Bolsas esquivaron tres minas para cerrar 2026 en verde",
+      "longLead": "Hubo momentos en los que parecía que la racha iba a romperse, pero los parqués internacionales y la Bolsa española han logrado cruzar la meta de 2026 en números positivos.",
+      "longParagraphs": [
+        "La fotografía de cierre de año que publica *Cinco Días* (*El País Economía*) resume un ejercicio lleno de sobresaltos. A lo largo de 2026, los inversores han tenido que maniobrar entre tres grandes fuentes de tensión: los vaivenes del precio del petróleo, la resistencia de la inflación —que dificulta bajar los tipos de interés— y las dudas crecientes sobre si las enormes inversiones en inteligencia artificial empezarán a dar beneficios reales al ritmo esperado.",
+        "Contra pronóstico en los meses más movidos, el resultado final es positivo. En el caso de España, el índice Ibex 35 —el termómetro que agrupa a las 35 empresas más negociadas de la Bolsa española— despide el año con una subida del 13 %. Con este avance encadena cuatro ejercicios consecutivos en verde y se mantiene entre los mercados más destacados del mundo, incluso aunque el sector bancario haya perdido fuelle frente a años anteriores.",
+        "<h4 class=\"article-subhead\">Por qué te importa aunque no tengas acciones</h4>",
+        "La Bolsa no es solo un tablero para millonarios. A través de los fondos de pensiones, las cuentas de ahorro a largo plazo y los planes de inversión de las grandes empresas, su evolución refleja cuánta confianza hay en la economía futura. Cuando las Bolsas suben de forma sostenida, las empresas suelen financiarse con más facilidad para crecer, contratar o abrir nuevos proyectos; cuando se desploman, el miedo tiende a frenar la inversión.",
+        "<h4 class=\"article-subhead\">Lo que vigilan ahora los analistas para 2027</h4>",
+        "Cerrar 2026 en positivo no garantiza que el año nuevo sea un camino de rosas. Los expertos siguen pendientes de tres relojes: si los conflictos internacionales disparan el crudo, si la inflación permite por fin relajar del todo los intereses y si las gigantes tecnológicas demuestran que la inteligencia artificial genera ingresos reales y no solo expectativas."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el Ibex 35 y qué significa «cerrar en positivo»",
+        "text": "El Ibex 35 funciona como una cesta que junta el valor en Bolsa de las 35 compañías españolas con más movimiento diario (como bancos, eléctricas, Inditex o Telefónica). Decir que sube un 13 % significa que, en conjunto, esa cesta vale un 13 % más que el 1 de enero: cuatro años seguidos terminando en «verde» (con ganancias)."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Los tres frentes que agitaron el año:</strong> Petróleo (más caro si suben las tensiones geopolíticas), inflación (encarece la vida y frena bajadas de tipos de interés) y dudas en la inteligencia artificial (los inversores empiezan a exigir beneficios concretos tras años de promesas).</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Cinco Días (El País) — Las Bolsas cierran 2026 en positivo y el Ibex sube un 13 %",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
+      "imageCaption": "Imagen vía Cinco Días (El País)"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Snapchat impondrá un límite de 90 minutos diarios a adolescentes y pagará 350 millones en EE. UU.",
+      "shortSummary": "La aplicación ha pactado con 39 estados y territorios estadounidenses un acuerdo histórico de seguridad infantil. Además de abonar 350 millones de dólares, pondrá un tope diario de hora y media para menores, restricciones nocturnas y nuevos controles sobre su algoritmo de recomendación para frenar el uso adictivo.",
+      "longTitle": "Se acabó el «scroll» infinito para menores: Snapchat pacta un límite de 90 minutos al día en Estados Unidos",
+      "longLead": "Uno de los mayores acuerdos sobre redes sociales y salud mental juvenil en Estados Unidos obliga a Snapchat a cambiar cómo atrapa a los adolescentes frente a la pantalla.",
+      "longParagraphs": [
+        "Según detalla *The Verge*, Snapchat anunció este miércoles un acuerdo judicial con 39 estados y territorios de Estados Unidos que incluye un pago de 350 millones de dólares y cambios concretos dentro de la propia aplicación. El objetivo de la demanda colectiva era obligar a la empresa a proteger mejor a los menores frente a diseños pensados para prolongar el tiempo en pantalla.",
+        "La medida más llamativa es un límite de uso de 90 minutos diarios para adolescentes. Pero no viene sola: la compañía también incorporará restricciones nocturnas y ofrecerá nuevos controles sobre el flujo algorítmico —es decir, el sistema automático que decide qué vídeos e imágenes te salen uno detrás de otro para mantener tu atención—.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En los últimos años, fiscales y autoridades sanitarias de Estados Unidos y Europa han abierto una ofensiva legal contra grandes redes sociales como Instagram, TikTok o Snapchat. La acusación es parecida en casi todos los casos: que sus funciones automáticas y notificaciones constantes actúan como un imán adictivo para cerebros en desarrollo y agravan problemas de ansiedad, falta de sueño y baja autoestima. En lugar de ir a un juicio largo e imprevisible, las empresas a veces optan por un pacto económico y cambios técnicos.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Aunque el acuerdo se aplica por ahora en Estados Unidos, marca un precedente muy potente para todo el sector tecnológico. Cuando una gran red acepta poner relojes y frenos nocturnos a los menores de edad por presión estatal, aumenta la posibilidad de que otros países —incluida la Unión Europea— exijan límites similares a Snapchat y a sus competidoras."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el «flujo algorítmico» de una red social",
+        "text": "Cuando abres una red y los vídeos o fotos aparecen solos uno tras otro, no siguen necesariamente el orden en que se publicaron. Hay un programa informático —el algoritmo— que estudia qué miras durante más segundos para enseñarte contenido parecido y lograr que no cierres la aplicación."
+      },
+      "whoIsWho": [
+        {
+          "name": "Evan Spiegel",
+          "role": "Cofundador y consejero delegado de Snap Inc.",
+          "desc": "Dirige la empresa matriz de Snapchat, que ahora afronta cambios técnicos obligatorios tras el acuerdo con 39 estados y territorios estadounidenses.",
+          "wiki": "https://es.wikipedia.org/wiki/Evan_Spiegel"
+        }
+      ],
+      "moreContext": "<p><strong>El detalle práctico:</strong> El pacto incluye el pago de 350 millones de dólares a los 39 estados y territorios implicados, además de un tope de 90 minutos al día para adolescentes, límites en horario nocturno y mayores controles sobre lo que recomienda el algoritmo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "The Verge — Snapchat añade límite de 90 minutos para adolescentes",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
+      "imageCaption": "Imagen vía The Verge"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "A corazón abierto en el espacio: dos astronautas reparan una avería crítica tras tres paseos exteriores",
+      "shortSummary": "Un conector que se atascó en plena Nochebuena obligó al centro de control de Houston a improvisar un plan de rescate técnico para el sistema de refrigeración de la Estación Espacial Internacional. Dos astronautas han culminado la reparación de emergencia después de salir tres veces al exterior en condiciones extremas.",
+      "longTitle": "Fontanería a 400 kilómetros de altura: la reparación de emergencia que salvó el frío de la Estación Espacial",
+      "longLead": "Ni siquiera en Nochebuena se libra una estación espacial de las averías: un simple conector atascado obligó a dos astronautas a salir tres veces al vacío para arreglar su sistema de refrigeración.",
+      "longParagraphs": [
+        "Todo empezó con una avería incómoda en el peor día del calendario. Según informa *El País*, un conector bloqueado en Nochebuena afectó al sistema de refrigeración de la Estación Espacial Internacional (EEI), lo que encendió las alarmas entre los ingenieros del centro de control de la NASA en Houston. En órbita no hay técnicos que puedan acercarse en furgoneta: hubo que diseñar una solución alternativa sobre la marcha y enviarla a la tripulación.",
+        "Para ejecutar el arreglo, dos astronautas completaron tres paseos espaciales —es decir, salidas fuera de la estación protegidos únicamente por su traje presurizado y atados con arneses de seguridad— hasta conseguir completar la reparación de emergencia y devolver la estabilidad térmica al laboratorio orbital.",
+        "<h4 class=\"article-subhead\">Por qué un fallo de refrigeración es tan serio allá arriba</h4>",
+        "Aunque fuera de la estación hace un frío helador en la sombra, en el vacío del espacio el calor que generan los ordenadores, las baterías y los propios equipos científicos no se disipa como en la Tierra, porque no hay aire que lo mueva. Además, cuando el Sol golpea el exterior metálico de la EEI, las temperaturas se disparan. Sin un sistema de refrigeración que circule fluidos para expulsar ese calor sobrante, los equipos podrían sobrecalentarse y obligar a apagar módulos enteros.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué demuestra este hito)</h4>",
+        "La Estación Espacial Internacional es un laboratorio que lleva décadas habitado de forma ininterrumpida y que requiere mantenimiento constante antes de su futura jubilación. Que dos astronautas y un equipo en tierra hayan resuelto en plenas fiestas una avería no prevista demuestra la enorme precisión logística que exige cualquier misión humana lejos del planeta."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es un paseo espacial:</strong> También llamado actividad extravehicular, consiste en salir de la nave protegido por un traje que suministra oxígeno, regula la temperatura y mantiene la presión atmosférica. Cualquier tarea sencilla, como girar un tornillo o soltar un conector, se vuelve muy lenta por la rigidez de los guantes presurizados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — Dos astronautas culminan una reparación tras tres paseos espaciales",
+          "url": "https://elpais.com/ciencia/2026-12-29/dos-astronautas-de-la-estacion-internacional-culminan-su-reparacion-de-emergencia-tras-tres-paseos-espaciales.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/OEE46RIO4VPNNB6IDQWNGF4ECQ.jpg?auth=8f386500e02bf5c7b2eb46d79a1f5be6833ae2edc5cafe13711c83051f1a317f",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Cómo logramos emocionar sin una sola palabra hace 40.000 años: el secreto del arte prehistórico",
+      "shortSummary": "Antes de que existiera la escritura, nuestros antepasados del Paleolítico ya sabían despertar empatía, calma o miedo con trazos en piedra y pigmentos naturales. La neuroestética explica hoy por qué el cerebro moderno sigue conectando al instante con aquellas imágenes creadas hace 40.000 años.",
+      "longTitle": "El lenguaje invisible de las cavernas: por qué tu cerebro sigue emocionándose con una pintura de hace 40.000 años",
+      "longLead": "No entendíamos su idioma, ni conocemos sus nombres, pero miramos un dibujo en una cueva milenaria y sentimos enseguida su fuerza. La ciencia explica por qué ese puente emocional nunca se rompió.",
+      "longParagraphs": [
+        "Cuando imaginamos la prehistoria, solemos pensar en supervivencia pura: frío, caza y fuego. Sin embargo, el arte del Paleolítico superior —realizado hace unos 40.000 años— demuestra que aquellos grupos humanos también dedicaban tiempo y esfuerzo a algo aparentemente inútil pero profundamente humano: contar emociones mediante imágenes.",
+        "Tal como recoge *Muy Interesante* desde el enfoque de la neuroestética —la disciplina científica que estudia cómo reacciona nuestro cerebro ante la belleza y el arte—, no se trataba de simples adornos. Las figuras grabadas en hueso o pintadas en roca funcionaban como un canal de comunicación sin palabras capaz de transmitir dolor, afecto, serenidad o tensión antes de que existiera ningún alfabeto.",
+        "<h4 class=\"article-subhead\">El truco cerebral que nos conecta con ellos</h4>",
+        "La clave está en la empatía y en las llamadas neuronas espejo: redes de nuestro cerebro que se activan no solo cuando hacemos un gesto o vivimos una sensación, sino también cuando vemos a otra persona (o a una figura dibujada) experimentarla. Por eso, al observar una escena creada hace cuarenta milenios, nuestro cerebro reconoce la postura, el movimiento y el estado de ánimo casi con la misma facilidad que al ver una fotografía actual.",
+        "<h4 class=\"article-subhead\">Un recuerdo humilde para cerrar el año</h4>",
+        "Aunque hoy nos comunicamos mediante pantallas, emojis y vídeos en alta definición, la base emocional sigue siendo sorprendentemente parecida. Aquellos primeros artistas ya descubrieron algo esencial: a veces una sola imagen basta para que otra persona, aunque esté a 40.000 años de distancia, sepa exactamente cómo te sientes."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — El arte de emocionar hace 40.000 años",
+          "url": "https://muyinteresante.okdiario.com/historia/neuroestetica-emociones-arte-paleolitico-40000-anos.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/zinetmedia_Escultura_neoltica_de_la_cultura_Hamangia_inspirad_bcf8702d-9bc2-43b6-a2e6-800da6564561_2_973963-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "«Stranger» («El bosque de los secretos»): el thriller judicial coreano que se juega como una partida de ajedrez",
+      "shortSummary": "Si te gustan las intrigas inteligentes donde cada silencio es una pista, esta serie coreana disponible en Netflix (dos temporadas) es una joya imprescindible. Un fiscal incapaz de sentir emociones tras una operación cerebral y una detective tenaz tiran de un pequeño crimen para destapar una enorme red de corrupción en los despachos del poder.",
+      "longTitle": "Por qué «Stranger» es uno de los thrillers judiciales más adictivos de Corea del Sur",
+      "longLead": "Nada de tramas fáciles ni discursos grandilocuentes: esta serie coreana te atrapa porque trata al espectador como alguien muy listo.",
+      "longParagraphs": [
+        "Hwang Si-mok es un fiscal brillante, preciso y temido por sus propios compañeros. De niño tuvo que someterse a una cirugía cerebral para tratar una hipersensibilidad auditiva y, como efecto secundario, perdió buena parte de su capacidad para sentir emociones. Eso lo convierte en una persona solitaria, pero también en el único funcionario inmune a los favores, las presiones o las simpatías de despacho.",
+        "Cuando un asesinato aparentemente sencillo aparece conectado con altos cargos de la Fiscalía y con grandes empresarios del país, Si-mok se alía con Han Yeo-jin, una detective de homicidios perspicaz y mucho más cálida que él. El contraste entre el bisturí lógico del fiscal y el instinto humano de la policía es el motor perfecto de la serie.",
+        "<h4 class=\"article-subhead\">Por qué te puede enganchar</h4>",
+        "Disponible en Netflix con dos temporadas muy bien medidas, *Stranger* (*El bosque de los secretos* en su traducción literal) se aleja de los sustos baratos y convierte cada interrogatorio en un duelo mental. No sabes nunca del todo en quién confiar, y cada capítulo recompensa a quien presta atención a los detalles pequeños."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "«The Jinx» («El gafe»): la docuserie de crímenes reales con el final más escalofriante de la televisión",
+      "shortSummary": "Disponible en Max, esta mítica docuserie sobre el millonario neoyorquino Robert Durst cambió para siempre el género del *true crime*. Durst estuvo relacionado con tres desapariciones y muertes durante décadas, aceptó sentarse frente a la cámara para defenderse… y un micrófono que dejó encendido cambió el rumbo del caso.",
+      "longTitle": "«The Jinx»: cuando un sospechoso millonario acepta rodar su propio documental y se delata fuera de plano",
+      "longLead": "Pocas investigaciones reales han superado a la ficción como la historia de Robert Durst, el heredero inmobiliario que quiso limpiar su nombre delante de las cámaras y terminó reabriendo su propia pesadilla judicial.",
+      "longParagraphs": [
+        "Dirigida por Andrew Jarecki, la primera temporada de *The Jinx* (2015) reconstruye con un ritmo impecable tres episodios oscuros en la vida de Robert Durst: la desaparición de su esposa Kathleen en 1982, el asesinato de su amiga Susan Berman en 2000 y la muerte violenta de su vecino Morris Black en 2001 (un caso en el que logró la absolución alegando defensa propia). Pertenecer a una de las familias inmobiliarias más ricas de Nueva York le permitió contratar defensas carísimas durante años.",
+        "Lo fascinante del documental es que el propio Durst decidió llamar al director y concederle largas entrevistas, convencido de que podía manejar el relato. A lo largo de los episodios, los realizadores van contrastando su versión con documentos antiguos, cartas y pruebas caligráficas que empiezan a acorralarlo.",
+        "<h4 class=\"article-subhead\">Un final que pasó a la historia (y una segunda parte)</h4>",
+        "Sin estropearte la escena exacta, el desenlace de la primera temporada —con un micrófono que seguía grabando cuando Durst pensaba que nadie lo escuchaba— provocó un terremoto judicial real. Si te quedas con ganas de saber qué pasó después, Max estrenó en 2024 una segunda temporada que recoge su detención, el juicio y las consecuencias reales de aquella grabación."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Robert Durst",
+          "role": "Heredero inmobiliario estadounidense",
+          "desc": "Protagonista de «The Jinx»; su decisión de participar en el documental reabrió el interés judicial sobre su pasado tras décadas de sospechas.",
+          "wiki": "https://es.wikipedia.org/wiki/Robert_Durst"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Elena Herraiz («Linguriosa»): la creadora que convierte el español que hablas cada día en un enigma divertidísimo",
+      "shortSummary": "¿Por qué decimos «irse por las ramas», de dónde salen las palabrotas o por qué no suena igual un madrileño que un gallego? Con humor, ritmo rápido y cero tono de clase aburrida, la lingüista española Elena Herraiz ha conquistado a cientos de miles de personas en YouTube, TikTok e Instagram —y también es la experta en letras de *Cifras y Letras* en La 2—.",
+      "longTitle": "Elena Herraiz («Linguriosa»): la prueba de que la lengua no tenía por qué ser una asignatura pesada",
+      "longLead": "Si te gustó descubrir cómo Jaime Altozano convierte la música en un misterio o cómo «La Hiperactina» explica el cuerpo humano con chispa, «Linguriosa» hace exactamente lo mismo con el idioma que usas cada minuto.",
+      "longParagraphs": [
+        "La española Elena Herraiz, filóloga y profesora de español para extranjeros, creó el proyecto **Linguriosa** con una premisa muy sencilla: contestar en vídeo a todas esas preguntas raras sobre nuestro idioma que alguna vez se te han pasado por la cabeza pero nadie te explicó bien en el instituto. ¿Por qué existe la letra «ñ»? ¿De dónde vienen los insultos más clásicos? ¿Por qué cambian las expresiones entre España y Latinoamérica?",
+        "Lo mejor de sus vídeos no es solo que aprendas, sino cómo los cuenta. Nada de pizarras eternas ni tono solemne: tira de ejemplos cotidianos, humor, guiños culturales y un montaje ágil que hace que un vídeo sobre gramática o acentos se pase volando.",
+        "<h4 class=\"article-subhead\">De internet a la televisión</h4>",
+        "Su talento divulgando la lengua la ha llevado más allá de YouTube, Instagram y TikTok. Desde el regreso del mítico concurso *Cifras y Letras* a La 2 de RTVE, Elena Herraiz forma parte del equipo como la experta en letras, comprobando palabras y aportando el toque curioso y cercano que la hizo popular en redes.",
+        "<h4 class=\"article-subhead\">Por dónde empezar si no la conoces</h4>",
+        "Cualquiera de sus vídeos cortos en TikTok o Instagram sobre el origen de expresiones diarias es una puerta de entrada estupenda para picarte; y si buscas algo más reposado para el café de la tarde, en su canal de YouTube analiza con más calma cómo evoluciona el español, sus distintos dialectos y los mitos lingüísticos más repetidos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "bombonTopic": "YouTube España / Lingüística",
+      "sources": []
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · 4DX",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Jumanji: Mundo abierto",
+      "synopsis": "Aventura dirigida por Jake Kasdan (120 min) que continúa «Jumanji: Siguiente nivel» (2019). Esta vez los protagonistas han conseguido salir de las peligrosas selvas del videojuego, pero es el propio Jumanji quien se escapa de la consola para sembrar el caos en nuestro mundo. Pases hoy (jueves 31): 15:30, 16:00, 17:00, 17:30, 19:00, 19:45, 20:30 y 22:30.",
+      "why": "Una opción ligera, entretenida y con ritmo rápido para desconectar en esta última tarde del año, con posibilidad de elegir versión original subtitulada (VOSE) o efectos físicos en sala 4DX.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Año cero: El nacimiento de Cristo",
+      "synopsis": "Drama histórico dirigido por Alejandro Monteverde (115 min) estrenado en cines esta Navidad. Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido; temeroso de perder su trono, Herodes desata la persecución de los inocentes y María deberá proteger al niño que anunciaban las profecías. Pase hoy (jueves 31): 17:00.",
+      "why": "Un relato histórico de corte clásico, pausado y solemne, pensado para una sesión tranquila de sobremesa en pantalla grande.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Puedes verlo todo (You Can See Everything)",
+      "synopsis": "Documental dirigido por Nathan Fielder y Lance Oppenheim (174 min). Treinta y cuatro días antes de entrar en prisión para cumplir once años por fraude, Elizabeth Holmes —la fundadora de la tecnológica de análisis de sangre Theranos— invita a un equipo de rodaje escéptico a grabar cada uno de sus pasos. Lo que arranca como un retrato íntimo acaba convirtiéndose en un viaje sorprendente de tres años. Pases hoy (jueves 31): 19:30 y 22:00.",
+      "why": "Imprescindible si te atrapan los escándalos reales de fraude, la psicología humana y esos documentales que te obligan a preguntarte dónde acaba la verdad y dónde empieza la actuación.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Laser Ultra · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune: Parte Tres",
+      "synopsis": "Ciencia ficción dirigida por Denis Villeneuve (152 min). Diecisiete años después de llegar al trono, Paul Atreides reina como Mesías desde Arrakis mientras la yihad librada en su nombre ha costado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe hacer frente a una conspiración mortal tramada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial, mientras Chani rechaza un imperio que no reconoce y el regreso de un espectro del pasado amenaza con romperlo todo. Pases hoy (jueves 31): 15:00, 15:30, 16:00, 16:30, 17:00, 18:15, 18:45, 19:15, 19:45, 20:30, 21:30, 22:15 y 22:30.",
+      "why": "Intrigas de poder, conspiraciones y una puesta en escena monumental que brilla especialmente en las salas IMAX o Laser Ultra de Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Talento para matar",
+      "synopsis": "Intriga psicológica dirigida por Anton Corbijn (106 min). Un joven agente literario (Alden Ehrenreich) viaja a Suiza con el encargo de convencer a la célebre escritora Patricia Highsmith (Helen Mirren) de escribir una última entrega de su antología de Ripley. El pulso inicial entre la autora y el editor deriva rápidamente en una relación cada vez más extraña y retorcida. Pase hoy (jueves 31): 15:00.",
+      "why": "Suspense elegante con espíritu de novela negra y un duelo actoral de primer nivel entre Helen Mirren y Alden Ehrenreich, ideal si te gusta el misterio contenido e inteligente.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · 4DX · 3D · ScreenX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Superproducción de acción y ciencia ficción dirigida por Anthony y Joe Russo (151 min) que inaugura la Fase 6 de Marvel. El Doctor Doom emerge como la mayor amenaza del multiverso y pone en peligro todas las realidades, obligando a los Vengadores, los Cuatro Fantásticos y otros héroes clave a unirse por primera vez a gran escala antes de «Avengers: Secret Wars». Pases hoy (jueves 31): 15:00, 15:10, 15:30, 15:40, 15:45, 15:50, 16:00, 16:30, 17:00, 17:30, 18:30, 18:35, 18:50, 19:00, 19:10, 19:30, 19:45, 20:00, 20:30, 21:10, 21:45, 21:50, 22:00, 22:15, 22:20, 22:30 y 22:35.",
+      "why": "El gran espectáculo visual y coral de estas fiestas, con sesiones casi cada diez minutos y formatos envolventes (3D, 4DX o ScreenX) para evadirse por completo.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "synopsis": "Película de animación y fantasía dirigida por Fawn Veerasunthorn y Jason Hand (110 min). Billie, una adolescente impulsiva y poco convencional, desata por accidente unos poderes mágicos secretos y acaba transportada al reino de Hexe, donde la reciben Ms. Quill y Elias Quire mientras descubre misterios familiares capaces de cambiar el mundo de las brujas. Antes del largometraje se proyecta el corto «Lilo & Scratch». Pases hoy (jueves 31): 15:30, 17:00 y 18:00.",
+      "why": "Aparece aquí para recoger fielmente toda la cartelera real de hoy en Kinépolis Ciudad de la Imagen; aviso honesto: es una cinta animada de tono juvenil y familiar.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "synopsis": "Ciencia ficción dirigida por Francis Lawrence (150 min). Retrocede 24 años respecto a la primera entrega en el mundo de Panem, concretamente a la mañana de la cosecha de los 50.º Juegos del Hambre —el llamado «Segundo Vasallaje de los Veinticinco»—, en los que participa un joven Haymitch Abernathy. Pases hoy (jueves 31): 15:50, 19:00 y 22:15.",
+      "why": "Muy buen plan si disfrutaste la tensión, la estrategia y las alianzas de la saga original, además de conocer los orígenes de uno de sus personajes más queridos.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Drama español dirigido por Los Javis y Javier Calvo (155 min). Entreteje las vidas de tres hombres en tres épocas distintas, unidas por la sexualidad y el deseo, el dolor y la herencia, y por una de las últimas obras inacabadas de Federico García Lorca. En España se incorpora a Movistar+ mañana 1 de enero de 2027. Pase hoy (jueves 31): 20:30.",
+      "why": "Una de las películas españolas más comentadas del año —y probablemente la última oportunidad de verla en sala grande antes de su estreno doméstico mañana en Año Nuevo—.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Las Bárbaras",
+      "synopsis": "Comedia escrita por Lucía Carballal y dirigida por David Selvas que retrata, desde el humor y sin solemnidad, a una generación de mujeres que desafió las normas cuando el feminismo aún no tenía nombre: sus batallas cotidianas, sus derrotas íntimas y una libertad ganada a pulso.",
+      "why": "Teatro adulto e inteligente con humor afilado y personajes de carne y hueso; llega al Infanta Isabel del 27 de enero al 14 de marzo, así que conviene reservar anticipada para arrancar el año con un buen plan cultural.",
+      "place": "Teatro Infanta Isabel (C/ Barquillo, 24, Chueca)",
+      "price": "Desde ~18 € – 35 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/las-barbaras-de-lucia-carballal-en-madrid"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "La cena de los idiotas (en formato musical)",
+      "synopsis": "La célebre comedia teatral de Francis Veber da por primera vez el salto al formato musical, manteniendo su humor sobre los enredos humanos y reivindicando —según explican sus creadores— la risa como el refugio más bonito ante los golpes de la vida.",
+      "why": "Un estreno distinto y ágil si te apetece redescubrir un clásico moderno de la comedia con música en directo; consulta el reportaje para conocer el teatro y las fechas exactas.",
+      "place": "Madrid (consultar teatro y funciones en el reportaje)",
+      "price": "Consultar entradas en la noticia",
+      "cta": "🎭 Leer entrevista en 20 Minutos ↗",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcmxpNHEzVm5DV2t0ZmI3NEc4ZlE0d1lSekdDdWJUbGp1S1lQWmVuRGlYM2RkUXI4aGpnQThCRE9lVW01dW9UYjh0Qkk1d3UyY2VNNEZzZ2VvdldOcGt3OXBXTVFjUVI2Z0wxdTNDSXZ3MUVraHBxdUM1LUJGNVJOUU5qQWw5UkpCTDNLS1l6MWhaTS1DVEpaelQzV1pMR0FCTFRQYnhoWjVreFZ3aDllYXdtOU40UVRZUloyZ2NHSElvZlB5alN0UUhqenBybU5ObWhaaHR3RzROOF9PYlNPbENISWE2QV81NnJ6U3hUQQ?oc=5"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical de éxito internacional en formato concierto pop en el que las seis esposas de Enrique VIII toman el micrófono para contar su propia versión de la historia británica con sarcasmo brillante, réplicas afiladas y coreografías vibrantes.",
+      "why": "Uno de los montajes más frescos e ingeniosos de la Gran Vía madrileña, perfecto para disfrutar de un musical ágil, divertido y distinto.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Monumental puesta en escena del clásico basado en la novela de Victor Hugo sobre la lucha por la redención de Jean Valjean y la implacable persecución del inspector Javert en la convulsa Francia del siglo XIX, con orquesta completa en directo.",
+      "why": "Cita ineludible si te emocionan los grandes dramas musicales: partitura épica, escenografía majestuosa y un nivel interpretativo sobresaliente.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Aclamado drama contemporáneo de los compositores de «La La Land» que explora la soledad y la necesidad de pertenencia a través de un joven con fobia social envuelto en un malentendido viral tras un trágico suceso.",
+      "why": "Teatro musical adulto, reflexivo y de enorme sensibilidad emocional que deja huella y da pie a una buena conversación al salir de la sala.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de improvisación y monólogo cómico en el que Galder Varas interactúa con el público para convertir detalles cotidianos, pequeñas manías humanas y anécdotas absurdas en un torrente de risas continuas.",
+      "why": "Humor cercano, rápido y sin poses: una opción estupenda para desconectar una tarde en plena Gran Vía y soltar carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-c1",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad: Circo Raluy Legacy",
+      "synopsis": "La histórica pista de Ronda de Atocha acoge hasta el 6 de enero a la célebre familia Raluy Legacy con un montaje que combina estética de época, acrobacias, equilibrios, humor elegante y música en directo.",
+      "why": "Un clásico madrileño con el encanto artesanal del circo europeo de carpa y una producción muy cuidada que se disfruta plenamente como plan adulto en Navidad.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35, Madrid)",
+      "price": "Consultar disponibilidad y tarifas en web",
+      "cta": "🎪 Ver funciones en Circo Price ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-c2",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Farra (Lucas Escobedo)",
+      "synopsis": "Encuentro escénico singular en la Sala Principal de la Comedia donde la poesía y el verso del Siglo de Oro dialogan con el circo contemporáneo: malabares poéticos, equilibrios y música en vivo en un canto a la alegría y el festejo.",
+      "why": "Una propuesta artística refinada y luminosa que une destreza acrobática y literatura clásica, pensada para público adulto sin caer en infantilismos.",
+      "place": "Teatro de la Comedia (C/ del Príncipe, 14, Centro)",
+      "price": "Desde ~12 € – 30 €",
+      "cta": "🎪 Entrevista y detalles en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/lucas-escobedo-farra-es-un-canto-a-la-vida-y-a-celebrarla"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Nochevieja",
+      "title": "Ana Torroja despedirá el año gratis en la Puerta del Sol",
+      "synopsis": "La voz de Mecano encabeza hoy jueves 31 de diciembre la Nochevieja madrileña con un concierto gratuito al aire libre en la Puerta del Sol, repasando sus grandes éxitos horas antes de las campanadas.",
+      "why": "Una forma muy madrileña de cerrar 2026 con música en directo y las doce uvas en la calle, sin reservas ni fiestas privadas; conviene abrigo y llegar con margen.",
+      "place": "Puerta del Sol (Centro de Madrid)",
+      "price": "Entrada libre hasta completar el aforo de la plaza",
+      "cta": "❄️ Horarios y accesos en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/ana-torroja-cantara-gratis-puerta-sol-nochevieja-hora-empieza-mecano/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Drones",
+      "title": "Espectáculo navideño con más de 2.000 drones en el Hipódromo de la Zarzuela",
+      "synopsis": "El Hipódromo de la Zarzuela acoge estas fiestas un recorrido de caminos iluminados y un espectáculo aéreo con más de 2.000 drones sincronizados que dibujan coreografías inspiradas en historias navideñas como Papá Noel, los Reyes Magos y «El Cascanueces», acompañadas por música y un narrador en directo.",
+      "why": "Tecnología e ilusión invernal en una alternativa silenciosa, llamativa y sin alcohol frente a la pirotecnia clásica, ideal para ir bien abrigada y disfrutar mirando al cielo.",
+      "place": "Hipódromo de la Zarzuela (Av. del Padre Huidobro, s/n, Moncloa-Aravaca)",
+      "price": "Consultar entradas y pases en el reportaje",
+      "cta": "❄️ Ver fechas y entradas en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/skymas-christmas-drone-show-entradas/"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Pista de hielo",
+      "title": "Nevada diaria y pista de hielo en Matadero Madrid",
+      "synopsis": "El centro de creación de Legazpi acoge hasta el 4 de enero una pista de hielo al aire libre de 600 metros cuadrados, autómatas históricos restaurados del Ayuntamiento y una nevada artificial controlada cada tarde al caer el sol.",
+      "why": "Un entorno invernal con encanto arquitectónico junto al río, perfecto para patinar con tranquilidad o pasear al atardecer lejos de las aglomeraciones de la Puerta del Sol.",
+      "place": "Matadero Madrid (Plaza de Legazpi, 8, Arganzuela)",
+      "price": "Pase de patinaje: 6,50 € (acceso a la plaza libre)",
+      "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Barrio",
+      "title": "La calle Leiza de Orcasitas convertida en el Polo Norte vecinal",
+      "synopsis": "Vecinos del barrio de Orcasitas llevan trabajando desde septiembre —en ocasiones hasta las cuatro de la madrugada— para levantar en plena calle un poblado invernal artesanal con nieve artificial, un tren Polar Express e iglús.",
+      "why": "Un plan navideño cercano, gratuito y lleno de ingenio popular fuera de los circuitos saturados del centro, ideal para acercarse a pasear al atardecer.",
+      "place": "Calle Leiza (Orcasitas, Madrid)",
+      "price": "Acceso libre y gratuito",
+      "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/ni-las-grandes-instalaciones-del-centro-de-madrid-los-vecinos-de-la-calle-leiza/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🚄 Escapada de Navidad",
+      "title": "Escapada de luces en AVE: la Navidad encendida del Alcázar de Córdoba",
+      "synopsis": "A menos de dos horas en tren desde Madrid, Córdoba ilumina los jardines del Alcázar de los Reyes Cristianos —monumento Patrimonio de la Humanidad— con miles de luces entre la vegetación en un recorrido nocturno de estética andalusí.",
+      "why": "Una escapada invernal sin madrugones ni alcohol: historia milenaria, buena mesa y un paseo nocturno muy especial para hacer de ida y vuelta en el día desde Atocha.",
+      "place": "Alcázar de los Reyes Cristianos (Córdoba; AVE desde Madrid-Puerta de Atocha)",
+      "price": "Consultar tarifas de la entrada en el reportaje (billete de AVE aparte)",
+      "cta": "❄️ Leer la escapada en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-navidad-alcazar-reyes-cristianos-cordoba/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Artesanía",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Muestra tradicional instalada en los bulevares de Recoletos con más de 150 talleres oficiales de orfebrería, cerámica contemporánea, marroquinería y encuadernación artística procedentes de toda España.",
+      "why": "Plan sosegado para pasear por el centro, descubrir piezas hechas a mano y resolver los regalos de Reyes apoyando a pequeños artesanos.",
+      "place": "Paseo de Recoletos (entre Colón y Cibeles)",
+      "price": "Acceso libre y gratuito",
+      "cta": "❄️ Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t7",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎻 Música clásica · Enero",
+      "title": "Conciertos de música clásica para dar la bienvenida a 2027 en Madrid",
+      "synopsis": "La capital arranca enero con una agenda especial de música clásica en escenarios con historia y acústica privilegiada como el Teatro Real, el Palacio de los Duques de Santoña o la llamada «Capilla Sixtina» de Madrid.",
+      "why": "Un plan sereno, elegante y sin alcohol para empezar el año escuchando buena música en directo dentro de algunos de los interiores más bonitos de la ciudad.",
+      "place": "Teatro Real, Palacio de los Duques de Santoña y otras sedes históricas de Madrid",
+      "price": "Consultar fechas y entradas por sala en el reportaje",
+      "cta": "🎻 Ver agenda en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/conciertos-musica-clasica-madrid/"
+    },
+    {
+      "id": "esp-o1",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🎨 Arte urbano · Mural",
+      "title": "El mural en Moratalaz de PichiAvo, el dúo que trabajó dos años para GTA VI",
+      "synopsis": "Los artistas urbanos valencianos PichiAvo —que colaboraron en secreto durante dos años con el videojuego «Grand Theft Auto VI»— firman una gran obra al aire libre visitable en el distrito madrileño de Moratalaz.",
+      "why": "Un paseo curioso y gratuito para descubrir arte urbano monumental a cielo abierto sin aglomeraciones ni alcohol, con una historia sorprendente detrás.",
+      "place": "Distrito de Moratalaz, Madrid (ubicación exacta en el reportaje)",
+      "price": "Acceso libre y gratuito",
+      "cta": "🎨 Ver ubicación en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/ni-en-miami-ni-en-vice-city-los-grafiteros-valencianos-que-trabajaron-dos-anos-e/"
+    },
+    {
+      "id": "esp-o2",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🧭 Nuevo museo · Exploradores",
+      "title": "Preventa del nuevo museo para exploradores: del Salto Ángel a las auroras boreales",
+      "synopsis": "Acaba de arrancar en Madrid la preventa de un nuevo espacio expositivo dedicado a los exploradores, concebido para viajar sin salir de la ciudad desde el Salto Ángel hasta las auroras boreales.",
+      "why": "Una novedad invernal distinta y curiosa —con descuento de lanzamiento del 40 % en preventa— ideal para una tarde de descubrimiento sin prisas y a resguardo del frío.",
+      "place": "Madrid (consultar ubicación exacta y fechas de apertura en el reportaje)",
+      "price": "Entradas desde 9 € (con un 40 % de descuento en preventa)",
+      "cta": "🧭 Ver detalles y preventa en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/astroland-museo-exploradores-entradas/"
+    },
+    {
+      "id": "esp-o3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🖼️ Exposición · Museo",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Monográfica que reúne más de 130 piezas maestras del pintor ampurdanés junto a documentos y bocetos que indagan en el impacto del psicoanálisis y los sueños en el surrealismo.",
+      "why": "Un refugio cultural cálido e impecable para una tarde de invierno en el Paseo del Prado, con opción de acceso nocturno gratuito los sábados.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8)",
+      "price": "General 14 € (gratis sábados 21:00 a 23:00 h)",
+      "cta": "❄️ Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-o4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🏺 Alfarería y cerámica",
+      "title": "Iniciación a la alfarería y el torno en Lumbre y Barro",
+      "synopsis": "Taller emblemático en Chamberí con cursos de iniciación tanto al torno alfarero (centrar el barro y levantar tazas o cuencos) como al modelado manual (pellizco, churros y planchas). Ofrecen intensivos de fin de semana y clases regulares para empezar desde cero con materiales y cocciones incluidos.",
+      "why": "Ideal para desconectar con las manos, probar la alfarería sin experiencia previa y llevarte a casa tus propias piezas cocidas y esmaltadas.",
+      "place": "Lumbre y Barro (C/ de Gaztambide, 24, Chamberí, Madrid)",
+      "price": "Consultar tarifa de intensivo o bono mensual",
+      "cta": "🏺 Ver cursos en Lumbre y Barro ↗",
+      "url": "https://www.lumbreybarro.com/"
+    },
+    {
+      "id": "esp-o5",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🧶 Manualidades · Tufting",
+      "title": "Taller creativo de tufting (alfombras artesanales) en Apachucharte",
+      "synopsis": "Experiencia práctica de unas 3 horas en la que aprendes a usar la pistola eléctrica de tufting sobre bastidor tensado para crear tu propia alfombra o tapiz de lana personalizado paso a paso, con todos los materiales incluidos.",
+      "why": "Una manualidad distinta y muy adictiva para pasar una tarde entretenida: no exige saber dibujar ni coser y sales con una pieza hecha por ti.",
+      "place": "Apachucharte Espacio Artesano (Arganzuela / Retiro, Madrid)",
+      "price": "Desde ~75 € (bastidor 50×50 / 60×70 cm)",
+      "cta": "🧶 Ver plazas en Apachucharte ↗",
+      "url": "https://www.apachucharte.com/"
+    },
+    {
+      "id": "esp-o6",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🕯️ Velas y jabones",
+      "title": "Taller de velas y jabones artesanales en Soap & Candles",
+      "synopsis": "Sesión guiada de unas 2 horas en un ático de Gran Vía donde trabajas ceras vegetales, aceites esenciales, aromas y colorantes para elaborar tus propias velas aromáticas y jabones personalizados y llevártelos listos para casa.",
+      "why": "Plan creativo, tranquilo y sensorial para desconectar sin prisas en pleno centro de Madrid, perfecto tanto para ir sola como en compañía.",
+      "place": "Soap & Candles (Gran Vía, Centro, Madrid)",
+      "price": "Desde ~38,99 € por persona (materiales incluidos)",
+      "cta": "🕯️ Ver talleres en Soap & Candles ↗",
+      "url": "https://soapandcandles.es/"
+    },
+    {
+      "id": "esp-o7",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🎭 Curso de teatro",
+      "title": "Curso de iniciación al teatro e improvisación en Estudio Teatro Madrid",
+      "synopsis": "Clases prácticas para adultos sin experiencia previa centradas en la desinhibición, la voz, el juego dramático y la improvisación en grupo, con ambiente cercano y grupos reducidos.",
+      "why": "Si te apetece probar interpretación desde cero, es una forma genial de soltarse, reírse, conocer gente nueva y vivir el teatro desde dentro.",
+      "place": "Estudio Teatro Madrid (Madrid — consultar sede exacta del grupo)",
+      "price": "Consultar clase de prueba y cuota mensual en web",
+      "cta": "🎭 Ver cursos en Estudio Teatro Madrid ↗",
+      "url": "https://estudioteatromadrid.com/"
+    },
+    {
+      "id": "esp-er2",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«White & Black» — X-Door Madrid",
+      "synopsis": "Uno de los juegos más veteranos y aplaudidos de la capital, centrado en el ingenio puro y la lógica colaborativa. Durante una hora deberás descifrar enigmas visuales, mecanismos ocultos y retos encadenados en un espacio lleno de sorpresas donde la observación importa más que la prisa.",
+      "why": "Ideal para disfrutar de la emoción de resolver puzzles inteligentes y bien hilados en un ambiente limpio, elegante y completamente libre de miedo, oscuridad opresiva o sustos.",
+      "place": "X-Door Madrid (Centro, entorno de Gran Vía — confirmar dirección al reservar)",
+      "price": "Desde ~20 € – 32 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver horarios en X-Door Madrid ↗",
+      "url": "https://thexdoormadrid.com/"
+    },
+    {
+      "id": "esp-er3",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Búnker» — Fox in a Box Madrid",
+      "synopsis": "Ambientada en plena Guerra Fría, esta sala te encierra dentro de un centro de mando secreto con 60 minutos por delante para abortar el lanzamiento de un misil nuclear. Combina paneles electrónicos, descifrado de códigos, comunicación en equipo y mecanismos tecnológicos muy bien integrados.",
+      "why": "Perfecta si te engancha la tensión contrarreloj con mucha tecnología y lógica real, sin recurrir jamás a sustos, escenas de terror ni actores dentro de la sala.",
+      "place": "Fox in a Box Madrid (C/ de las Infantas, 25, Centro)",
+      "price": "Desde ~22 € – 35 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Consultar disponibilidad en Fox in a Box ↗",
+      "url": "https://foxinaboxmadrid.com/"
+    },
+    {
+      "id": "esp-g1",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico Navideño de Nuevos Ministerios",
+      "synopsis": "Espacio al aire libre con casetas gourmet y puestos gastronómicos que congrega a obradores de referencia como Alex Cordobés, The Cookie Lab y los churros clásicos de San Ginés, junto a bocados salados de Lhardy y Arzábal.",
+      "why": "Excelente excusa para merendar repostería artesana o tomar un chocolate caliente de calidad en una parada rápida y sin alcohol.",
+      "place": "Explanada de El Corte Inglés Castellana (C/ Raimundo Fernández Villaverde, 65)",
+      "price": "Entrada libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    }
+  ]
+}
