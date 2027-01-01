@@ -1,0 +1,1751 @@
+{
+  "meta": {
+    "dateFull": "Viernes, 1 de enero de 2027",
+    "publishTime": "8:00 AM",
+    "seasonKey": "invierno",
+    "seasonIcon": "❄️",
+    "seasonLabel": "Novedades de invierno"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Madrid estrena 2027 con cielo despejado y un gran golpe policial contra una red vinculada a 6.200 kilos de cocaína, justo después de cerrar 2026 con 40 homicidios (un 21 % más)."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "Comienza la carrera por La Moncloa con Feijóo buscando apoyos antes de su investidura, mientras un ciberataque mantiene en pausa desde hace once días los trámites de tráfico en toda España."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Estados Unidos veta los coches chinos hasta 2042 y grava el cobre con un 15 %, mientras la Casa Blanca choca con sus espías por la tensión con Cuba y el euro cumple 25 años en el bolsillo."
+    }
+  ],
+  "funFact": {
+    "category": "Física cotidiana",
+    "emoji": "⚡",
+    "stat": "Mach 1",
+    "headline": "El primer invento humano en romper la barrera del sonido no fue un avión: fue el látigo",
+    "text": "Ese chasquido seco que suena al restallar un látigo no lo produce el cuero golpeando el aire ni chocando consigo mismo. Al sacudir el mango, la energía viaja por la cuerda y se concentra en la punta, cada vez más fina y ligera, hasta acelerarla por encima de la velocidad del sonido y generar un diminuto estampido sónico.",
+    "analogy": "Es como un mini avión supersónico de cuerda: cuando la punta supera unos 340 metros por segundo, el aire no logra apartarse a tiempo y estalla como un chasquido."
+  },
+  "charts": {
+    "chartHomicidiosMadrid": {
+      "title": "📊 Homicidios en Madrid en 2026 por cuerpo policial (40 en total)",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " casos",
+      "labels": [
+        "Policía Nacional",
+        "Guardia Civil"
+      ],
+      "values": [
+        33,
+        7
+      ],
+      "colors": [
+        "#664891",
+        "#4b7f52"
+      ]
+    },
+    "chartArmasDestruidas": {
+      "title": "📊 Armas inutilizadas a mano en España (2024 vs. 2025)",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " armas",
+      "labels": [
+        "2024",
+        "2025"
+      ],
+      "values": [
+        5076,
+        761
+      ],
+      "colors": [
+        "#4b7f52",
+        "#b34a3c"
+      ]
+    },
+    "chartRecetasSergas": {
+      "title": "📊 Subida prevista en recetas de la sanidad gallega para 2027",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " %",
+      "labels": [
+        "Gasto presupuestado",
+        "Número de recetas"
+      ],
+      "values": [
+        5.7,
+        0.1
+      ],
+      "colors": [
+        "#b34a3c",
+        "#8f5c38"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Golpe en Madrid a una red de narcotráfico ligada a 6.200 kilos de cocaína",
+      "shortSummary": "Madrid arranca el año con una operación policial de enorme escala: agentes de la Policía Nacional, la Guardia Civil y la Agencia Tributaria han desarticulado una red de narcotráfico vinculada a 6.200 kilos de cocaína. La cifra sitúa el golpe entre las intervenciones más importantes vinculadas a la región, aunque en este primer avance oficial aún no han trascendido el número de detenidos ni el recorrido exacto de los alijos.",
+      "longTitle": "Año nuevo, golpe de envergadura en Madrid: cae una red de narcotráfico vinculada a 6.200 kilos de cocaína",
+      "longLead": "Más de seis toneladas de cocaína dan la medida de una organización que no operaba a pequeña escala. Un dispositivo conjunto de tres cuerpos ha logrado desarticular en Madrid la red vinculada a esa carga.",
+      "longParagraphs": [
+        "La noticia ha abierto la madrugada del 1 de enero en la capital: una operación coordinada entre la Policía Nacional, la Guardia Civil y la Agencia Tributaria ha desmantelado en Madrid una red de narcotráfico relacionada con 6.200 kilos de cocaína. Para hacerse una idea de la magnitud, esa cantidad equivale al peso de unos cuatro coches medianos cargados por completo de droga.",
+        "<h4 class=\"article-subhead\">Qué se sabe por ahora (y qué falta por confirmar)</h4>En este primer avance publicado hoy se confirma el desmantelamiento de la estructura y la colaboración de los tres organismos estatales, pero todavía no han trascendido datos clave como el número exacto de arrestados, los municipios madrileños donde se realizaron los registros ni si toda la droga fue interceptada en España o en distintos puertos y envíos anteriores.",
+        "<h4 class=\"article-subhead\">Por qué trabajan juntos tres organismos distintos</h4>No es habitual que una redada rutinaria junte en la misma mesa a Policía Nacional, Guardia Civil y Agencia Tributaria. Cuando sí ocurre suele ser señal de que la investigación es compleja: implica seguir cargamentos por distintos territorios, vigilar entradas aduaneras y rastrear el blanqueo de capitales —es decir, las maniobras para hacer pasar dinero negro procedente de la droga por ingresos legales—.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Desarticular —dejar fuera de combate— una red vinculada a tal volumen de droga no solo saca mercancía del mercado, sino que abre una larga fase judicial para identificar a quienes financiaban y dirigían la logística desde arriba. En los próximos días, las fuerzas de seguridad suelen ampliar los detalles una vez que los juzgados autorizan hacer público el resultado de los registros."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué pinta Hacienda (la Agencia Tributaria) en una operación antidroga?",
+        "text": "Además de cobrar impuestos, la Agencia Tributaria cuenta con el Servicio de Vigilancia Aduanera, un cuerpo especializado que controla puertos, aeropuertos y contenedores para detectar contrabando. También tiene inspectores capaces de seguir el rastro del dinero y las empresas tapadera que utilizan las grandes redes de narcotráfico para ocultar sus ganancias."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Sobre los primeros avances:</strong> Cuando una operación policial se comunica en sus primeras horas, es habitual que muchos detalles permanezcan bajo reserva para no entorpecer arrestos pendientes o la investigación del juzgado instructor.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Red de narcotráfico ligada a 6.200 kilos de cocaína",
+          "url": "https://www.elmundo.es/madrid/2027/01/01/6b3704bae85ece58518b4598.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987677665719.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Madrid cierra 2026 con 40 homicidios: un 21 % más y el doble de asesinatos machistas",
+      "shortSummary": "El balance definitivo de violencia letal deja una señal preocupante en la región: Madrid despidió 2026 con 40 muertes violentas, un 21 % más que el año anterior, y el doble de asesinatos machistas. Como contrapeso investigador, los cuerpos policiales lograron esclarecer tres de cada cuatro crímenes registrados entre las demarcaciones de Policía Nacional (33 casos) y Guardia Civil (7).",
+      "longTitle": "Cuarenta vidas perdidas en un año: qué cuenta el repunte de homicidios y violencia machista en Madrid",
+      "longLead": "Detrás de cada cifra de fin de año hay una investigación judicial abierta y una familia rota. El recuento de 2026 muestra en Madrid una subida clara de las muertes violentas y un dato especialmente grave: los asesinatos machistas se duplicaron.",
+      "longParagraphs": [
+        "La Comunidad de Madrid ha cerrado 2026 con 40 muertes violentas, lo que supone un incremento del 21 % respecto al año previo. Dentro de esa estadística pesa de manera especial la violencia machista, cuyos asesinatos se multiplicaron por dos durante el ejercicio que acaba de terminar.",
+        "<h4 class=\"article-subhead\">Cómo se reparten los casos por el mapa</h4>No todos los crímenes recaen en la misma policía: 33 de las 40 muertes violentas se produjeron en demarcación de la Policía Nacional —la capital y los grandes núcleos urbanos— y las siete restantes en territorio de la Guardia Civil, que se encarga habitualmente de municipios más pequeños y zonas rurales.",
+        "<h4 class=\"article-subhead\">Tres de cada cuatro crímenes, esclarecidos</h4>En términos de investigación, la región mantiene una tasa alta de resolución: tres de cada cuatro homicidios han sido esclarecidos. En lenguaje policial, esclarecer un crimen no significa todavía que exista una sentencia firme, sino que los agentes han reunido pruebas suficientes para identificar al presunto autor y ponerlo a disposición de un juez.",
+        "<h4 class=\"article-subhead\">Por qué importa mirar la tendencia</h4>Una subida porcentual importante en números relativamente pequeños —pasar de treinta y pocos casos a cuarenta— puede variar de un año a otro por episodios concretos, pero el salto en asesinatos machistas obliga a poner el foco en los mecanismos de prevención y protección. A partir de ahora, la clave estará en analizar las causas de cada suceso para evitar que la curva siga al alza en 2027."
+      ],
+      "beginnerBox": {
+        "title": "Policía Nacional o Guardia Civil: ¿por qué investigan unas zonas sí y otras no?",
+        "text": "En España las competencias policiales se dividen por territorio —lo que se llama demarcación—. La Policía Nacional actúa en las capitales de provincia y en la mayoría de ciudades grandes, mientras que la Guardia Civil cubre el resto de municipios, áreas rurales y carreteras, evitando que dos cuerpos dupliquen la misma investigación."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Esclarecido no es condenado:</strong> Un caso figura como esclarecido cuando la policía da con el presunto responsable y cierra sus diligencias. Después empieza el juicio, donde un tribunal decide si existen pruebas definitivas para condenarlo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Radiografía de los homicidios en Madrid en 2026",
+          "url": "https://www.elmundo.es/madrid/2026/12/31/6b34d3fee4d4d8000b8b4585.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987372181137.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "chartId": "chartHomicidiosMadrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Explosión e incendio en un piso de Carabanchel: cinco rescatados y nueve atendidos",
+      "shortSummary": "Los bomberos de Madrid tuvieron que rescatar a cinco personas atrapadas tras una explosión y el posterior incendio en una vivienda del distrito de Carabanchel. En total, nueve personas recibieron asistencia sanitaria, entre ellas cuatro policías y dos menores dados de alta en el lugar, mientras una mujer fue trasladada al Hospital de Getafe con un traumatismo craneoencefálico moderado y quemaduras leves en la cara.",
+      "longTitle": "Susto grave en Carabanchel: una explosión seguida de incendio obliga a rescatar a cinco vecinos",
+      "longLead": "Un estallido en una vivienda y las llamas posteriores desataron un despliegue urgente en Carabanchel. Por suerte, la rápida intervención de bomberos y sanitarios evitó víctimas mortales.",
+      "longParagraphs": [
+        "El suceso comenzó con una explosión en una vivienda del distrito madrileño de Carabanchel que derivó rápidamente en un incendio. Con el humo y los daños dificultando la salida, los bomberos tuvieron que intervenir para rescatar a cinco personas que habían quedado comprometidas en el interior.",
+        "<h4 class=\"article-subhead\">El balance médico de la intervención</h4>Los servicios de emergencia atendieron a un total de nueve personas. La afectada más grave fue una mujer trasladada al Hospital de Getafe con quemaduras leves en el rostro y un traumatismo craneoencefálico moderado —es decir, un golpe en la cabeza lo bastante serio como para requerir vigilancia y pruebas hospitalarias, aunque por debajo de los casos críticos—.",
+        "<h4 class=\"article-subhead\">Policías y menores entre los asistidos</h4>Además de la mujer hospitalizada, otros ocho afectados fueron atendidos en la propia zona del incidente. Entre ellos figuraban cuatro agentes de policía —expuestos al humo o al riesgo del operativo durante el rescate— y dos menores de edad, que tras la valoración médica recibieron el alta en el mismo lugar sin necesidad de ingreso.",
+        "<h4 class=\"article-subhead\">Qué falta por aclarar</h4>Con las primeras informaciones publicadas no se ha precisado todavía cuál fue el origen exacto de la explosión. Como ocurre en estos casos, técnicos de bomberos y especialistas policiales revisan la estructura y las instalaciones de la vivienda para determinar la causa y garantizar que el resto del edificio sea seguro para volver a habitarlo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Rescate de cinco personas en Carabanchel",
+          "url": "https://www.eldiario.es/madrid/somos/bomberos-rescatan-cinco-personas-explosion-incendio-vivienda-carabanchel_1_13768038.html"
+        },
+        {
+          "name": "20minutos Madrid — Nueve personas atendidas tras la explosión",
+          "url": "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/43f273b9-e13f-480e-8f1b-dfe40faa3244_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Ayuso despide el año reivindicando el peso de Madrid y chocando con el Gobierno saliente",
+      "shortSummary": "En su mensaje de fin de año tras las elecciones generales, la presidenta de la Comunidad de Madrid pidió afrontar 2027 «sin miedo» y defendió el papel regional en lo que calificó de «nueva etapa de reconstrucción nacional». Al mismo tiempo, lanzó una dura despedida al Ejecutivo saliente de Pedro Sánchez, al que acusó de perjudicar a la capital, antes de poner rumbo a Ecuador para pasar el Año Nuevo en viaje privado.",
+      "longTitle": "Madrid como bandera y viaje privado a Ecuador: así despide Ayuso el año político",
+      "longLead": "Entre elogios a su región y reproches sin filtros al Gobierno central saliente, la presidenta madrileña ha aprovechado el cambio de calendario para marcar terreno ante el nuevo ciclo político en España.",
+      "longParagraphs": [
+        "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, ha despedido 2026 con un mensaje en doble dirección: por un lado, de optimismo hacia los madrileños, a quienes animó a recibir 2027 «sin miedo» y en una región que describió como «abierta, de integración y de oportunidades». Por otro, de abierta confrontación política con el Ejecutivo saliente de Pedro Sánchez.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>Desde hace años, el Gobierno regional madrileño (del PP) y el Ejecutivo central (liderado hasta ahora por el PSOE) han protagonizado choques constantes sobre impuestos, vivienda, sanidad y financiación. Con el país encarando el escenario posterior a las elecciones generales, Ayuso ha vuelto a usar ese pulso como eje de su discurso, situando a Madrid como motor de lo que ella define como «una nueva etapa de reconstrucción nacional».",
+        "<h4 class=\"article-subhead\">Las críticas al Ejecutivo saliente</h4>En declaraciones recogidas por la prensa madrileña, Ayuso resumió la etapa de Pedro Sánchez con la expresión «chao, pescao» y sostuvo que «nunca un gobierno había hecho tanto contra su región capital», en referencia a la última decisión estatal contra intereses madrileños citada por el diario <em>ABC</em>. Conviene subrayar que son valoraciones políticas de la presidenta y que en estas dos crónicas no aparece la réplica del Gobierno saliente ni de la oposición en la Asamblea de Madrid.",
+        "<h4 class=\"article-subhead\">Fin de año fuera de España</h4>En paralelo a su mensaje político, se conoció que la dirigente madrileña ha elegido Ecuador para recibir el año 2027. Según la información publicada por <em>ABC</em>, se trata de un desplazamiento de carácter personal y no institucional —es decir, sin agenda oficial como presidenta—, aunque el país no le resulta nuevo: ya viajó allí en abril de 2025 para acompañar en campaña electoral al presidente ecuatoriano Daniel Noboa."
+      ],
+      "beginnerBox": {
+        "title": "Viaje institucional frente a viaje personal: ¿en qué se diferencian?",
+        "text": "Un viaje institucional forma parte del trabajo oficial de un cargo público: incluye reuniones con autoridades, agenda pública y suele financiarse con presupuestos oficiales. Un viaje personal pertenece a la esfera privada —como vacaciones o celebraciones familiares—, aunque cuando lo hace una dirigente conocida sigue generando atención mediática y preguntas sobre su agenda."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Sobre el enfoque de las fuentes:</strong> Esta información recoge el discurso y la agenda difundidos por <em>El Mundo</em> y <em>ABC</em>, ambos con una línea editorial generalmente más afín al centroderecha. Las citas sobre un «lamentable sanchismo» o el «cambio que llega a España» corresponden literalmente a opiniones políticas de la presidenta madrileña, no a hechos consensuados entre todos los partidos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Mensaje de fin de año de Díaz Ayuso",
+          "url": "https://www.elmundo.es/madrid/2026/12/31/6b363eef21efa07e6c8b45b0.html"
+        },
+        {
+          "name": "ABC Madrid — Críticas de Ayuso al Gobierno saliente",
+          "url": "https://www.abc.es/espana/madrid/ayuso-despide-lamentable-sanchismo-chao-pescao-tras-20261231123752-nt.html"
+        },
+        {
+          "name": "ABC Madrid — Ayuso recibe 2027 en Ecuador",
+          "url": "https://www.abc.es/espana/madrid/ayuso-recibira-2027-ecuador-20261231190929-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987171254959.png",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Los autobuses interurbanos de Madrid siguen esperando su nuevo mapa y quedan para 2027",
+      "shortSummary": "Quienes cogen cada día los autobuses verdes para entrar o salir de la capital tendrán que esperar todavía más para ver cambios de rutas y frecuencias. El Consorcio Regional de Transportes pretendía lanzar en 2026 los pliegos para renovar todo el mapa interurbano, pero el trámite se retrasa a 2027 debido a la «complejidad» del proceso, según explican fuentes del propio organismo.",
+      "longTitle": "Otro año esperando la reforma de los autobuses verdes: por qué el nuevo mapa salta a 2027",
+      "longLead": "Decidir por dónde pasan y cada cuántos minutos salen cientos de líneas que conectan pueblos y barrios con Madrid no es sencillo. El Consorcio Regional de Transportes ha admitido que el plan se le va al menos a 2027.",
+      "longParagraphs": [
+        "El mapa de autobuses interurbanos de la Comunidad de Madrid —los conocidos autobuses verdes que enlazan municipios de la región con los intercambiadores de la capital— no estrenará su esperada actualización según el calendario previsto. El objetivo del Consorcio Regional de Transportes era sacar adelante los trámites clave durante 2026, pero el proyecto se ha quedado sin cumplir esa fecha y tendrá que abordarse ya en 2027.",
+        "<h4 class=\"article-subhead\">Qué son los «pliegos» y por qué bloquean todo</h4>Para renovar las rutas no basta con dibujar nuevas líneas en un plano. El organismo público tiene que publicar antes los llamados pliegos: los documentos legales y técnicos con las condiciones del concurso —qué recorridos cubrir, cuántos vehículos usar, qué horarios cumplir— a los que luego se presentan las empresas privadas de autobuses para conseguir el contrato.",
+        "<h4 class=\"article-subhead\">La explicación del retraso</h4>Fuentes del Consorcio han justificado el aplazamiento por la «complejidad» del proceso. Rediseñar una red que vertebra docenas de municipios en crecimiento obliga a cuadrar la demanda de los ayuntamientos, el tráfico de entrada a Madrid y el presupuesto disponible durante varios años, de modo que cualquier error técnico puede bloquear la contratación o generar recursos.",
+        "<h4 class=\"article-subhead\">Por qué importa a los usuarios</h4>Más allá de los precios del abono, el mapa interurbano es lo que decide si un vecino del área metropolitana tarda 25 minutos o una hora en llegar al trabajo o a clase. Mientras no se publiquen los nuevos pliegos en 2027, los recorridos actuales siguen vigentes sin la remodelación integral que muchos municipios esperan desde hace tiempo."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una concesión de autobuses y qué hace el Consorcio?",
+        "text": "El Consorcio Regional de Transportes es el organismo público que coordina Metro, EMT, Cercanías y autobuses interurbanos en Madrid. En el caso de los interurbanos, las rutas no las conducen directamente funcionarios, sino empresas privadas contratadas mediante una concesión administrativa: un permiso oficial por varios años con reglas y horarios fijados por la administración."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Retraso del mapa de autobuses interurbanos",
+          "url": "https://www.20minutos.es/madrid/actualizacion-mapa-autobuses-interurbanos-madrid-sigue-pendiente-tendra-que-abordarse-2027_7079236_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/30/6b352c9f49c658-87368616.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Los muros grises de la M-30 se visten de verde: ya lucen las plantas del futuro Parque Ventas",
+      "shortSummary": "El entorno de la M-30 junto a Ventas empieza a cambiar de cara con la instalación de plantas mediterráneas en los nuevos jardines verticales. La vegetación, equipada con riego automatizado, cubrirá rampas de acceso, estribos del puente y los espacios bajo los voladizos para integrarse en el paisaje del futuro Parque Ventas y suavizar el aspecto de hormigón de la autovía.",
+      "longTitle": "Más verde sobre el hormigón: los jardines verticales de la M-30 empiezan a asomar en Parque Ventas",
+      "longLead": "Donde antes solo había muros de cemento junto al tráfico constante, ya crecen las primeras plantas mediterráneas. Es un anticipo visual de cómo el futuro Parque Ventas pretende coser dos lados de la ciudad separados por la M-30.",
+      "longParagraphs": [
+        "Quien pase estos días por las obras del entorno de Ventas junto a la M-30 ya puede notar un cambio distinto al ruido de la maquinaria: los nuevos jardines verticales han empezado a lucir vegetación. No se trata de macetas sueltas, sino de paneles preparados para que las plantas crezcan en vertical sobre superficies que tradicionalmente quedaban grises y vacías.",
+        "<h4 class=\"article-subhead\">Dónde se han colocado exactamente</h4>La cobertura vegetal se está extendiendo sobre puntos muy concretos de la infraestructura vial: las rampas de acceso, los estribos del puente —los grandes apoyos laterales que sujetan el tablero de la carretera— y las zonas inferiores bajo los voladizos, es decir, las partes de la estructura que sobresalen hacia fuera.",
+        "<h4 class=\"article-subhead\">Plantas mediterráneas y riego automático</h4>Para evitar un mantenimiento disparado en mitad de una carretera con mucho calor en verano y frío en invierno, se han elegido especies mediterráneas, mejor adaptadas al clima seco de Madrid. Además, toda la superficie verde cuenta con un sistema de riego automatizado que regula el agua de forma controlada para que la vegetación sobreviva sin desperdiciar recursos.",
+        "<h4 class=\"article-subhead\">Por qué importa en el paisaje urbano</h4>Estas fachadas verdes formarán parte del conjunto visual del futuro Parque Ventas. Aunque no sustituyen por sí solas a un gran parque con árboles de sombra, sí ayudan a reducir el efecto de calor que irradia el hormigón, absorben parte del polvo en suspensión y hacen más amable el tránsito diario en una de las arterias más saturadas de la capital."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué las ciudades apuestan por jardines verticales junto a las autovías?",
+        "text": "En zonas muy estrechas donde no cabe plantar hileras de árboles, un jardín vertical permite sumar metros cuadrados de hojas usando las paredes ya existentes. Además de mejorar la estética, ayudan a suavizar el ruido, retienen partículas contaminantes y amortiguan el llamado efecto «isla de calor», que hace que el cemento acumule grados extra en verano."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Jardines verticales de la M-30 en Parque Ventas",
+          "url": "https://www.20minutos.es/madrid/los-nuevos-jardines-verticales-m-30-ya-lucen-plantas-mediterraneas-completaran-paisaje-futuro-parque-ventas_7079194_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/30/6b3512c754ad62-54819208.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "Rivas pregunta a 460 vecinos cómo están de ánimo para diseñar su plan de salud mental",
+      "shortSummary": "Rivas-Vaciamadrid quiere que la salud mental deje de tratarse solo cuando llega a la consulta del hospital. A partir de una encuesta a 460 ciudadanos y de las primeras conclusiones de un Comité de Bienestar Emocional creado en mayo con las tres administraciones, el municipio prepara un nuevo plan local de acción centrado en escuchar las necesidades reales de sus vecinos.",
+      "longTitle": "Antes de diseñar medidas, escuchar: Rivas mide su pulso emocional para lanzar un plan de salud mental",
+      "longLead": "Ansiedad, soledad o estrés diario no siempre encuentran respuesta solo en el centro de salud. Rivas-Vaciamadrid ha preguntado directamente a 460 vecinos cómo se sienten antes de redactar su nueva hoja de ruta.",
+      "longParagraphs": [
+        "En lugar de aprobar un documento de despacho, Rivas-Vaciamadrid ha optado por tomarse el pulso emocional directamente en la calle. El Ayuntamiento se apoya en una encuesta realizada a 460 vecinos para detectar qué preocupaciones pesan más en el día a día del municipio y dar forma a un nuevo plan municipal de acción para cuidar la salud mental.",
+        "<h4 class=\"article-subhead\">Un comité con las tres administraciones</h4>La iniciativa no parte de cero. A finales del pasado mes de mayo, la ciudad puso en marcha un Comité de Bienestar Emocional impulsado por el propio Ayuntamiento, en el que participan tanto personas expertas como representantes de las tres administraciones públicas: local, autonómica y estatal.",
+        "<h4 class=\"article-subhead\">Del diagnóstico al plan de acción</h4>Con las primeras conclusiones de ese comité y los datos recogidos entre los 460 encuestados, el consistorio dibuja ahora las líneas prioritarias del programa. El objetivo de este tipo de diagnósticos es adaptar los recursos preventivos —desde talleres y acompañamiento comunitario hasta orientación para jóvenes o mayores— a los problemas concretos que señala la población.",
+        "<h4 class=\"article-subhead\">Por qué es útil este enfoque local</h4>Aunque las terapias clínicas y las urgencias psiquiátricas dependen de la sanidad autonómica, la vida cotidiana ocurre en el barrio. Cuando un ayuntamiento detecta a tiempo la soledad no deseada o la sobrecarga emocional y se coordina con la Comunidad y el Estado, puede actuar antes de que los problemas se cronifiquen y saturen los hospitales."
+      ],
+      "beginnerBox": {
+        "title": "Si la sanidad es autonómica, ¿qué puede hacer un ayuntamiento por la salud mental?",
+        "text": "En España los hospitales y centros de salud dependen de cada comunidad autónoma, no de los ayuntamientos. Sin embargo, el gobierno local sí juega un papel clave en la prevención: puede organizar actividades para combatir la soledad, reforzar la orientación en colegios e institutos y detectar casos vulnerables para derivarlos cuanto antes al sistema sanitario."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Encuesta y plan de bienestar emocional en Rivas",
+          "url": "https://www.eldiario.es/madrid/somos/rivas/canal-rivas/rivas-toma-pulso-emocional-encuesta-460-vecinos-plan-cuidar-salud-mental_1_13758121.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/90b2b15d-56d4-45e5-bb75-59874db95ddd_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Madrid estrena 2027 con sol despejado, frío seco y hasta 0 °C de sensación térmica",
+      "shortSummary": "Viernes de cielo limpio y abrigo obligatorio en la capital: el año arranca despejado con 4 °C actuales, sensación térmica de 0 °C, mínima de 3 °C y máxima de 10 °C, sin lluvia (0 mm) ni alertas activas. El fin de semana traerá más nubes y algo de lluvia el domingo antes de recuperar el sol la próxima semana.",
+      "longTitle": "El tiempo en Madrid hoy: primer día del año luminoso pero helado antes de las lluvias del domingo",
+      "longLead": "El sol brilla en el cielo madrileño para estrenar 2027, aunque el termómetro recuerda que estamos en pleno enero: toca salir bien abrigada, sobre todo a primera hora y al anochecer.",
+      "longParagraphs": [
+        "Madrid arranca este viernes 1 de enero de 2027 con cielo despejado, 4 °C actuales y una sensación térmica de 0 °C, con viento suave de 7 km/h y sin lluvia prevista (0 mm). La mínima se sitúa en 3 °C y la máxima alcanzará unos discretos 10 °C, en una jornada tranquila y sin alertas activas de la AEMET (nivel verde).",
+        "De cara al resto del puente y la semana de Reyes, las nubes irán ganando terreno: el sábado suben ligeramente las temperaturas (11 °C / 6 °C, con un 23 % de probabilidad de lluvia), y el domingo 3 y el lunes 4 aumenta el riesgo de chubascos (52 % y 32 %, máximas de 12 °C). A partir del martes vuelven las nieblas matinales y los claros, con tiempo seco y hasta 16 °C de máxima el jueves 7."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "4°C",
+        "nowIcon": "☀️",
+        "nowCondition": "Despejado",
+        "feelsLike": "0°C",
+        "maxTemp": "10°C",
+        "minTemp": "3°C",
+        "rain": "0 mm",
+        "wind": "7 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Sáb 2",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "6°",
+            "rain": "23%"
+          },
+          {
+            "day": "Dom 3",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "8°",
+            "rain": "52%"
+          },
+          {
+            "day": "Lun 4",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "8°",
+            "rain": "32%"
+          },
+          {
+            "day": "Mar 5",
+            "icon": "🌫️",
+            "max": "14°",
+            "min": "3°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mié 6",
+            "icon": "🌤️",
+            "max": "14°",
+            "min": "2°",
+            "rain": "0%"
+          },
+          {
+            "day": "Jue 7",
+            "icon": "☀️",
+            "max": "16°",
+            "min": "1°",
+            "rain": "0%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Cruzar Galicia por la AP-9 se encarece: ir de Vigo a A Coruña costará 22,6 euros en 2027",
+      "shortSummary": "Con la llegada de 2027 entran en vigor las nuevas tarifas de la AP-9, la principal autopista gallega y actualmente la más cara de España. Completar el recorrido entre Vigo y A Coruña pasará a costar 22,6 euros. Para miles de conductores que trabajan o viajan entre las principales ciudades de la costa, el peaje vuelve a pesar en el presupuesto diario y reabre el debate sobre el modelo de autopistas de pago.",
+      "longTitle": "Nuevo golpe al bolsillo sobre el asfalto: el trayecto de Vigo a A Coruña por la AP-9 sube hasta los 22,6 euros en 2027",
+      "longLead": "Desde este 1 de enero, recorrer de punta a punta el eje atlántico gallego por carretera cuesta 22,6 euros solo en peajes. La AP-9 estrena sus tarifas de 2027 manteniendo un título incómodo: el de la autopista más cara de España.",
+      "longParagraphs": [
+        "El cambio de año trae una factura más abultada para quienes necesitan moverse por carretera en Galicia. Las cabinas de la AP-9 —la gran vía de alta capacidad que vertebra la fachada atlántica— actualizan este viernes sus tarifas oficiales y sitúan el recorrido entre Vigo y A Coruña en 22,6 euros.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La AP-9 es la espina dorsal del tráfico en la comunidad: enlaza de norte a sur ciudades clave como A Coruña, Santiago, Pontevedra y Vigo, donde vive buena parte de la población gallega y se concentra el grueso de su actividad económica. Funciona mediante una concesión administrativa —es decir, un contrato por el cual el Estado permite que una empresa privada la gestione y cobre peaje a cambio de haber financiado y mantener la vía—.",
+        "Al no existir una alternativa gratuita igual de rápida para cubrir grandes distancias en ese corredor, el precio del peaje afecta directamente tanto a particulares como a empresas de transporte, estudiantes y sanitarios. De ahí que cada revisión anual de tarifas genere una fuerte discusión entre quienes piden abaratar o rescatar la autopista y quienes señalan los contratos legales vigentes y los costes de mantenimiento.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Aunque los usuarios habituales pueden acogerse a distintos sistemas de descuento según la frecuencia de sus viajes y el método de pago, la tarifa base marca el punto de partida de todo el año. Para el resto de 2027, el encarecimiento del Vigo-A Coruña vuelve a poner bajo el foco cuánto cuesta desplazarse entre las principales urbes gallegas en comparación con otras comunidades."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una concesión administrativa en una autopista?",
+        "text": "Es un acuerdo a largo plazo entre el Estado y una empresa privada. En lugar de pagar toda la obra con impuestos de golpe, el Estado deja que la empresa construya y mantenga la carretera y recupere el dinero cobrando peajes durante décadas. Por eso quitar un peaje antes de que acabe el contrato suele ser complicado y muy caro para las arcas públicas."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El eje atlántico en el mapa:</strong> Vigo y A Coruña están separadas por unos 150 kilómetros por la AP-9. Para una persona que solo realiza el viaje de forma ocasional (ida y vuelta), el gasto solo en peajes en 2027 supera ya los 45 euros, sin contar el combustible.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — El Vigo-Coruña por la AP-9 costará 22,6 euros en 2027",
+          "url": "https://www.atlantico.net/vigo/vigo-coruna-ap-9_1_20261231-4547499.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/0a7b3c43-db2d-4d13-9b4d-1dcaf47a0353_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "Sanción a dos profesoras en Galicia por el vídeo de «Bella Ciao»: choque entre la Xunta y el BNG",
+      "shortSummary": "La Xunta de Galicia ha suspendido temporalmente de funciones a dos docentes del instituto donde un coro de alumnos cantó «Bella Ciao», alegando un presunto incumplimiento de la neutralidad ideológica tras difundirse el vídeo en las redes del centro. El BNG ha pedido retirar las sanciones y califica la actuación de «caza de brujas», abriendo un intenso debate sobre dónde termina la libertad educativa y empieza el sesgo político en las aulas.",
+      "longTitle": "Pulso en la enseñanza gallega por «Bella Ciao»: la Xunta suspende a dos profesoras y la oposición exige retirar el castigo",
+      "longLead": "Una actuación escolar grabada y subida a las redes sociales de un instituto ha acabado convirtiéndose en una tormenta política y educativa en Galicia. Dos docentes han sido sancionadas temporalmente por presunta falta de neutralidad ideológica.",
+      "longParagraphs": [
+        "La decisión, adelantada por La Voz de Galicia y propuesta por los servicios de inspección educativa de la Xunta, afecta a dos profesionales del mismo centro: la profesora de música que dirigió el coro de alumnos y la docente encargada de publicar el vídeo en los perfiles oficiales del instituto. Ambas se enfrentan a una suspensión temporal de funciones —es decir, un apartado provisional de su puesto de trabajo—.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La polémica nació cuando el coro escolar interpretó «Bella Ciao», una canción popular italiana asociada históricamente a la resistencia antifascista durante la Segunda Guerra Mundial y que en los últimos años también se ha vuelto muy conocida entre los jóvenes por series de televisión y conciertos. Al difundirse la grabación en las redes del propio instituto, inspección educativa abrió diligencias al entender que el centro podría haber vulnerado la obligación de mantener neutralidad ideológica.",
+        "Las reacciones no han tardado en chocar. Desde la Administración gallega se amparan en la normativa que impide que los colegios e institutos públicos tomen partido en asuntos políticos o ideológicos. En el lado contrario, el Bloque Nacionalista Galego (BNG) ha exigido la retirada inmediata de las sanciones y ha acusado al Gobierno autonómico de emprender una «caza de brujas contra el profesorado». Parte del claustro del instituto también ha expresado públicamente su rechazo a la medida.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El caso va más allá de una sola canción: toca una frontera delicada en cualquier sistema educativo público. ¿Dónde está la línea entre enseñar cultura, historia o música y hacer posicionamiento político? En las próximas semanas se verá si la protesta sindical y política frena la sanción o si el asunto acaba abriendo un recurso administrativo o judicial."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué significa «neutralidad ideológica» en un instituto público?",
+        "text": "Es la norma legal que obliga a los centros sostenidos con dinero público a no imponer ni favorecer una postura política concreta ante el alumnado, respetando la pluralidad de las familias. Sin embargo, en la práctica suele generar disputas sobre qué temas o canciones forman parte de la cultura y la educación en valores y cuáles cruzan la línea hacia la política."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es «Bella Ciao»:</strong> Es un canto tradicional de origen italiano popularizado por los partisanos que lucharon contra el fascismo y la ocupación nazi en Italia durante la Segunda Guerra Mundial. Aunque conserva un fuerte simbolismo político para muchas personas, hoy también es habitual escucharla en eventos deportivos, festivales y productos de cultura pop.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Galicia — La Xunta sanciona a dos profesoras tras cantarse «Bella Ciao»",
+          "url": "https://www.eldiario.es/galicia/xunta-galicia-sanciona-profesoras-instituto-alumnos-cantaron-bella-ciao_1_13768199.html"
+        },
+        {
+          "name": "La Voz de Galicia — El BNG pide retirar las sanciones por neutralidad ideológica",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/31/bng-pide-retiren-sanciones-docentes-incumplir-neutralidad-ideologica/00031798719798539834891.htm"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/5046e331-0d97-4b0d-9ce6-ead8e16b8882_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "El Sergas gastará 53 millones más en recetas en 2027 para financiar casi los mismos medicamentos",
+      "shortSummary": "La sanidad pública gallega ha reservado 982,4 millones de euros en sus presupuestos de 2027 para pagar recetas médicas, un 5,7 % más que en 2026. Pese a ese salto de casi 53 millones, el número de recetas apenas crecerá un 0,1 %. Detrás del encarecimiento están la reforma del copago y el mayor consumo de fármacos destinados a pacientes crónicos.",
+      "longTitle": "Más factura para casi las mismas cajas: el gasto en recetas de la sanidad gallega sube en 53 millones este año",
+      "longLead": "Las recetas médicas en Galicia no van a multiplicarse en 2027, pero pagarlas saldrá mucho más caro. El Servicio Gallego de Salud (Sergas) amplía su presupuesto farmacéutico hasta los 982,4 millones de euros.",
+      "longParagraphs": [
+        "En las cuentas autonómicas para el año que acaba de empezar llama la atención un dato: el gasto público en recetas emitidas en Galicia aumenta un 5,7 % respecto a 2026 —casi 53 millones de euros adicionales—, mientras que las propias previsiones de la Xunta calculan que la cantidad de recetas apenas subirá un 0,1 %.",
+        "<h4 class=\"article-subhead\">Por qué sube el precio si no crecen las recetas</h4>",
+        "No se trata de que los gallegos vayan a recibir un aluvión de nuevos papeles en la consulta, sino de cuánto cuesta cada tratamiento y de qué parte asume la Administración. Según los datos del presupuesto, dos factores explican el salto: los cambios en el copago farmacéutico —la fracción del precio del medicamento que paga el paciente frente a la que financia la sanidad pública— y el aumento del uso de fármacos para enfermedades crónicas.",
+        "En una comunidad con una población cada vez más envejecida, los tratamientos crónicos son los que mantienen bajo control dolencias de larga duración, como problemas cardiovasculares, diabetes o patologías respiratorias. Con frecuencia, los medicamentos más modernos y eficaces para estas enfermedades tienen precios más altos por receta que los fármacos tradicionales.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Cerca de mil millones de euros anuales en recetas suponen una porción enorme del presupuesto sanitario gallego. Si el coste medio por medicamento sigue creciendo al margen del número de recetas, los próximos gobiernos tendrán que vigilar el equilibrio entre garantizar el acceso a los fármacos más avanzados y mantener a salvo los fondos destinados a hospitales, médicos y listas de espera."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el copago farmacéutico?",
+        "text": "Cuando vas a la farmacia con una receta de la seguridad social, normalmente no pagas el precio total del medicamento, sino solo un porcentaje según tus ingresos o si eres pensionista; el resto lo abona la sanidad pública. Si cambia esa norma y el Estado asume un porcentaje mayor, la factura para el ciudadano baja, pero el gasto total en los presupuestos sanitarios sube."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>En cifras rápidas:</strong> La partida total de recetas del Servicio Gallego de Salud (Sergas) alcanza en 2027 los 982,4 millones de euros. La diferencia respecto a 2026 ronda los 53 millones extra para un volumen prácticamente idéntico de prescripciones.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — El gasto en recetas del Sergas sube en 53 millones en 2027",
+          "url": "https://www.elcorreogallego.es/galicia/2026/12/31/reforma-copago-aumento-consumo-farmacos-137966026.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/7e18f7b9-c912-47e1-93c0-479d9f53a9c6_16-9-aspect-ratio_default_0_x1000y443.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego",
+      "chartId": "chartRecetasSergas"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Nuevas reglas en Galicia desde hoy: qué cambia en las oposiciones, los taxis, el biogás y las grandes tiendas",
+      "shortSummary": "Con la entrada en vigor del calendario legal de 2027, Galicia estrena este 1 de enero cambios normativos en ámbitos muy cotidianos y económicos. Entre los ajustes destacan el control sobre los móviles en las oposiciones, las normas para compatibilizar el trabajo en el taxi con otro empleo y las condiciones para abrir grandes superficies o impulsar proyectos de biogás y ganadería.",
+      "longTitle": "Año nuevo, reglas nuevas en Galicia: del móvil en las oposiciones a los taxis y las grandes superficies",
+      "longLead": "El cambio de año no solo trae propósitos y tarifas actualizadas: este 1 de enero entran en vigor en Galicia varias modificaciones legales que afectan a opositores, taxistas, comerciantes y al sector rural.",
+      "longParagraphs": [
+        "Cada inicio de año es el momento habitual en el que se activan las leyes y decretos aprobados en los meses previos. En el caso de Galicia, el paquete que arranca hoy toca áreas muy diversas: desde cómo se vigila un examen para ser funcionario hasta cómo se regula el trabajo diario en el sector del taxi o la apertura de grandes centros comerciales.",
+        "<h4 class=\"article-subhead\">Oposiciones y trabajo: dos cambios muy cotidianos</h4>",
+        "Para quienes se preparan unas oposiciones —los exámenes competitivos para acceder a un empleo público—, la norma endurece la vigilancia sobre el uso de tecnología y sitúa en el punto de mira tener un teléfono móvil no autorizado al alcance durante la prueba. En paralelo, el sector del taxi cuenta desde hoy con nuevas condiciones para compatibilizar la actividad al volante con otro empleo distinto, un asunto clave en zonas rurales o de menor demanda donde mantener un solo ingreso resulta difícil.",
+        "<h4 class=\"article-subhead\">Comercio, biogás y campo</h4>",
+        "En el plano económico y territorial, el 1 de enero también activa nuevas reglas para la puesta en marcha de grandes superficies comerciales, además de ajustes regulatorios para las instalaciones de biogás —plantas que aprovechan residuos orgánicos y ganaderos para producir energía— y para la propia actividad ganadera.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Son normas técnicas que a veces pasan desapercibidas en los grandes titulares, pero que condicionan la vida real de miles de personas. Si vas a presentarte a un examen público en 2027, trabajas en el transporte o tienes un negocio comercial o agrícola en la comunidad, conviene revisar la letra pequeña oficial antes de dar nada por sentado."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una planta de biogás y por qué se regula?",
+        "text": "Es una instalación que recoge restos orgánicos (como purines de granjas o desechos alimentarios) y los procesa en depósitos cerrados para obtener gas utilizable como energía y abono agrícola. Se regula estrictamente porque, aunque ayuda a reciclar residuos, los vecinos y el sector rural suelen exigir controles claros sobre dónde se ubican y cómo evitan olores o impactos ambientales."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — Galicia en 2027: nuevas normas para oposiciones, taxis y biogás",
+          "url": "https://www.elcorreogallego.es/galicia/2026/12/31/galicia-2027-nuevas-normas-oposiciones-137966004.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/1f2514e0-9161-456e-a834-af0cf37ba4e4_16-9-aspect-ratio_default_0_x1000y444.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Galicia mira a 2041: menos vecinos, más hogares de una sola persona y edad media por encima de 50 años",
+      "shortSummary": "Las proyecciones demográficas dibujan un cambio profundo para Galicia en los próximos quince años. Aunque la población tocará techo hacia 2032 superando los 2,74 millones de residentes, en 2041 habrá menos habitantes, una edad media superior a los 50 años y un fuerte aumento de las personas que viven solas. El reto obliga a repensar vivienda, sanidad y cuidados.",
+      "longTitle": "La Galicia que viene en 2041: menos población, más soledad en casa y una edad media que superará los 50 años",
+      "longLead": "El padrón gallego vivirá primero una ligera subida y después un nuevo descenso. De aquí a 2041, la comunidad se encamina hacia una sociedad con más gente mayor y muchos más hogares formados por una sola persona.",
+      "longParagraphs": [
+        "Mirar quince años hacia adelante permite anticipar problemas que no se resuelven de un día para otro. Según las proyecciones demográficas recogidas para Galicia, el máximo de residentes del próximo decenio y medio llegará en 2032, cuando la comunidad superará los 2,74 millones de habitantes.",
+        "<h4 class=\"article-subhead\">Un pico temporal antes de otro cambio de ciclo</h4>",
+        "Ese repunte hacia 2032 no impedirá que, al llegar a 2041, la tendencia de fondo se imponga: la comunidad tendrá menos población total, una media de edad situada por encima de los 50 años y un crecimiento notable de las personas que viven solas en sus domicilios.",
+        "Que crezcan los hogares unipersonales —casas donde solo reside una persona— responde a varios factores que ya se ven en las calles de ciudades y pueblos gallegos: mayor esperanza de vida, viudedad, cambios en la forma de formar pareja y menos nacimientos. No significa necesariamente aislamiento, pero sí transforma la demanda diaria de vivienda, comercio de proximidad y asistencia.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Con una edad media superior a los 50 años, las necesidades públicas cambian por completo. No bastará con planificar carreteras o colegios: hará falta más atención domiciliaria, vivienda adaptada y más pequeña, mejor transporte en el rural y políticas que atraigan y retengan población joven para equilibrar el relevo generacional."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una proyección demográfica?",
+        "text": "Es una estimación que hacen los expertos en estadística cruzando datos actuales —cuántos bebés nacen, cuántos años vivimos y cuánta gente llega o se marcha— para imaginar cómo será la población en el futuro. No es una profecía infalible, pero sirve como aviso temprano para planificar hospitales, pensiones y viviendas con años de margen."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Galicia en 2041: menos población, más soledad y más de 50 años de media",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/31/galicia-2041-poblacion-personas-viviendo-soledad-media-edad-encima-50-anos/00031798726232374816899.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/FnXkviau36GyhHmxYi4sVa-iUpQ=/768x/2026/12/31/00121798731002375942131/Foto/B_20260317_190646000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "De Boiro a 48 países: el grupo JJ Chicolino crece y lidera la primera depuradora de mejillón de Bélgica",
+      "shortSummary": "La empresa gallega JJ Chicolino, con raíces en Boiro, cierra el año expandiendo su capacidad industrial hasta 48 países y entrando en nuevos mercados como Argentina, Egipto y Arabia Saudí. Además de liderar la construcción de la primera depuradora de mejillón de Bélgica, participa en un proyecto científico para mejorar la supervivencia de las crías de bivalvos como el mejillón y la almeja.",
+      "longTitle": "Industria de Boiro con pasaporte global: JJ Chicolino llega a 48 países y encabeza la primera depuradora de mejillón de Bélgica",
+      "longLead": "Desde la comarca de O Barbanza hasta Oriente Medio o América del Sur. El grupo industrial JJ Chicolino refuerza su presencia internacional y apuesta también por la investigación ligada al mar.",
+      "longParagraphs": [
+        "La compañía con sede en Boiro despidió el año reuniendo a su plantilla para repasar sus avances y fijar el rumbo de 2027. Su director general, Jorge Fajardo, destacó que el grupo ha aumentado su capacidad industrial y ya opera en 48 países tras abrir nuevos mercados en destinos tan distintos como Argentina, Egipto y Arabia Saudí.",
+        "<h4 class=\"article-subhead\">Tecnología gallega para el mar europeo</h4>",
+        "Uno de los hitos más llamativos de esta expansión está en el norte de Europa: JJ Chicolino lidera la primera depuradora de mejillón de Bélgica. Una depuradora es una planta especializada donde el marisco recién extraído permanece en agua filtrada y controlada para limpiar posibles impurezas antes de llegar al plato del consumidor.",
+        "Junto a su crecimiento en fábricas e infraestructuras, la empresa participa también en una investigación pensada para mejorar la supervivencia de la semilla de bivalvos —es decir, las crías diminutas de moluscos de dos conchas, como el mejillón, la almeja o el berberecho—. Proteger esas primeras etapas de vida resulta esencial para el futuro de un sector marisquero y acuícola cada vez más expuesto a los cambios de temperatura y salinidad del mar.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El salto exterior del grupo muestra cómo el tejido empresarial de una localidad mediana como Boiro puede exportar ingeniería y conocimiento nacido de la tradición marítima de la ría de Arousa. Diversificar clientes en casi medio centenar de países ayuda además a proteger el empleo local frente a posibles altibajos en un solo mercado."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué es tan importante la «semilla de bivalvos» en Galicia?",
+        "text": "Los bivalvos son los moluscos con dos conchas (mejillón, almeja, berberecho u ostra). Su «semilla» son las crías muy pequeñas con las que se repueblan los bancos marisqueros o se llenan las cuerdas de las bateas. Si sobreviven menos crías por el calor del agua o las riadas, cae la producción años después y sube el precio del marisco."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jorge Fajardo",
+          "role": "Director general del grupo JJ Chicolino",
+          "desc": "Directivo de la empresa boirense que hizo balance del año ante la plantilla, detallando la entrada en Argentina, Egipto y Arabia Saudí, el proyecto en Bélgica y la apuesta investigadora en bivalvos.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — De Boiro a 48 países: el grupo JJ Chicolino incrementa su capacidad industrial",
+          "url": "https://www.lavozdegalicia.es/noticia/somosmar/2027/01/02/grupo-jj-chicolino-amplia-48-paises-mercados-avanza-investigacion/0003_202701B2C5991.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/CQjfqhsdBZrtW7H3Exs_MABqiQ4=/768x/2026/12/31/00121798726143362547392/Foto/b_20261231_145313007.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-7",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "Boiro desbloquea sus cuentas: aprueba un presupuesto de 20,48 millones con el sí del PSOE y la abstención del BNG",
+      "shortSummary": "El pleno del ayuntamiento de Boiro ha sacado adelante sus nuevos presupuestos municipales, que ascienden a 20,48 millones de euros. Las cuentas prosperaron gracias al voto favorable del PSOE y a la abstención del BNG, un gesto clave para permitir que el municipio arranque el año con planificación económica aprobada y margen para ejecutar inversiones y servicios.",
+      "longTitle": "Luz verde a las cuentas en Boiro: el pleno aprueba 20,48 millones gracias al PSOE y la abstención del BNG",
+      "longLead": "El ayuntamiento de Boiro entra en 2027 con los deberes económicos hechos. El pleno municipal ha dado el visto bueno a un presupuesto de 20,48 millones de euros que marcará el reparto de gastos y servicios durante todo el año.",
+      "longParagraphs": [
+        "La votación clave en el pleno —la asamblea donde se reúnen todos los concejales elegidos en las urnas para decidir los grandes asuntos del municipio— permitió desbloquear las cuentas sin depender únicamente del voto de quienes gobiernan. La aprobación salió adelante con el apoyo explícito del PSOE y la abstención del BNG.",
+        "<h4 class=\"article-subhead\">Qué significa una abstención en un pleno municipal</h4>",
+        "En política local, cuando un partido no vota ni a favor ni en contra sino que se abstiene, está enviando un mensaje medido: no respalda al cien por cien el proyecto del Gobierno municipal, pero tampoco bloquea su entrada en vigor. En plenos ajustados, ese paso a un lado suele ser determinante para evitar que el municipio arranque el año con las cuentas del ejercicio anterior prorrogadas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Contar con un presupuesto actualizado de 20,48 millones aporta estabilidad a la gestión diaria de Boiro: desde el pago regular de suministros y plantillas hasta el mantenimiento de calles, servicios sociales, cultura o ayudas locales. Ahora comienza la fase más visible para los vecinos, la de comprobar cómo y con qué ritmo se ejecuta ese dinero a lo largo de 2027."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un presupuesto municipal y qué pasa si no se aprueba?",
+        "text": "Es la lista de ingresos previstos (impuestos locales, ayudas de la Xunta o del Estado) y de gastos decididos por un ayuntamiento para todo un año. Si el pleno no consigue aprobar uno nuevo, el ayuntamiento tiene que seguir funcionando con el presupuesto del año anterior repetido —prorrogado—, lo que frena inversiones nuevas y dificulta adaptarse a imprevistos."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — El pleno de Boiro aprueba presupuestos de 20,48 millones",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMnQwdGVTNU1KOHo4Z1lyN3ZJbFVvZlhSVlpkOHVjYjlQYWVqZE1lNzctUVhtRmZWOWl0TXhZOC0tVTRJTnJzOGdFbWd3dXR5dUlOSmp6SU9JaUNxVy1vb1N5RXc3WnlpLXVza0JXdEloXzZ1Sk5OMkUxWjk2Z1J3ek5GVUE3OTV4M3ZvRVFWT1ZvRnZSNVFQUl9LTi03M1RoV2dxVFFQTWJlSjlUdkZvWjRicVZRYVVnQ0x6M1Z3RkVHZUE4bU5kNXQwUzNWSjB3c2tERG02WUlfT1dwYzM2X2lrcVZYaURaUXMzTzFNWHUxRV9FVWV0ejBn0gGWAkFVX3lxTE5lSGUwUktkSmpqTWZaY0l3UGd2WmJYWWpTekRZalpsQXlDWEVUaHE2WWVadVlXelljR2RtMlk0d29qTURkc2dFN2d3Q2Nud3lUV0tRZjE3MkxtRmliczhBRzk0ZUd1OTh4TzBONXpJQ182djVFSkVNdE5YME9YOFRtNFNsbE8tSkI3cHZvcXJLY3JnS0ZsZGRCeW82aWlTemdfTC1ER2gxR0taRW9hNzZJNU16RzJlMTJHVWhOajlBenFNNlBiZm9lelNlX1A5dkExdjNOV1hCNnVFa3l0bzI0NzNneFZLejAwREl4RE85bG1zMzVtNy01eFQzTmpOdjg2MjRKOVZHbzJVcG1jaUw4bFZsZ3J3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Arranca la partida por La Moncloa: quién se sienta con Feijóo antes de su investidura y quién le da plantón",
+      "shortSummary": "El líder del PP abrirá el 7 de enero su ronda de reuniones en el Congreso para intentar ser investido presidente los días 12 y 13, pero deja fuera a EH Bildu. El PSOE sí acudirá, mientras ERC, Junts, BNG y Compromís rechazan la cita. En paralelo, el PP negocia en silencio con Vox para amarrar los votos.",
+      "longTitle": "Sillas vacías y negociación discreta con Vox: así arranca la semana decisiva antes del debate de investidura de Feijóo",
+      "longLead": "Cinco días antes de someterse al examen del Congreso, Alberto Núñez Feijóo ha convocado a casi todos los partidos para pedirles apoyo o escuchar sus propuestas. La respuesta ya divide al Parlamento entre quienes aceptan sentarse a hablar y quienes le devuelven la carta.",
+      "longParagraphs": [
+        "El calendario político deja de caminar despacio justo después de Reyes. El próximo 7 de enero, Alberto Núñez Feijóo —candidato propuesto por el rey Felipe VI para formar Gobierno— iniciará una ronda de contactos con los grupos parlamentarios antes del pleno de investidura, la votación en la que el Congreso decide si le nombra presidente y que está fijada para los días 12 y 13 de enero.",
+        "<h4 class=\"article-subhead\">De qué va esto (desde el principio)</h4>",
+        "Tras las elecciones generales del 29 de noviembre, el actual Ejecutivo de Pedro Sánchez sigue «en funciones» (gestionando el día a día sin poder aprobar grandes leyes nuevas) hasta que haya un presidente elegido por el Congreso. Como líder del Partido Popular, Feijóo recibió el encargo del jefe del Estado para intentar reunir los apoyos necesarios. Para salir elegido sin esperar ni un día más, necesitaría mayoría absoluta en la primera votación —176 votos de los 350 diputados— o, si no los alcanza, más votos a favor que en contra en una segunda votación que se celebra 48 horas después.",
+        "El primer choque ha llegado antes incluso de abrir la agenda. Feijóo ha enviado una carta a todas las fuerzas parlamentarias excepto a EH Bildu, a quien excluye «por no condenar los años de sufrimiento por el terrorismo», según el texto recogido por los medios. La coalición abertzale respondió con ironía al veto, mientras que el anuncio ha provocado un efecto dominó entre sus socios habituales y los partidos nacionalistas.",
+        "<h4 class=\"article-subhead\">Quién entra por la puerta y quién se queda fuera</h4>",
+        "El PSOE sí acudirá a la reunión, según confirman distintas fuentes políticas, y la coalición Frente Amplio decidirá en su próxima mesa de partidos si acepta la invitación. En el lado contrario, ERC, Junts, BNG y Compromís han anunciado que no acudirán. Gabriel Rufián, portavoz de ERC en el Congreso, justificó el plantón por la exclusión de Bildu: «Mal empiezan; no podemos legitimar con nuestra presencia una ronda de contactos que veta a una formación». El BNG tachó los encuentros de «escenificación propagandística» y Junts adelantó que no se reunirá, aunque hará llegar al líder popular su posición sobre Cataluña por otra vía.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Más allá de las fotos oficiales en el Congreso, el desenlace real se juega en discreción. Según publica elDiario.es, Feijóo ha aprovechado las fiestas para acelerar en paralelo su negociación con Vox con la idea de cerrar un Gobierno de coalición —un Ejecutivo compartido con ministros de ambos partidos—, aunque Santiago Abascal se resiste por miedo al desgaste político y el PP trata también de sumar a algún socio más junto a sus aliados de UPN. Lo que ocurra entre el 7 y el 13 de enero marcará si España estrena Gobierno de inmediato y con qué grado de estabilidad."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una investidura y cómo se cuentan los votos?",
+        "text": "En España los ciudadanos no votan directamente al presidente del Gobierno, sino a los 350 diputados del Congreso. Después, el rey propone a un candidato tras hablar con los partidos. En la primera votación de investidura hace falta mayoría absoluta (al menos 176 «síes»); si nadie llega, a las 48 horas se repite el voto y entonces basta mayoría simple, es decir, más votos a favor que en contra."
+      },
+      "whoIsWho": [
+        {
+          "name": "Gabriel Rufián",
+          "role": "Portavoz de ERC en el Congreso",
+          "desc": "Ha anunciado que su partido no acudirá a la ronda de contactos convocada por Feijóo en protesta por el veto a EH Bildu.",
+          "wiki": "https://es.wikipedia.org/wiki/Gabriel_Rufi%C3%A1n"
+        }
+      ],
+      "moreContext": "<p><strong>Por qué importan estas rondas:</strong> aunque suelen saberse de antemano los votos de la mayoría de los partidos, las reuniones previas a la investidura sirven para fijar las líneas rojas de cada formación y dejar constancia pública de qué ofrece el candidato y qué reclama cada grupo parlamentario.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Feijóo excluye a Bildu de la ronda",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html"
+        },
+        {
+          "name": "El Mundo — ERC, Compromís y BNG rechazan acudir",
+          "url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html"
+        },
+        {
+          "name": "La Vanguardia — Calendario de contactos e investidura",
+          "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
+        },
+        {
+          "name": "El Periódico — Junts no se reunirá con Feijóo",
+          "url": "https://www.elperiodico.com/es/politica/20261231/junts-reunira-feijoo-le-trasladara-137965189?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "El Periódico — Frente Amplio decidirá si acude",
+          "url": "https://www.elperiodico.com/es/politica/20261231/frente-amplio-decidira-proxima-mesa-partidos-acude-ronda-contactos-feijoo-137961896?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "El Periódico — Rufián critica el veto a Bildu",
+          "url": "https://www.elperiodico.com/es/politica/20261231/rufian-rechaza-acudir-ronda-contactos-veto-bildu-137956996?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "El Confidencial — Fechas del debate de investidura",
+          "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/"
+        },
+        {
+          "name": "elDiario.es — El PSOE sí acude a la cita",
+          "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
+        },
+        {
+          "name": "elDiario.es — Negociación discreta con Vox",
+          "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987064582997.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-maquina",
+      "shortTitle": "Un ciberataque paraliza la DGT y deja en pausa matriculaciones, ITV, multas y controles de tráfico",
+      "shortSummary": "Once días después del ataque informático detectado el 21 de diciembre, buena parte del sector del tráfico sigue en punto muerto. La caída de los sistemas de la Dirección General de Tráfico (DGT) ha obligado a aplazar trámites cotidianos como dar de alta vehículos nuevos, registrar inspecciones técnicas y abonar sanciones.",
+      "longTitle": "El día en que el tráfico se quedó sin ordenadores: así está frenando España el ciberataque a la DGT",
+      "longLead": "Comprar un coche y estrenarlo, pasar la revisión o pagar una multa a tiempo se ha vuelto de repente mucho más complicado. El ataque digital detectado el 21 de diciembre en la Dirección General de Tráfico mantiene frenada la maquinaria administrativa de todo el sector.",
+      "longParagraphs": [
+        "Cuando un sistema informático público cae durante más de una semana, el golpe no se queda dentro de un servidor: salta directamente a los concesionarios, a los talleres y a la carretera. Eso es lo que está ocurriendo en España desde que se detectó un ciberataque —una intrusión maliciosa en sus redes y programas— en la Dirección General de Tráfico (DGT) el pasado 21 de diciembre.",
+        "<h4 class=\"article-subhead\">Qué trámites se han quedado congelados</h4>",
+        "Según publica El País, el sector del tráfico ha entrado en «punto muerto» debido a la paralización de los servicios digitales del organismo. En la práctica, el incidente ha obligado a posponer matriculaciones de vehículos, el registro de los resultados de la ITV (la Inspección Técnica de Vehículos obligatoria para comprobar que un coche es seguro), el pago de multas y la gestión habitual de controles en calles y carreteras.",
+        "<h4 class=\"article-subhead\">Por qué un solo fallo atasca a todo un sector</h4>",
+        "Hoy en día casi ninguna operación vinculada al automóvil funciona en papel. Para que un coche nuevo pueda circular, el concesionario y la gestoría deben comunicar los datos en línea a la base central de la DGT; del mismo modo, los agentes y las estaciones de inspección necesitan consultar ese registro para verificar seguros, bajas, permisos o sanciones. Cuando la red se desconecta o queda inutilizada para contener el incidente y limpiar los equipos, toda la cadena se detiene de golpe.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Aunque los ciudadanos esperan a que se reanude la normalidad tras las fiestas, cada día de retraso acumula una cola enorme de expedientes pendientes para concesionarios, gestorías, ayuntamientos y conductores. La prioridad inmediata pasa por restablecer con seguridad las plataformas afectadas para que el pago de sanciones, las citas de ITV y las matriculaciones atrasadas puedan ponerse al día sin generar más perjuicios ni recargos indebidos."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué pasa cuando un organismo público sufre un ciberataque?",
+        "text": "Un ciberataque no siempre significa que los datos personales se publiquen en internet; a menudo el primer paso de las autoridades es «desenchufar» temporalmente sus sistemas para impedir que el problema se extienda. Es como cerrar las puertas de un banco tras detectar una cerradura forzada: protege lo que hay dentro, pero frena todas las gestiones de los usuarios hasta comprobar que es seguro volver a abrir."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Ciberataque a la DGT frena el tráfico",
+          "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/H6N5JBQ2R5AXRHHXDIS26BZELU.jpg?auth=0e998573dfe732b3eb20c4d8f4b0b9ab38884b9fcf7d82be818882da091d32db",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Supremo absuelve a un capitán denunciado por acoso por cinco mujeres soldado: ve su conducta «inapropiada», pero no delito",
+      "shortSummary": "El Tribunal Supremo ha anulado la condena de ocho meses de cárcel impuesta a un capitán del Ejército tras las denuncias de cinco militares. La sentencia concluye que su comportamiento fue incorrecto, aunque no alcanza la gravedad penal necesaria para castigarlo con prisión.",
+      "longTitle": "«Inapropiado», pero sin cárcel: por qué el Supremo anula la condena al capitán denunciado por cinco mujeres soldado",
+      "longLead": "Cinco mujeres militares lo denunciaron por acoso y un tribunal lo condenó inicialmente a ocho meses de prisión. Ahora, el Tribunal Supremo da la vuelta al fallo y lo absuelve al entender que su conducta no cruzó la frontera legal del delito.",
+      "longParagraphs": [
+        "La resolución del Tribunal Supremo —el órgano judicial más alto de España en la mayoría de los asuntos— reabre un debate habitual en los juzgados: dónde termina una actitud reprochable o impropia de un mando y dónde empieza exactamente un delito castigado con cárcel.",
+        "<h4 class=\"article-subhead\">De qué va esto (desde el principio)</h4>",
+        "El caso arranca con las denuncias por acoso presentadas por cinco mujeres soldado contra un capitán. Tras analizar los hechos en una instancia anterior, el oficial había sido condenado a ocho meses de prisión. Su defensa recurrió ante el Tribunal Supremo, que es la última puerta judicial ordinaria para revisar si una sentencia aplicó correctamente la ley.",
+        "<h4 class=\"article-subhead\">Qué ha decidido exactamente el alto tribunal</h4>",
+        "En su fallo, el Supremo anula la condena a prisión y absuelve penalmente al capitán —es decir, le declara no culpable de delito—. La clave del razonamiento jurídico está en la distinción entre lo moral o disciplinario y lo penal: los magistrados sostienen que la conducta del oficial fue «inapropiada», pero consideran que no reúne los requisitos exigidos por el Código Penal para considerarla delictiva.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "En Derecho penal rige un principio muy estricto: solo puede enviarse a alguien a prisión o condenarlo como delincuente cuando los hechos encajan con precisión milimétrica en el texto de una ley penal. Esto explica por qué a veces una persona puede recibir una absolución en los tribunales penales aunque su actuación sea calificada de incorrecta por los propios jueces, dejando el caso fuera del ámbito de la cárcel."
+      ],
+      "beginnerBox": {
+        "title": "Conducta inapropiada frente a delito: ¿por qué no son lo mismo?",
+        "text": "Imagina un insulto o un trato desconsiderado en el trabajo: casi todo el mundo coincide en que está mal y puede merecer una sanción disciplinaria de la empresa o de un mando. Sin embargo, el Derecho penal —el que impone penas de cárcel— actúa solo como último recurso para las conductas más graves que encajan exactamente en la definición escrita de un delito. Cuando un juez dice que algo fue «inapropiado pero no delictivo», señala esa frontera."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es una sentencia absolutoria:</strong> cuando un tribunal superior anula una condena previa y absuelve al acusado, la condena de ocho meses de prisión queda sin efecto legal y el procesado recupera su condición de inocente frente a ese delito.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — El Supremo absuelve al capitán",
+          "url": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/MYLZKLFSZVOV7EJHHB6REAP5NA.jpg?auth=ff95ec13c8aaa10af48bfa6ba486b3dbb22a6a0b0f11d883b2deda0018840fd9",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Supremo respalda a Félix Bolaños tras llamar «denuncia falsa» a la acusación sobre supuestas cuentas en República Dominicana",
+      "shortSummary": "La Sala de lo Civil del Tribunal Supremo desestima la demanda presentada por un abogado contra el ministro en funciones por sus palabras en el Senado. La acusación judicial impulsada por el PP se apoyaba en documentos sin comprobar y en declaraciones de Víctor de Aldama.",
+      "longTitle": "El Supremo archiva la demanda contra Bolaños por calificar de «denuncia falsa» la acusación sobre cuentas en el Caribe",
+      "longLead": "Un abogado demandó al ministro en funciones Félix Bolaños por unas palabras pronunciadas en el Senado sobre unas supuestas cuentas de miembros del Gobierno en República Dominicana. El Tribunal Supremo ha rechazado la demanda y avala el margen de respuesta del ministro.",
+      "longParagraphs": [
+        "No todas las peleas políticas acaban bien cuando aterrizan en los juzgados. La Sala de lo Civil del Tribunal Supremo ha tumbado la demanda presentada por un abogado contra Félix Bolaños —ministro de la Presidencia y Justicia en funciones— por haber tildado de «denuncia falsa» una acusación difundida y llevada a los tribunales sobre presuntas cuentas en el extranjero.",
+        "<h4 class=\"article-subhead\">De qué va esto (desde el principio)</h4>",
+        "La polémica surgió a raíz de una información que apuntaba a supuestas cuentas bancarias en República Dominicana vinculadas a miembros del Gobierno. El Partido Popular llevó aquel asunto a los tribunales apoyándose en documentos no comprobados y en las declaraciones de Víctor de Aldama. En una intervención parlamentaria en el Senado, Bolaños cargó con dureza contra esa acusación y la calificó de «denuncia falsa». A raíz de esas palabras, un abogado decidió demandar al ministro ante la vía civil, que es la que juzga conflictos sobre honor o reputación entre personas.",
+        "<h4 class=\"article-subhead\">Por qué el tribunal le da la razón al ministro</h4>",
+        "El Tribunal Supremo ha rechazado la demanda presentada contra Bolaños. En el contexto político y parlamentario, los tribunales suelen proteger un margen amplio de libertad de expresión cuando un cargo público responde a acusaciones no verificadas o en disputa, especialmente si el propio debate tiene relevancia pública y los documentos originales carecían de comprobación oficial.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Con la decisión de la Sala de lo Civil queda cerrada esta vía de reclamación contra el ministro en funciones por aquellas declaraciones en el Senado. El fallo subraya una regla frecuente de la justicia española: las críticas duras en pleno cruce político —y más aún frente a informaciones sin confirmar— no suelen constituir una vulneración indemnizable del honor."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué diferencia la Sala de lo Civil de la Sala de lo Penal en el Supremo?",
+        "text": "El Tribunal Supremo se divide en distintas salas según el tipo de conflicto. La Sala de lo Penal se encarga de delitos que pueden conllevar multas penales o cárcel; en cambio, la Sala de lo Civil resuelve disputas entre particulares o demandas sobre el honor, la intimidad o contratos, donde nunca hay pena de prisión, sino rectificaciones o indemnizaciones económicas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Félix Bolaños",
+          "role": "Ministro en funciones",
+          "desc": "Fue demandado por un abogado tras referirse en el Senado como «denuncia falsa» a la acusación sobre supuestas cuentas en República Dominicana.",
+          "wiki": "https://es.wikipedia.org/wiki/F%C3%A9lix_Bola%C3%B1os"
+        },
+        {
+          "name": "Víctor de Aldama",
+          "role": "Implicado cuyas declaraciones citaron la denuncia",
+          "desc": "Sus declaraciones acompañaron junto a documentos no comprobados la información sobre presuntas cuentas en República Dominicana llevada por el PP ante los tribunales.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — El Supremo avala a Bolaños",
+          "url": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/727edfc6-a624-4415-a56a-2be6962d7138_16-9-discover-aspect-ratio_default_0_x826y317.jpg",
+      "imageCaption": "Imagen vía elDiario.es"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Atasco de más de 80.000 armas en almacenes policiales: Interior busca una máquina porque hoy se destruyen a mano",
+      "shortSummary": "En 2024 se inutilizaron 5.076 armas, pero en 2025 la cifra cayó a solo 761 porque los agentes tuvieron otras prioridades y la tarea sigue siendo manual. El Ministerio del Interior quiere automatizar el proceso para vaciar los depósitos acumulados.",
+      "longTitle": "Más de 80.000 armas esperando su turno: Interior busca una máquina para acabar con la destrucción manual",
+      "longLead": "Deshacerse de un arma incautada o retirada de la circulación no es tan sencillo como tirarla a un contenedor. La falta de medios automáticos ha provocado un cuello de botella enorme en los almacenes del Estado.",
+      "longParagraphs": [
+        "Más de 80.000 armas permanecen almacenadas a la espera de ser destruidas de forma definitiva. Para evitar que esa montaña siga creciendo año tras año, el Ministerio del Interior está buscando una máquina que permita automatizar una tarea que, hoy por hoy, depende todavía del trabajo manual.",
+        "<h4 class=\"article-subhead\">Un desplome en un solo año</h4>",
+        "Los números revelados por El País muestran el tamaño del tapón. Durante 2024 se lograron inhabilitar —es decir, dejar completamente inservibles para siempre— 5.076 armas. Sin embargo, en 2025 esa cifra se hundió hasta las 761 unidades. El motivo principal fue doble: la prioridad policial estuvo en otros cometidos y el proceso artesanal requiere mucho tiempo y personal dedicado.",
+        "<h4 class=\"article-subhead\">Por qué no se pueden destruir de cualquier manera</h4>",
+        "Cada arma depositada bajo custodia oficial exige garantías estrictas de trazabilidad y seguridad para asegurarse de que ni una sola pieza reutilizable vuelve al mercado ilegal. Cuando esa labor recae sobre agentes que tienen que desmontarlas e inutilizarlas una por una con herramientas manuales, el ritmo real queda muy por debajo de la cantidad de armas que entran cada año en los depósitos.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Acumular decenas de miles de armas bajo llave consume espacio, dinero y horas de vigilancia policial. Incorporar una máquina capaz de destruirlas en cadena permitiría reducir el atasco con mayor rapidez y liberar a los efectivos para tareas de seguridad ciudadana en la calle."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El dato en perspectiva:</strong> al ritmo registrado en 2025 (761 armas destruidas al año), dar salida a las más de 80.000 acumuladas sin nueva maquinaria llevaría más de un siglo, incluso si no entrara ni una sola arma nueva en los depósitos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Interior busca automatizar la destrucción",
+          "url": "https://elpais.com/espana/2027-01-01/interior-busca-una-maquina-para-automatizar-la-destruccion-de-mas-de-80000-armas-almacenadas.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/M7RT5UZS7FPDJLZEE6YW2JQNGQ.jpg?auth=22e752317e165dfc30b5b9db44a791e402f941ddc43e5978ef0beab26568686a",
+      "imageCaption": "Imagen vía El País",
+      "chartId": "chartArmasDestruidas"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Hallan abundantes restos de sangre en un corralón vinculado al vecino desaparecido en octubre en Badajoz",
+      "shortSummary": "La Guardia Civil ha intensificado la búsqueda de un hombre desaparecido hace más de dos meses en un pueblo de la provincia pacense. Un sospechoso ya ha sido detenido y ha ingresado en prisión.",
+      "longTitle": "Giro en la desaparición de Badajoz: encuentran «abundantes» restos de sangre en un corralón y envían a prisión a un detenido",
+      "longLead": "Dos meses y medio después de perderse el rastro de un vecino en un pueblo de Badajoz, la investigación da un salto inquietante. Los agentes han hallado restos biológicos clave en un lugar que el hombre solía frecuentar.",
+      "longParagraphs": [
+        "La desaparición que mantenía en vilo a un pueblo de Badajoz desde el pasado mes de octubre entra en una fase decisiva. La Guardia Civil ha localizado «abundantes» restos de sangre en un corralón —un patio o espacio cercado habitualmente usado como anexo en viviendas y fincas rurales— al que el vecino desaparecido solía acudir con frecuencia.",
+        "<h4 class=\"article-subhead\">Un detenido en prisión y búsqueda intensificada</h4>",
+        "Según detalla El Mundo, el hallazgo se produce en paralelo a la detención de un hombre por su presunta relación con el caso, quien ya ha ingresado en prisión por orden judicial. Con esta pista sobre la mesa, los equipos de la Guardia Civil han redoblado los trabajos sobre el terreno para dar con el paradero del desaparecido.",
+        "<h4 class=\"article-subhead\">Qué investigan ahora los agentes</h4>",
+        "En una investigación criminal, el descubrimiento de restos de sangre permite realizar análisis de laboratorio para confirmar con precisión a quién pertenecen e intentar reconstruir qué ocurrió en ese espacio y cómo se movió el sospechoso antes y después de la desaparición.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "La combinación de la entrada en prisión del arrestado y el despliegue ampliado de búsqueda apunta a que los investigadores intentan cerrar cuanto antes el círculo de pruebas. El objetivo prioritario es localizar al vecino desaparecido y esclarecer si fue víctima de una muerte violenta."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Restos de sangre en el caso de Badajoz",
+          "url": "https://www.elmundo.es/espana/extremadura/2026/12/31/6b3644b3e4d4d8bc178b456e.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987193317658.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "A prisión una mujer de 24 años detenida por el robo mortal a la pianista nonagenaria de Vilassar de Mar",
+      "shortSummary": "El juez envía a la cárcel a la arrestada, sospechosa de haber conservado objetos robados a la víctima tras el asalto violento. Por estos mismos hechos, dos adolescentes permanecen ya en régimen de internamiento.",
+      "longTitle": "Prisión para una joven de 24 años por el robo violento en el que murió la pianista de Vilassar de Mar",
+      "longLead": "El caso por la muerte de una pianista de más de 90 años en Vilassar de Mar (Barcelona) suma un tercer implicado privado de libertad. Una mujer de 24 años ha ingresado en prisión mientras avanza la investigación del asalto.",
+      "longParagraphs": [
+        "La investigación por el robo con violencia que acabó con la vida de la veterana pianista de Vilassar de Mar continúa estrechando el cerco. Un juez ha ordenado el ingreso en prisión de la mujer de 24 años detenida por su presunta implicación en el suceso.",
+        "<h4 class=\"article-subhead\">Los objetos robados, clave en el arresto</h4>",
+        "Según informa El Confidencial, la joven habría conservado en su poder pertenencias sustraídas a la víctima, una mujer nonagenaria —es decir, de más de 90 años—. Conservar bienes procedentes de un asalto se convierte en un indicio importante para los investigadores a la hora de determinar la participación de cada implicado o si colaboró con los autores materiales.",
+        "<h4 class=\"article-subhead\">Dos adolescentes ya estaban internados</h4>",
+        "Esta detención se suma a las actuaciones ya adoptadas contra dos adolescentes por el mismo asalto violento. Ambos menores permanecen en un centro de internamiento, la medida cautelar equivalente a la prisión preventiva cuando los presuntos autores aún no han cumplido los 18 años.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Con la entrada en prisión de la joven adulta y los dos menores bajo internamiento, la justicia busca garantizar que ninguno de los sospechosos eluda el proceso ni destruya pruebas mientras se concreta el papel exacto que desempeñó cada uno durante el robo mortal."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Adultos frente a menores en la ley española:</strong> cuando una persona mayor de 18 años ingresa en prisión antes del juicio se trata de prisión provisional. Si el sospechoso es menor (entre 14 y 17 años), se le aplica la Ley del Menor y un juez puede ordenar su internamiento en un centro especializado, no en una cárcel común.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Prisión por el robo mortal de Vilassar de Mar",
+          "url": "https://www.elconfidencial.com/espana/2026-12-31/prision-mujer-robo-mortal-rosa-capilla-1tna-1tps_4496872/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/MII5eX_XOBeaYzGUi1qnDzL3sGY=/0x0:642x409/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fea6%2F855%2Fa0f%2Fea6855a0fa53aedcc726a308d7744655.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Los presidentes autonómicos marcan sus líneas rojas ante el cambio de Gobierno en España: del «diálogo» a «no es un cheque en blanco»",
+      "shortSummary": "En sus discursos de fin de año, varios dirigentes regionales fijan posición ante la inminente llegada de un nuevo Ejecutivo en La Moncloa. Azcón y Pérez Llorca tienden la mano a Feijóo, Page reclama igualdad constitucional, Chivite y Barbón piden respeto y Pradales sitúa 2027 como el año de los resultados.",
+      "longTitle": "Mano tendida y avisos desde las comunidades: así esperan los territorios el estreno del próximo Gobierno",
+      "longLead": "Mientras Madrid cuenta los días para el pleno de investidura, los mensajes de fin de año desde las comunidades autónomas han dibujado un mapa muy distinto: alianzas entusiastas, cautelas sobre la igualdad entre regiones y advertencias para el futuro inquilino de La Moncloa.",
+      "longParagraphs": [
+        "El tradicional discurso de Año Nuevo de los presidentes autonómicos ha servido este 31 de diciembre para enviar mensajes directos al futuro Gobierno de España. Con el cambio de ciclo político a la vuelta de la esquina, las comunidades han aprovechado los focos para aclarar qué esperan del próximo Ejecutivo y qué límites no están dispuestas a cruzar.",
+        "<h4 class=\"article-subhead\">De qué va esto (desde el principio)</h4>",
+        "En España buena parte de los servicios que usas a diario —como hospitales, colegios públicos o carreteras regionales— dependen de las comunidades autónomas, aunque la financiación y las leyes generales se negocian con el Gobierno central. Por eso, cuando cambia el partido al frente de La Moncloa, las relaciones territoriales entran en una nueva etapa en la que cada presidente regional busca proteger sus acuerdos e inversiones.",
+        "<h4 class=\"article-subhead\">Los mensajes clave: del «diálogo» a las advertencias</h4>",
+        "Desde el Partido Popular, Jorge Azcón (presidente de Aragón) y Pérez Llorca ofrecieron a Alberto Núñez Feijóo «diálogo» y «mayor lealtad institucional». Azcón eligió además el monasterio de Sijena para grabar su mensaje y destacar el «regreso de las pinturas profanas» como un «broche excepcional» al 2026. En las filas socialistas, Emiliano García-Page (Castilla-La Mancha) defendió que su comunidad «tiene la conciencia tranquila y cumple con la Constitución», avisó de que seguirá «defendiendo la igualdad», reivindicó la sanidad, la educación y los servicios sociales, y elogió la respuesta ciudadana ante la tragedia ferroviaria. Por su parte, los también socialistas María Chivite y Adrián Barbón advirtieron de que no darán «ni un paso atrás» y recordaron que una victoria electoral «no es un cheque en blanco».",
+        "<h4 class=\"article-subhead\">El enfoque del País Vasco y lo que viene</h4>",
+        "En el País Vasco, el lehendakari Imanol Pradales calificó 2027 como «el año de los resultados», apeló a la «esperanza» frente a las incertidumbres y reclamó la implicación de la ciudadanía vasca en la defensa de «derechos y libertades», destacando el papel protector de las instituciones vascas. Todos estos mensajes marcan el tono de un año en el que el nuevo Ejecutivo tendrá que negociar presupuestos y competencias con administraciones de muy distinto color político."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué significa «lealtad institucional» en política?",
+        "text": "Es el compromiso no escrito —y en parte recogido por las leyes— de que los gobiernos de distinto nivel (central, autonómico y local) colaboren con respeto aunque los dirijan partidos enfrentados. Significa compartir información, cumplir los acuerdos firmados y evitar bloquear proyectos que afectan directamente a los ciudadanos solo por interés partidista."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jorge Azcón",
+          "role": "Presidente de Aragón (PP)",
+          "desc": "Pronunció su mensaje de fin de año en el monasterio de Sijena y ofreció «diálogo» y «mayor lealtad institucional» al próximo Gobierno de Feijóo.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Azc%C3%B3n"
+        },
+        {
+          "name": "Emiliano García-Page",
+          "role": "Presidente de Castilla-La Mancha (PSOE)",
+          "desc": "Defendió el cumplimiento constitucional y los servicios públicos de su región y advirtió de que seguirá «defendiendo la igualdad» ante el nuevo escenario político.",
+          "wiki": "https://es.wikipedia.org/wiki/Emiliano_Garc%C3%ADa-Page"
+        },
+        {
+          "name": "Imanol Pradales",
+          "role": "Lehendakari del País Vasco (PNV)",
+          "desc": "Situó 2027 como «el año de los resultados» y pidió la implicación de los ciudadanos vascos para proteger los derechos, las libertades y el bienestar colectivo.",
+          "wiki": "https://es.wikipedia.org/wiki/Imanol_Pradales"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Reacciones de los líderes autonómicos",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html"
+        },
+        {
+          "name": "La Vanguardia — Azcón elige Sijena para su discurso",
+          "url": "https://www.lavanguardia.com/politica/20261231/11720334/azcon-elige-sijena-dar-discurso-ano.html"
+        },
+        {
+          "name": "La Vanguardia — Pradales apela a la esperanza en 2027",
+          "url": "https://www.lavanguardia.com/local/paisvasco/20261231/11720279/lehendakari-situa-2027-ano-resultados-apela-esperanza-incertidumbres.html"
+        },
+        {
+          "name": "El Confidencial — Discurso de Page",
+          "url": "https://www.elconfidencial.com/espana/2026-12-31/garcia-page-castilla-la-mancha-1tps_4496866/"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095981137.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Choque entre la Casa Blanca y la CIA por Cuba: Trump acusa a la isla de poder atacar Florida con drones y sus espías lo desmienten",
+      "shortSummary": "Tras el bombardeo estadounidense sobre el puerto de La Habana, la tensión sube con versiones encontradas: Donald Trump afirma que Cuba podría intentar atacar su residencia de Mar-a-Lago, pero la CIA concluye que los drones cubanos no alcanzan Estados Unidos. Mientras el Pentágono revisa planes de contingencia, el presidente cubano abre la puerta al diálogo.",
+      "longTitle": "Drones que no llegan, planes del Pentágono y una oferta de diálogo: así escala la crisis entre Estados Unidos y Cuba",
+      "longLead": "El pulso abierto tras el ataque estadounidense al puerto de La Habana ha destapado hasta una grieta dentro de Washington: la inteligencia estadounidense contradice el aviso de Donald Trump sobre un posible ataque cubano contra Florida.",
+      "longParagraphs": [
+        "El conflicto entró en una fase nueva en cuestión de horas. Según reveló El País, la CIA (la agencia de inteligencia exterior de Estados Unidos) concluye en sus informes que los drones cubanos no tienen alcance suficiente para llegar a territorio estadounidense. Sin embargo, Donald Trump sostiene ahora una versión distinta: afirma que, según los servicios secretos israelíes, esos aparatos podrían intentar atacar Mar-a-Lago, su residencia privada en Florida.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La semana arrancó con un bombardeo dirigido por el Mando Sur de Estados Unidos —el mando militar con sede en Doral, a las afueras de Miami— contra el puerto de La Habana. El ataque reavivó un pulso histórico entre Washington y el régimen comunista cubano que se remonta a la Guerra Fría. Hoy, por un lado, el Gobierno de Trump endurece la presión militar y legal; por otro, el presidente cubano, Miguel Díaz-Canel, pide mantener la soberanía de la isla frente a cualquier injerencia externa.",
+        "<h4 class=\"article-subhead\">Dos ejércitos de épocas distintas</h4>",
+        "Los propios datos sobre el terreno ayudan a dimensionar el choque. Las fuerzas armadas cubanas dependen de armamento soviético envejecido y su presupuesto militar anual apenas alcanzaría para comprar un solo caza moderno de Estados Unidos, frente a los centenares de miles de millones que dedica Washington a defensa. Aun así, según informa ABC, el Pentágono ha ordenado revisar sus planes de entrada en Cuba ante una eventual caída del régimen y prepararse para posibles represalias. En la isla, la inquietud cotidiana crece entre las familias que temen que los jóvenes en edad de servicio militar sean movilizados.",
+        "<h4 class=\"article-subhead\">La vía legal de 1954 y la oferta de diálogo</h4>",
+        "En paralelo, Trump activó un memorando para que el fiscal general estudie cómo aplicar la Ley de Control Comunista de 1954 —una vieja norma de la Guerra Fría— contra los vínculos con Cuba, mientras el líder norcoreano, Kim Jong Un, respaldaba a La Habana y en Caracas llamaba la atención el silencio del Gobierno venezolano de Delcy Rodríguez. Al mismo tiempo, Díaz-Canel reiteró este 31 de diciembre su disposición a entablar un diálogo «respetuoso, serio y responsable» con Washington, siempre que excluya presiones sobre su política interior.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El contraste entre la dureza militar de la Casa Blanca y el escepticismo técnico de sus propios servicios de espionaje muestra hasta qué punto el margen de error es mínimo. Cualquier incidente real o malinterpretado en el estrecho de Florida podría empujar a ambos países a una escalada directa, mientras los vecinos de América Latina observan si hay hueco para rebajar la tensión en 2027."
+      ],
+      "beginnerBox": {
+        "title": "Qué hace la CIA y por qué importa que contradiga al presidente",
+        "text": "La CIA es la agencia de espionaje exterior de Estados Unidos: su trabajo consiste en reunir datos técnicos e informes sobre otros países para asesorar al Gobierno sin depender de intereses electorales. Cuando sus conclusiones chocan en público con las declaraciones de la Casa Blanca, suele encender alertas sobre si una decisión militar o política se apoya en pruebas sólidas o en argumentos políticos."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Impulsó el bombardeo contra el puerto de La Habana, la reactivación de la ley anticomunista de 1954 y la advertencia sobre un supuesto riesgo contra su residencia de Mar-a-Lago.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        },
+        {
+          "name": "Miguel Díaz-Canel",
+          "role": "Presidente de Cuba",
+          "desc": "Reiteró en fin de año su disposición a negociar con Estados Unidos, aunque exige que cualquier diálogo respete la soberanía cubana sin injerencias.",
+          "wiki": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Kim Jong Un",
+          "role": "Líder de Corea del Norte",
+          "desc": "Expuso su respaldo político a La Habana tras los ataques estadounidenses y destacó los avances de su país en defensa antimisiles.",
+          "wiki": "https://es.wikipedia.org/wiki/Kim_Jong-un"
+        }
+      ],
+      "moreContext": "<p><strong>Los dos frentes de la noticia:</strong> el choque incluye tanto el plano militar (drones, despliegue en calles cubanas y planes del Mando Sur en Doral) como el económico y diplomático (la reactivación de la Ley de Control Comunista de 1954 y la respuesta internacional). El diario <em>El Mundo</em> subraya además el enfriamiento visible del histórico eje entre La Habana y Caracas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — La CIA desmiente a Trump sobre los drones cubanos",
+          "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+        },
+        {
+          "name": "El País — Armas soviéticas frente al coloso militar de EE. UU.",
+          "url": "https://elpais.com/america/2026-12-31/cuba-un-ejercito-con-armas-sovieticas-y-envejecidas-frente-al-de-estados-unidos-el-gran-coloso-militar.html"
+        },
+        {
+          "name": "ABC — El Pentágono prepara planes ante una caída del castrismo",
+          "url": "https://www.abc.es/internacional/pentagono-prepara-planes-entrada-cuba-ante-eventual-20270101010428-nt.html"
+        },
+        {
+          "name": "France 24 — Díaz-Canel abre la puerta a negociar con EE. UU.",
+          "url": "https://www.france24.com/es/video/20270101-es-posible-un-di%C3%A1logo-entre-cuba-y-ee-uu-d%C3%ADaz-canel-abre-la-puerta-a-negociar"
+        },
+        {
+          "name": "Al Jazeera — Trump activa una ley anticomunista de 1954",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+        },
+        {
+          "name": "El Mundo — El silencio de Venezuela ante el ataque a Cuba",
+          "url": "https://www.elmundo.es/internacional/2026/12/30/6b3540d1fc6c83721c8b4594.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/P4KDTL5EWZCTTCFWTMHFTDXQVY.jpg?auth=847d3ef5e594bd29db6770f6e267bee8e34e56659a7a45a73c0d612057dec16e",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Estados Unidos levanta un muro comercial: prohíbe los coches chinos hasta 2042, castiga a Canadá y grava el cobre con un 15 %",
+      "shortSummary": "Washington cierra el año con un triple golpe proteccionista. Por ley veta la venta de automóviles chinos hasta 2042, eleva los aranceles —impuestos de entrada— a los coches procedentes de Canadá e impone una tasa del 15 % al cobre importado, una medida que sacude a productores como Chile, Perú y el propio Canadá.",
+      "longTitle": "El cerrojo comercial de Estados Unidos: coches chinos vetados, más aranceles a Canadá y un 15 % al cobre",
+      "longLead": "Tres decisiones seguidas de Washington dibujan el mismo mapa económico para 2027: blindar el mercado estadounidense frente a los productos fabricados fuera, aunque el precio pueda terminar pagándolo su propia industria.",
+      "longParagraphs": [
+        "El primer movimiento apunta a China. Una nueva ley estadounidense prohíbe hasta el año 2042 la venta de automóviles de fabricantes chinos en el país, cerrando así la puerta a unas marcas cuya expansión mundial preocupa cada vez más a los grupos automovilísticos occidentales.",
+        "<h4 class=\"article-subhead\">El golpe alcanza también a sus vecinos</h4>",
+        "La presión comercial no se limita a rivales estratégicos. Donald Trump ha elevado además los aranceles —es decir, los impuestos que se cobran en la frontera al importar productos extranjeros— sobre los vehículos fabricados en Canadá. Los expertos advierten de que estas tasas amenazan con desordenar todo el sector automovilístico de América del Norte, el segundo mayor del mundo solo por detrás de China, porque las piezas cruzan varias veces la frontera antes de convertirse en un coche terminado.",
+        "<h4 class=\"article-subhead\">Por qué el cobre pone nerviosos a tres países</h4>",
+        "La tercera pieza del giro es el cobre, un metal esencial para cables eléctricos, electrodomésticos, renovables y fábricas. Estados Unidos ha impuesto un arancel del 15 % a su importación y ya ha anunciado que ese porcentaje se duplicará en 2028. Chile, Perú y Canadá figuran entre los principales países exportadores perjudicados, pero el encarecimiento también amenaza con elevar los costes de las propias empresas norteamericanas que necesitan cobre para producir.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Cuando un país grande sube sus barreras comerciales, las consecuencias viajan por todo el planeta: las empresas buscan otros destinos donde vender —incluida Europa— y los precios de materias primas clave pueden volverse más volátiles. Si los socios afectados responden con medidas similares, el mundo se adentra en una guerra comercial más costosa para todos."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funciona un arancel (con un ejemplo diario)",
+        "text": "Un arancel es un impuesto que un Gobierno cobra cuando un producto extranjero cruza la frontera. Si una camiseta de fuera cuesta 20 euros y le ponen un arancel del 15 %, entrará por 23 euros: eso hace más atractivas las camisetas fabricadas en casa, pero suele encarecer la compra para los consumidores y para las fábricas que dependen de piezas o metales importados."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El papel del cobre en la economía moderna:</strong> no es solo un metal industrial tradicional. Resulta imprescindible en la red eléctrica, los centros de datos, los coches eléctricos y la energía solar y eólica. Por eso una subida del 15 % (y su prevista duplicación en 2028) tiene efectos directos sobre los presupuestos de transición energética y construcción.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — Por qué Trump prohibió los autos chinos hasta 2042",
+          "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC World — EE. UU. sube los aranceles al motor de Canadá",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "El País — Aranceles del 15 % al cobre y efecto en el mercado mundial",
+          "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "25 años del euro en la calle: del billete que parecía «del Monopoly» al pago con el reloj sin matar al efectivo",
+      "shortSummary": "Este 1 de enero se cumplen 25 años desde que las monedas y los billetes de euro llegaron a los bolsillos europeos. En un cuarto de siglo, las tarjetas y los móviles han superado al efectivo en las tiendas, pero el riesgo de apagones o ciberataques vuelve a dar valor al dinero de toda la vida.",
+      "longTitle": "Un cuarto de siglo con el euro: cómo pasamos de contar pesetas a pagar con la muñeca (y por qué guardamos billetes)",
+      "longLead": "Parece mentira, pero han pasado exactamente 25 años desde que millones de personas se levantaron el 1 de enero de 2002 con una moneda nueva en la cartera que a muchos les recordaba a billetes de juguete.",
+      "longParagraphs": [
+        "Durante las primeras semanas de 2002, España entera vivió haciendo cuentas mentales: convertir los precios de la peseta al euro —y volverlos a dividir para saber si un café era caro— se convirtió en deporte nacional. En solo un cuarto de siglo, esa moneda común que al principio se miraba con extrañeza se ha convertido en algo tan cotidiano que resulta difícil imaginar un viaje por Francia, Italia o Portugal cambiando dinero en cada frontera.",
+        "<h4 class=\"article-subhead\">Del monedero lleno de cobre al reloj inteligente</h4>",
+        "La transformación más visible no ha sido solo el nombre de la moneda, sino la forma de gastarla. Las tarjetas bancarias y los pagos con el teléfono o el reloj han acabado superando al efectivo en las compras en tienda. Es más rápido, evita llevar monedas sueltas y deja constancia automática de cada gasto en el banco.",
+        "<h4 class=\"article-subhead\">Por qué el efectivo se niega a desaparecer</h4>",
+        "Aun así, los billetes y monedas han ganado un argumento inesperado en los últimos años: la resiliencia. Si se produce un gran apagón eléctrico o un ciberataque paraliza las redes bancarias —como ocurre a menudo cuando caen los datáfonos—, el pago digital se detiene en seco, mientras que un billete en el bolsillo sigue sirviendo al instante. Además, el efectivo continúa ofreciendo privacidad y control a quienes no desean depender únicamente de aplicaciones o comisiones.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "A sus 25 años físicos, el euro afronta un equilibrio curioso: facilitar los pagos digitales instantáneos sin dejar atrás el derecho ni la utilidad práctica de pagar en metálico. Para el ciudadano de a pie, la lección es sencilla: la comodidad manda, pero tener algo de efectivo de reserva sigue siendo un pequeño seguro cotidiano."
+      ],
+      "beginnerBox": {
+        "title": "Unión Europea y eurozona no son lo mismo",
+        "text": "Todos los países que usan el euro forman parte de la Unión Europea, pero no todos los miembros de la Unión Europea usan el euro. Al grupo de países que comparten esta moneda se le llama eurozona o zona euro, y el organismo encargado de vigilar su valor y decidir los tipos de interés comunes es el Banco Central Europeo (BCE)."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Un dato para recordar:</strong> aunque los billetes y monedas empezaron a circular en la calle el 1 de enero de 2002 (en España, 1 euro equivalió a 166,386 pesetas), el euro ya existía desde 1999 como moneda contable para transferencias bancarias y mercados financieros.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — 25 años del euro: del Monopoly al pago con el reloj",
+          "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/2EILHVSAMBH2XDXL5D2OUS2C7A.jpg?auth=3b58282499c55b3007f95ea838a1e305448b9bb7c3e6ef1eb3771f3a938667bf",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Nueva alerta en la seguridad de la inteligencia artificial: Anthropic frena un ciberataque días después del robo de código a Google",
+      "shortSummary": "Dario Amodei, consejero delegado de Anthropic, confirma que su empresa detuvo un intento de ciberataque pocos días después de que la inteligencia artificial de Google sufriera un robo de código. El directivo reclama reforzar la protección de estos sistemas antes de que sean aún más potentes.",
+      "longTitle": "La carrera por la inteligencia artificial ya es también una guerra de seguridad: Anthropic detiene un ataque informático",
+      "longLead": "Detrás de los asistentes que responden preguntas o redactan correos en segundos se libra una batalla silenciosa por sus planos internos. Y en apenas una semana han saltado dos alarmas seguidas.",
+      "longParagraphs": [
+        "El consejero delegado de Anthropic —una de las empresas punteras de inteligencia artificial del mundo—, Dario Amodei, confirmó este jueves que sus equipos frenaron una tentativa de ciberataque dirigida contra la compañía. El aviso llega solo unos días después de un incidente más serio en el sector: el robo de código que sufrió la inteligencia artificial de Google.",
+        "<h4 class=\"article-subhead\">Qué significa que ataquen a una empresa de IA</h4>",
+        "No se trata solo de evitar que una página web se caiga durante un rato. En una empresa de inteligencia artificial, el código y las arquitecturas internas son el equivalente a la receta secreta y la maquinaria de una gran fábrica: contienen años de investigación, inversiones multimillonarias y los filtros de seguridad diseñados para impedir usos peligrosos.",
+        "<h4 class=\"article-subhead\">Una llamada a reforzar los muros</h4>",
+        "Amodei aprovechó la confirmación del intento fallido para insistir en la necesidad de endurecer las barreras de ciberseguridad del sector. A medida que los modelos de lenguaje y las herramientas automatizadas asumen tareas más delicadas —desde programar software hasta colaborar en hospitales, bancos o infraestructuras públicas—, cualquier brecha se convierte en un problema de primer orden.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "En 2027, competir en inteligencia artificial ya no consistirá únicamente en sacar el modelo más rápido o brillante, sino también el más difícil de hackear. Para los usuarios comunes, esta carrera por la seguridad explica por qué cada vez veremos más controles de verificación, límites internos y auditorías en las aplicaciones que usamos a diario."
+      ],
+      "beginnerBox": {
+        "title": "Qué es exactamente el «código» de una inteligencia artificial",
+        "text": "El código es el conjunto de instrucciones escritas por programadores que indican al ordenador cómo entrenar, ejecutar y controlar un sistema. Si alguien roba ese material o descubre un fallo dentro, puede copiar partes del proyecto sin pagar el coste de crearlo o intentar saltarse los frenos que impiden que la herramienta genere estafas o ciberataques."
+      },
+      "whoIsWho": [
+        {
+          "name": "Dario Amodei",
+          "role": "Consejero delegado de Anthropic",
+          "desc": "Cofundador y máximo responsable de Anthropic, una de las principales rivales de OpenAI y Google en el desarrollo de inteligencia artificial generativa; defendió endurecer la seguridad tras el intento de intrusión.",
+          "wiki": "https://es.wikipedia.org/wiki/Dario_Amodei"
+        }
+      ],
+      "moreContext": "<p><strong>El contexto reciente:</strong> el intento de intrusión en Anthropic se produce apenas días después del robo de código sufrido por la división de IA de Google, lo que refuerza la percepción de que los laboratorios tecnológicos se han convertido en objetivos prioritarios para grupos de ciberdelincuentes y espionaje industrial.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Anthropic frena un ciberataque tras el robo a Google",
+          "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/YNRWKYLMDNEGZIROWN6YNMW6SU.JPG?auth=f557bda15eb9469f616aaaf3ad4fbcc51216f80251b833b7479b9c40975cec75",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "Aviones híbridos, microbios útiles y avances contra la parálisis: las cinco pistas científicas que marcarán 2027",
+      "shortSummary": "El año que arranca trae investigaciones clave fuera de los titulares políticos: desde desentrañar cómo afectan los microplásticos a nuestra salud hasta terapias para recuperar el movimiento tras una parálisis, pasando por vuelos regionales más limpios, microbios aliados y nuevos robots compañeros.",
+      "longTitle": "La ciencia que puede sorprendernos en 2027: de volar más limpio a ayudar a personas con parálisis",
+      "longLead": "Más allá de las guerras y los aranceles, cientos de laboratorios estrenan año con experimentos capaces de mejorar desde el aire que respiramos hasta la medicina del futuro cercano.",
+      "longParagraphs": [
+        "El arranque de 2027 permite levantar la vista hacia cinco líneas de investigación destacadas por El País Ciencia que podrían dar pasos tangibles en los próximos doce meses. Ninguna promete milagros inmediatos, pero todas atacan problemas muy concretos de la vida diaria.",
+        "<h4 class=\"article-subhead\">Volar contaminando menos (empezando por trayectos cortos)</h4>",
+        "En la aviación, uno de los campos más prometedores son los aviones híbridos, que combinan propulsión eléctrica con motores convencionales. El objetivo actual se centra en los vuelos regionales: como las baterías siguen siendo pesadas para cruzar océanos, electrificar parte del empuje en rutas cortas es el camino más realista para reducir emisiones hoy.",
+        "<h4 class=\"article-subhead\">Lo que aún no sabemos sobre los microplásticos y el cuerpo</h4>",
+        "Otra pregunta abierta clave para 2027 es el impacto real de los microplásticos —diminutas partículas de plástico desprendidas de envases, ropa sintética o neumáticos— en la salud humana. En paralelo, la biología avanza en el aprovechamiento de «microbios útiles», microorganismos capaces de colaborar en tareas tan distintas como la salud, la agricultura o la limpieza ambiental.",
+        "<h4 class=\"article-subhead\">Recuperar el movimiento y convivir con robots</h4>",
+        "En medicina regenerativa y neurotecnología, los investigadores trabajan para ayudar a personas con parálisis a recuperar parte del movimiento conectando señales cerebrales o nerviosas con dispositivos precisos. Y en tecnología cotidiana, el año pondrá a prueba la nueva generación de «compañeros robots», pensados para asistir en tareas domésticas o de acompañamiento fuera de las fábricas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Seguir estas líneas ayuda a separar la ciencia real de la exageración: los grandes cambios raras veces nacen de un titular de un solo día, sino de pequeños avances acumulativos en energía, salud y materiales que acaban colándose en nuestra rutina."
+      ],
+      "beginnerBox": {
+        "title": "Por qué los aviones eléctricos tardan más que los coches",
+        "text": "Un coche eléctrico puede llevar una batería muy pesada bajo el suelo porque se apoya en el asfalto y solo tiene que rodar. Un avión, en cambio, necesita vencer la gravedad constantemente: cuanto más pesan sus baterías, más energía gasta en mantenerse en el aire, y por eso los sistemas híbridos en rutas cortas resultan el primer paso viable."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Microplásticos bajo la lupa:</strong> la ciencia lleva años detectando estas partículas diminutas en océanos, alimentos e incluso tejidos humanos. El reto científico actual consiste en medir con precisión en qué cantidades provocan daños reales en el organismo y cuáles son las principales vías para reducir nuestra exposición.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — Aviones híbridos, microbios y robots para 2027",
+          "url": "https://elpais.com/ciencia/2026-12-31/aviones-hibridos-microbios-utiles-y-companeros-robots-lo-que-podria-traer-2027.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/67OS4RZDHRG5DJQ3BJ35LD7WNA.jpg?auth=61f0a42972f3147b7d81506321432fc566bc02b38ed9de948772bb423abcbe7d",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "Al menos 60 muertos tras un alud que sepulta un pueblo entero en Cachemira bajo condiciones climáticas extremas",
+      "shortSummary": "Una avalancha de nieve ha sepultado una localidad en la región montañosa de Cachemira y deja al menos 60 personas fallecidas. Las autoridades locales advierten de que las tareas para recuperar los cuerpos avanzan con enorme dificultad debido al mal tiempo extremo en la zona.",
+      "longTitle": "Tragedia en el Himalaya: un alud sepulta una aldea en Cachemira y deja al menos 60 fallecidos",
+      "longLead": "Mientras buena parte del mundo despedía el año con celebraciones, la nieve se desplomaba con violencia sobre una localidad de Cachemira y convertía el rescate en una carrera contra el temporal.",
+      "longParagraphs": [
+        "Según informa la cadena británica BBC, al menos 60 personas han perdido la vida después de que una enorme avalancha enterrara un pueblo entero en la región de Cachemira, en pleno corazón del Himalaya.",
+        "<h4 class=\"article-subhead\">Un rescate frenado por el temporal</h4>",
+        "Un ministro regional citado por la BBC explicó que la recuperación de los cuerpos «está resultando muy difícil» debido a las condiciones meteorológicas extremas que persisten en la zona. En áreas de alta montaña, las nevadas intensas, el viento y el riesgo de nuevos desprendimientos impiden a menudo la llegada de maquinaria pesada y obligan a los equipos a avanzar con extrema precaución.",
+        "<h4 class=\"article-subhead\">La vulnerabilidad de vivir en las alturas</h4>",
+        "Los aludes ocurren cuando una capa gruesa de nieve acumulada en una ladera pierde estabilidad —por cambios bruscos de temperatura, viento o exceso de peso— y se desliza a gran velocidad arrastrando rocas y árboles. Para los pueblos asentados en valles estrechos, apenas hay margen de reacción cuando la masa de nieve cae sobre las viviendas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Las próximas horas serán decisivas para comprobar si mejora el tiempo, despejar los accesos y confirmar la cifra final de víctimas en un territorio donde la geografía aislada complica tanto la prevención como la llegada de ayuda de emergencia."
+      ],
+      "beginnerBox": {
+        "title": "Dónde está Cachemira y por qué sale tanto en las noticias",
+        "text": "Cachemira es una región montañosa situada en el extremo norte del subcontinente indio, en la cordillera del Himalaya, enclavada entre India, Pakistán y China. Además de su relieve extremo —con inviernos durísimos y aldeas muy aisladas—, es un territorio disputado históricamente entre sus países vecinos."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Los avisos por tiempo extremo en el arranque de año:</strong> la tragedia de Cachemira coincide con otros episodios invernales severos en el hemisferio norte, donde las nevadas e inundaciones obligan a extremar las precauciones en zonas expuestas a corrimientos y crecidas repentinas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Al menos 60 muertos por un alud en Cachemira",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Por qué una gota de agua «baila» sobre una sartén ardiendo en vez de evaporarse al instante",
+      "shortSummary": "Seguramente lo has visto cocinando: cuando echas agua sobre una sartén templada desaparece en un segundo, pero si está muy caliente se forman bolitas que patinan como por arte de magia. Se llama efecto Leidenfrost y es un truco físico tan sencillo como fascinante.",
+      "longTitle": "El efecto Leidenfrost: el diminuto colchón de vapor que hace levitar gotas de agua en tu cocina",
+      "longLead": "Parece una contradicción de sentido común: a veces, cuanto más caliente está una superficie metálica, más tarda una gota de agua en desaparecer por completo.",
+      "longParagraphs": [
+        "Haz memoria de la última vez que calentaste demasiado una sartén de acero antes de añadir unas gotas de agua para probar la temperatura. Si el metal está alrededor de 100 grados, el agua sisea y se evapora casi al instante. Pero si la sartén supera los 190 o 200 grados, ocurre algo hipnótico: las gotas no se aplastan ni se esfuman, sino que se convierten en pequeñas esferas brillantes que patinan de un lado a otro durante segundos.",
+        "<h4 class=\"article-subhead\">Un escudo invisible de vapor</h4>",
+        "Ese fenómeno lleva el nombre del médico y teólogo alemán Johann Gottlob Leidenfrost, que lo describió en 1756. Ocurre porque, al tocar el metal abrasador, la parte inferior de la gota se convierte en vapor tan deprisa que forma un colchón microscópico entre la sartén y el resto del líquido. Ese vapor actúa como un doble aislante: mantiene a la gota flotando —sin apenas rozamiento, por eso patina— e impide que el calor pase de golpe al líquido superior.",
+        "<h4 class=\"article-subhead\">De la cocina a la seguridad industrial</h4>",
+        "Este mismo principio explica curiosidades que parecen trucos de feria, como la posibilidad de meter un dedo húmedo durante una fracción de segundo en nitrógeno líquido o metal fundido sin quemarse al instante (algo que, desde luego, nadie debe probar en casa). Más allá de la anécdota, el efecto Leidenfrost supone un reto muy serio en ingeniería: cuando hay que enfriar un reactor nuclear o una pieza de acero al rojo vivo echándole agua, ese colchón de vapor puede frenar el enfriamiento justo cuando más prisa corre bajar la temperatura.",
+        "<h4 class=\"article-subhead\">El truco práctico para tu próxima cena</h4>",
+        "En la cocina doméstica, este fenómeno tiene una utilidad fantástica con las sartenes de acero inoxidable. Cuando logras ver esa «perla de agua» deslizarse suavemente sin burbujear ni romperse, significa que el acero ha alcanzado el punto ideal de calor para sellar un filete o unas verduras sin que se peguen al fondo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Johann Gottlob Leidenfrost",
+          "role": "Médico y científico alemán del siglo XVIII",
+          "desc": "Publicó en 1756 el estudio clásico sobre las gotas de agua que levitan y tardan más en evaporarse sobre cucharas metálicas muy calientes.",
+          "wiki": "https://es.wikipedia.org/wiki/Johann_Gottlob_Leidenfrost"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "«La paradoja del asesino»: el adictivo thriller coreano de 8 episodios donde un crimen accidental lo cambia todo",
+      "shortSummary": "Si te gustan los juegos mentales del gato y el ratón, esta serie original de Netflix pasó algo más desapercibida que otros éxitos coreanos y merece mucho la pena. Sigue a un estudiante normal que mata por accidente a un hombre, descubre que era un criminal y entra en el punto de mira de un detective implacable.",
+      "longTitle": "Un accidente, un dilema moral y un detective con olfato: por qué engancha «La paradoja del asesino»",
+      "longLead": "En solo ocho capítulos ágiles, esta producción surcoreana mezcla thriller policial, humor negro y una pregunta inquietante: ¿qué harías si empezaras a creer que el azar te deja eliminar solo a personas terribles?",
+      "longParagraphs": [
+        "Su protagonista es Lee Tang —interpretado por Choi Woo-shik, uno de los rostros inolvidables de la película «Parásitos»—, un joven universitario corriente que trabaja a tiempo parcial en una tienda de barrio y sueña con irse a vivir fuera. Una noche, tras un altercado violento, acaba matando por accidente a un desconocido.",
+        "<h4 class=\"article-subhead\">Un giro que abre la partida de ajedrez</h4>",
+        "Consumido por la culpa, espera que la policía llame a su puerta de un momento a otro. Pero antes de que eso ocurra descubre algo perturbador: el hombre al que golpeó era en realidad un asesino en serie buscado desde hace tiempo, y ninguna prueba apunta hacia él. A partir de ahí, un segundo encuentro fatal desata la duda central de la serie: ¿es pura coincidencia o Lee Tang tiene un instinto capaz de detectar la maldad?",
+        "<h4 class=\"article-subhead\">El duelo frente al detective</h4>",
+        "Lo que convierte a «La paradoja del asesino» en un visionado muy entretenido es su antagonista. El detective Jang Nan-gam (Son Suk-ku) no es el típico policía perfecto, sino un investigador terco, observador y desconfiado que intuye que los casos encajan demasiado bien como para ser casualidad. La serie alterna suspense clásico con una ironía visual muy característica del buen cine coreano.",
+        "<h4 class=\"article-subhead\">Por qué puede encajar contigo</h4>",
+        "No exige maratones eternos ni se enreda con tramas innecesarias. Está disponible en Netflix en formato de miniserie cerrada de ocho episodios, perfecta si buscas tensión inteligente, giros inesperados y dilemas morales que te dejan pensando al terminar cada capítulo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "«Pesadilla americana»: el true crime de 3 episodios donde la policía se empeñó en no creer a una víctima de secuestro",
+      "shortSummary": "En marzo de 2015, un hombre llamó a la policía de California para denunciar que habían secuestrado a su novia. Cuando ella reapareció viva 48 horas después, los agentes decidieron que todo era un montaje inspirado en el cine. Esta docuserie de Netflix desmonta cómo aquel error estuvo a punto de ocultar a un criminal real.",
+      "longTitle": "Cuando el prejuicio policial se ciega ante las pruebas: la historia real detrás de «Pesadilla americana»",
+      "longLead": "Dirigida por las creadoras de «El timador de Tinder», esta docuserie se ve de una sentada porque resulta casi imposible creer que todo lo que muestra sucediera en la vida real.",
+      "longParagraphs": [
+        "El arranque parece sacado de una novela de suspense. En la madrugada de marzo de 2015, en la ciudad californiana de Vallejo, Aaron Quinn llama aterrado a emergencias: dice que unos intrusos armados irrumpieron en su casa, lo drogaron y se llevaron a su novia, Denise Huskins, tras dejarles instrucciones inquietantes.",
+        "<h4 class=\"article-subhead\">La sospecha inmediata contra las víctimas</h4>",
+        "Desde el primer interrogatorio, la policía sospecha de Aaron. Y cuando Denise reaparece con vida dos días después a cientos de kilómetros, la investigación da un giro desconcertante: en lugar de buscar al secuestrador, los mandos policiales convocan a la prensa y sugieren que la pareja ha fingido el delito, alimentando el mote mediático de la «Perdida» real (por la famosa película de Ben Affleck y Rosamund Pike).",
+        "<h4 class=\"article-subhead\">Un fallo llamado visión de túnel</h4>",
+        "El gran valor de «Pesadilla americana» es que no necesita escenas escabrosas para mantenerte pegada al sofá. Con vídeos reales de los interrogatorios y el testimonio sereno de los protagonistas, enseña cómo funciona en la práctica la llamada visión de túnel: cuando unos investigadores se convencen de una teoría inicial, tienden a ignorar o ridiculizar cualquier prueba que la contradiga.",
+        "<h4 class=\"article-subhead\">El golpe de realidad final</h4>",
+        "Solo la aparición de un nuevo delito en otra localidad —y la insistencia de una investigadora que sí quiso escuchar las coincidencias— permitió destapar la verdad detrás del caso. En apenas tres episodios de tres cuartos de hora en Netflix, es uno de los documentales de investigación criminal más absorbentes y bien contados de los últimos años."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "bombonTopic": "YouTube España / Divulgación matemática",
+      "shortTitle": "Eduardo Sáenz de Cabezón («Derivando»): el creador que convierte las matemáticas en un acertijo irresistible",
+      "shortSummary": "Si te fascina cómo Quantum Fracture destripa la física o cómo Jaime Altozano analiza la música como un misterio, este canal es su primo hermano en el mundo de los números. Eduardo Sáenz de Cabezón explica desde paradojas lógicas hasta trucos de probabilidad con humor, ritmo y cero miedo a la pizarra.",
+      "longTitle": "Por qué millones de personas ven vídeos de matemáticas por puro placer gracias a «Derivando»",
+      "longLead": "Pocas cosas dan más vértigo escolar que un problema con letras en la pizarra. Eduardo Sáenz de Cabezón logró darle la vuelta a ese prejuicio hasta convertir las matemáticas en entretenimiento de primer nivel.",
+      "longParagraphs": [
+        "Antes de superar el millón de suscriptores en YouTube con su canal «Derivando», Eduardo Sáenz de Cabezón ya era profesor universitario en La Rioja y se había hecho viral por una charla TEDx cuyo título resume toda su filosofía: «Las matemáticas son para siempre». También ha dado el salto a la televisión como presentador del espacio científico «Órbita Laika» en La 2.",
+        "<h4 class=\"article-subhead\">El secreto no es calcular rápido, sino hacerse buenas preguntas</h4>",
+        "A diferencia de las clases tradicionales centradas en memorizar fórmulas, «Derivando» parte casi siempre de una curiosidad chocante o de un enigma cotidiano: por qué los cumpleaños coinciden mucho más de lo que imaginas en una clase, cómo funcionan los trucos para repartir una tarta de forma justa o qué esconden los números primos que protegen tus contraseñas bancarias.",
+        "<h4 class=\"article-subhead\">Ritmo ágil, humor limpio y cultura general</h4>",
+        "Cada vídeo suele durar entre diez y quince minutos y avanza como un buen misterio: primero te plantea una intuición que parece obvia, luego la rompe delante de tus ojos y al final te regala la explicación con calma y humor. No hace falta recordar cómo se hacían integrales para disfrutarlo: basta con tener curiosidad."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Eduardo Sáenz de Cabezón",
+          "role": "Matemático, profesor universitario y divulgador",
+          "desc": "Creador del canal de YouTube «Derivando», miembro del grupo de monólogos científicos Big Van Ciencia y presentador de «Órbita Laika» en TVE.",
+          "wiki": "https://es.wikipedia.org/wiki/Eduardo_S%C3%A1enz_de_Cabez%C3%B3n"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Angry Birds 3: La película",
+      "synopsis": "Comedia de animación dirigida por John Rice (98 min) estrenada en cines este 1 de enero de 2027. Un Angry Bird se enfrenta al reto más complejo de su vida, la paternidad, mientras busca salvar el mundo. Pases hoy (viernes 1): 17:00, 17:30, 18:30, 19:30 y 21:00.",
+      "why": "Incluida para recoger con fidelidad toda la cartelera real de hoy en Kinépolis; aviso editorial: propuesta de animación puramente infantil y familiar.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Vaya tropa",
+      "synopsis": "Comedia española dirigida por Curro Velázquez (93 min). Desesperados tras fracasar con sus cuatro hijos malcriados, Montse y Berto contratan a la implacable y enigmática Teniente Martínez, cuyos métodos extremos pondrán la casa patas arriba. Pases hoy (viernes 1): 17:30, 19:45 y 22:00.",
+      "why": "Comedia ligera de enredos familiares para pasar una tarde relajada de Año Nuevo sin complicaciones.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Perfectos conocidos",
+      "synopsis": "Comedia dramática dirigida por Javier Fesser (112 min), spin-off de «Perfectos desconocidos». Tres generaciones se reúnen en un chalet de las Islas Canarias justo antes de que la erupción de un volcán los deje completamente aislados, desatando confesiones, secretos y rencores. Pases hoy (viernes 1): 17:00, 19:30 y 22:00.",
+      "why": "Humor coral, tensión psicológica y diálogos afilados conducidos por la mirada humana e irónica de Javier Fesser.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Ink. El escándalo es noticia",
+      "synopsis": "Drama periodístico dirigido por Danny Boyle (116 min) en versión original subtitulada. A finales de los años sesenta en Londres, un joven Rupert Murdoch adquiere el decadente tabloide The Sun y se alía con Larry Lamb para revolucionar la prensa británica y levantar los cimientos de su imperio. Pases hoy (viernes 1): 19:30 y 22:15.",
+      "why": "Un retrato electrizante sobre el nacimiento del periodismo sensacionalista moderno y el poder de los medios, dirigido con el ritmo ágil y trepidante de Danny Boyle.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · VOSE",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Jumanji: Mundo abierto",
+      "synopsis": "Aventura dirigida por Jake Kasdan (120 min) que continúa la franquicia: esta vez Jumanji rompe los límites de la consola y traslada su selva y sus desafíos al mundo real. Pases matinales y de sobremesa hoy (viernes 1): 12:15 y 16:00.",
+      "why": "Acción desenfadada y muy dinámica, ideal para desconectar el primer día del año en formato envolvente 4DX o en versión original.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Año cero: El nacimiento de Cristo",
+      "synopsis": "Drama histórico dirigido por Alejandro Monteverde (115 min). La aparición de una estrella sobre Belén y el anuncio de un rey recién nacido desatan la paranoia de Herodes, obligando a María a huir para proteger a su hijo. Pase matinal hoy (viernes 1): 12:45.",
+      "why": "Relato solemne de ambientación bíblica y cuidada factura visual, pensado para una sesión tranquila en pantalla grande.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Puedes verlo todo (You Can See Everything)",
+      "synopsis": "Documental dirigido por Nathan Fielder y Lance Oppenheim (174 min). Semanas antes de ingresar en prisión por el fraude tecnológico de Theranos, Elizabeth Holmes autoriza a un equipo de rodaje a seguirla día y noche, dando pie a una crónica desconcertante sobre el autoengaño y la manipulación. Pase matinal hoy (viernes 1): 11:45.",
+      "why": "Fascinante disección sobre la psicología del poder y la impostura en Silicon Valley, imprescindible si te interesan las investigaciones rigurosas sobre escándalos reales.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Laser Ultra · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune: Parte Tres",
+      "synopsis": "Gran superproducción de ciencia ficción dirigida por Denis Villeneuve (152 min). Casi dos décadas después de su triunfo, Paul Atreides reina en Arrakis asediado por visiones fatales y una compleja conspiración política orquestada por las Bene Gesserit y la Cofradía Espacial. Pases hoy (viernes 1): 11:45, 12:00, 12:15, 15:45, 16:00, 16:15 y 16:30.",
+      "why": "Intriga política, tensión mesiánica y una dimensión visual imponente que explota al máximo las pantallas gigantes IMAX y Laser Ultra.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · 4DX · 3D · ScreenX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Acción y ciencia ficción coral dirigida por Anthony y Joe Russo (151 min) que abre la Fase 6 de Marvel. El ascenso del Doctor Doom como amenaza interdimensional obliga a los héroes a forjar alianzas insólitas para evitar el colapso del multiverso. Pases hoy (viernes 1): 12:15, 12:30, 16:00, 16:15, 16:20, 16:30 y 19:00.",
+      "why": "Puro espectáculo de efectos visuales y entretenimiento de gran escala en salas inmersivas para inaugurar 2027 a toda pantalla.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k10",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "synopsis": "Fantasía animada dirigida por Fawn Veerasunthorn y Jason Hand (110 min). Una adolescente despierta accidentalmente poderes arcanos y viaja a una dimensión mágica habitada por brujas donde descubrirá secretos familiares. Se proyecta junto al corto «Lilo & Scratch». Pases hoy (viernes 1): 12:00 y 16:10.",
+      "why": "Recogida para completar con honestidad la cartelera del cine; se trata de una aventura mágica de corte estrictamente familiar y juvenil.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k11",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "synopsis": "Distopía y suspense dirigida por Francis Lawrence (150 min). Ambientada 24 años antes de la saga central, relata el Segundo Vasallaje de los Veinticinco y la despiadada arena de supervivencia que coronó a un joven Haymitch Abernathy. Pase hoy (viernes 1): 16:15.",
+      "why": "Ideal para los amantes del suspense psicológico y los dilemas éticos propios de los juegos de poder de Panem.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k12",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Drama lírico dirigido por Javier Calvo y Javier Ambrossi (155 min). Entrelaza las vidas de tres hombres en diferentes épocas históricas, unidos por el deseo, el estigma y una obra teatral inconclusa de Federico García Lorca. Pase matinal hoy (viernes 1): 12:00.",
+      "why": "Una de las obras más aclamadas de la cinematografía nacional del último año, perfecta para disfrutar en pantalla grande antes de su paso a plataformas.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Las Bárbaras",
+      "synopsis": "Comedia escrita por Lucía Carballal y dirigida por David Selvas que retrata, desde la ternura y la ironía mordaz, a una generación de mujeres que conquistó su libertad cotidiana en tiempos en que el feminismo ni siquiera se nombraba.",
+      "why": "Dramaturgia adulta e inteligente con diálogos afilados; su temporada en el Infanta Isabel arranca este mes de enero, por lo que conviene planificar entradas.",
+      "place": "Teatro Infanta Isabel (C/ Barquillo, 24, Chueca)",
+      "price": "Desde ~18 € – 35 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/las-barbaras-de-lucia-carballal-en-madrid"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "La cena de los idiotas (en formato musical)",
+      "synopsis": "La emblemática comedia teatral de Francis Veber da el salto inédito al formato musical: una sátira sobre la arrogancia social, los enredos disparatados y la reivindicación de la risa como tabla de salvación frente a las adversidades cotidianas.",
+      "why": "Una relectura musical enérgica y divertida con partituras en directo de un texto clásico que nunca pierde vigencia.",
+      "place": "Madrid (consultar funciones en la cartelera teatral)",
+      "price": "Consultar detalles en el reportaje",
+      "cta": "🎭 Leer entrevista en 20 Minutos ↗",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcmxpNHEzVm5DV2t0ZmI3NEc4ZlE0d1lSekdDdWJUbGp1S1lQWmVuRGlYM2RkUXI4aGpnQThCRE9lVW01dW9UYjh0Qkk1d3UyY2VNNEZzZ2VvdldOcGt3OXBXTVFjUVI2Z0wxdTNDSXZ3MUVraHBxdUM1LUJGNVJOUU5qQWw5UkpCTDNLS1l6MWhaTS1DVEpaelQzV1pMR0FCTFRQYnhoWjVreFZ3aDllYXdtOU40UVRZUloyZ2NHSElvZlB5alN0UUhqenBybU5ObWhaaHR3RzROOF9PYlNPbENISWE2QV81NnJ6U3hUQQ?oc=5"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Aclamada producción británica en clave de concierto pop contemporáneo en la que las seis esposas de Enrique VIII toman la palabra para reescribir su historia personal con sarcasmo brillante y coreografías trepidantes.",
+      "why": "Un espectáculo moderno de ritmo imparable y gran calidad vocal para disfrutar de la Gran Vía madrileña desde una óptica teatral innovadora.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Gran superproducción musical basada en la inmortal obra de Victor Hugo, que narra la persecución implacable del inspector Javert sobre Jean Valjean en la Francia decimonónica con orquesta sinfónica en vivo.",
+      "why": "Uno de los montajes más imponentes y conmovedores de la temporada para quienes aprecian la música teatral en su máxima expresión.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Sesión cómica conducida por Galder Varas que mezcla monólogo estructurado con improvisación espontánea basada en las conversaciones e interacciones con el patio de butacas.",
+      "why": "Risas continuas, complicidad natural y una propuesta descontracturada para pasar una velada de fin de semana con excelente humor.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer entrevista en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-c1",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad: Circo Raluy Legacy",
+      "synopsis": "La emblemática pista circular de Ronda de Atocha acoge a la célebre compañía Raluy Legacy con un montaje navideño de estética nostálgica que aúna acrobacias de riesgo, báscula, equilibrios y comedia fina.",
+      "why": "Un plan adulto y entrañable que rescata la belleza del circo europeo clásico con una puesta en escena mimada hasta el último detalle.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35, Madrid)",
+      "price": "Consultar tarifas en taquilla y web",
+      "cta": "🎪 Entradas en Circo Price ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-c2",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Farra (Lucas Escobedo)",
+      "synopsis": "Encuentro multidisciplinar en el Teatro de la Comedia donde los versos de los clásicos dialogan con el lenguaje acrobático del circo de autor, incorporando números aéreos, malabares líricos y música en vivo.",
+      "why": "Una sugerente combinación entre alta dramaturgia y destreza física para disfrutar del circo desde una perspectiva intelectual y estética.",
+      "place": "Teatro de la Comedia (C/ del Príncipe, 14, Centro)",
+      "price": "Desde ~12 € – 30 €",
+      "cta": "🎪 Entrevista en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/lucas-escobedo-farra-es-un-canto-a-la-vida-y-a-celebrarla"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Reyes Magos",
+      "title": "Las cabalgatas de barrio se adelantan este fin de semana en Madrid",
+      "synopsis": "Varios distritos de la capital inician este sábado y domingo sus tradicionales desfiles de Reyes Magos, con más de 7.000 kilos de caramelos, comitivas vecinales y chocolate con roscón en plazas de barrio para evitar las aglomeraciones del centro.",
+      "why": "Una manera cercana y tranquila de vivir la víspera de Reyes paseando por los barrios madrileños sin atascos ni prisas.",
+      "place": "Distritos de Chamartín, Carabanchel y San Blas-Canillejas (consultar recorridos)",
+      "price": "Acceso libre y gratuito",
+      "cta": "❄️ Ver horarios en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/reyes-magos-adelantan-tres-dias-madrid-cuatro-cabalgatas-7-000/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Drones",
+      "title": "Espectáculo navideño con más de 2.000 drones en el Hipódromo de la Zarzuela",
+      "synopsis": "Cientos de drones luminosos coordinados por ordenador trazan figuras navideñas en el cielo nocturno del Hipódromo mientras suena una partitura sinfónica acompañada por narración dramatizada.",
+      "why": "Paseo al aire libre, sin pirotecnia estruendosa ni tumultos de barullo, pensado para abrigarse bien y disfrutar de una experiencia visual vanguardista.",
+      "place": "Hipódromo de la Zarzuela (Av. del Padre Huidobro, s/n)",
+      "price": "Consultar tarifas en la web del recinto",
+      "cta": "❄️ Ver información en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/skymas-christmas-drone-show-entradas/"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Pista de hielo",
+      "title": "Pista de hielo y nevada al atardecer en Matadero Madrid",
+      "synopsis": "La plaza central del recinto cultural de Legazpi acoge su tradicional superficie helada de 600 metros cuadrados, autómatas recuperados del patrimonio municipal y un efecto de nevada artificial programado cada tarde.",
+      "why": "Entorno amplio a orillas de Madrid Río, ideal para patinar un rato o caminar sin el agobio comercial del núcleo de Sol.",
+      "place": "Matadero Madrid (Plaza de Legazpi, 8, Arganzuela)",
+      "price": "Acceso libre al recinto; pase de patinaje: 6,50 €",
+      "cta": "❄️ Detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎼 Zarzuela de gala",
+      "title": "Conciertos de Zarzuela histórica en los salones del Hotel Wellington",
+      "synopsis": "Los elegantes salones del céntrico hotel del barrio de Salamanca acogen recitales líricos en directo dedicados a romanzas y números legendarios de «La revoltosa» y «El gato montés», conmemorando el legado del género en la ciudad.",
+      "why": "Una experiencia acústica íntima, recogida y muy madrileña para disfrutar de la música sin prisas en un marco de gran belleza.",
+      "place": "Hotel Wellington (C/ de Velázquez, 8, Salamanca, Madrid)",
+      "price": "Consultar fechas y pases en la publicación",
+      "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/hotel-wellington-conciertos-lo-mejor-zarzuela-madrid/"
+    },
+    {
+      "id": "esp-o1",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🏺 Alfarería y cerámica",
+      "title": "Taller de iniciación al torno y modelado cerámico en Lumbre y Barro",
+      "synopsis": "Espacio especializado en el corazón de Chamberí donde aprender las bases del torno alfarero (centrado de pella, levantamiento de cilindros y torneado) y el modelado manual con arcillas de gres. Las sesiones incluyen barro, herramientas, cocción en horno y esmaltado.",
+      "why": "Perfecto para desconectar la mente mediante el trabajo manual con barro y llevarte a casa piezas funcionales hechas por ti.",
+      "place": "Lumbre y Barro (C/ de Gaztambide, 24, Chamberí)",
+      "price": "Consultar modalidades de intensivo y cuotas mensuales",
+      "cta": "🏺 Ver cursos en Lumbre y Barro ↗",
+      "url": "https://www.lumbreybarro.com/"
+    },
+    {
+      "id": "esp-o2",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🧶 Manualidades · Tufting",
+      "title": "Diseño de tapices y alfombras con tufting en Apachucharte",
+      "synopsis": "Taller guiado de tres horas de duración donde manejas la pistola de inserción de lana textil sobre bastidor tensado, aprendiendo técnicas de corte, perfilado de colores y sellado para elaborar alfombras decorativas.",
+      "why": "Una técnica artesanal muy gratificante y sencilla de aprender, sin necesidad de saber dibujar con precisión previa.",
+      "place": "Apachucharte Espacio Artesano (Zona Arganzuela / Retiro)",
+      "price": "Desde ~75 € (incluye bastidor y lanas)",
+      "cta": "🧶 Ver plazas en Apachucharte ↗",
+      "url": "https://www.apachucharte.com/"
+    },
+    {
+      "id": "esp-o3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🕯️ Velas y jabones",
+      "title": "Taller de ceras botánicas y perfumería en Soap & Candles",
+      "synopsis": "Práctica sensorial de dos horas para aprender a fundir y formular ceras de soja vegetal con esencias naturales puras, mechas de algodón y colorantes orgánicos para diseñar velas aromáticas en vaso y pastillas de jabón artesano.",
+      "why": "Un plan sosegado, aromático y creativo para refugiarse del frío invernal y aprender una afición relajante.",
+      "place": "Soap & Candles (Gran Vía, Madrid)",
+      "price": "Desde ~38,99 € por persona (materiales incluidos)",
+      "cta": "🕯️ Reservar en Soap & Candles ↗",
+      "url": "https://soapandcandles.es/"
+    },
+    {
+      "id": "esp-o4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🎭 Curso de teatro",
+      "title": "Iniciación a la expresión dramática e impro en Estudio Teatro Madrid",
+      "synopsis": "Grupos reducidos orientados a adultos que buscan soltarse sobre el escenario mediante dinámicas de escucha activa, proyección vocal, construcción espontánea de escenas e improvisación teatral sin juicio.",
+      "why": "Excelente oportunidad para ganar confianza expresiva, reír en grupo y vivir el proceso actoral de manera distendida.",
+      "place": "Estudio Teatro Madrid (Sede central en Madrid)",
+      "price": "Consultar clase abierta de prueba y matrícula",
+      "cta": "🎭 Ver programa en Estudio Teatro Madrid ↗",
+      "url": "https://estudioteatromadrid.com/"
+    },
+    {
+      "id": "esp-er2",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«White & Black» — X-Door Madrid",
+      "synopsis": "Uno de los juegos más veteranos y aplaudidos de la capital, centrado en el ingenio puro y la lógica colaborativa. Durante una hora deberás descifrar enigmas visuales, mecanismos ocultos y retos encadenados en un espacio lleno de sorpresas donde la observación importa más que la prisa.",
+      "why": "Ideal para disfrutar de la emoción de resolver puzzles inteligentes y bien hilados en un ambiente limpio, elegante y completamente libre de miedo, oscuridad opresiva o sustos.",
+      "place": "X-Door Madrid (Centro, entorno de Gran Vía — confirmar dirección al reservar)",
+      "price": "Desde ~20 € – 32 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver horarios en X-Door Madrid ↗",
+      "url": "https://thexdoormadrid.com/"
+    },
+    {
+      "id": "esp-er3",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Búnker» — Fox in a Box Madrid",
+      "synopsis": "Ambientada en plena Guerra Fría, esta sala te encierra dentro de un centro de mando secreto con 60 minutos por delante para abortar el lanzamiento de un misil nuclear. Combina paneles electrónicos, descifrado de códigos, comunicación en equipo y mecanismos tecnológicos muy bien integrados.",
+      "why": "Perfecta si te engancha la tensión contrarreloj con mucha tecnología y lógica real, sin recurrir jamás a sustos, escenas de terror ni actores dentro de la sala.",
+      "place": "Fox in a Box Madrid (C/ de las Infantas, 25, Centro)",
+      "price": "Desde ~22 € – 35 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Consultar disponibilidad en Fox in a Box ↗",
+      "url": "https://foxinaboxmadrid.com/"
+    },
+    {
+      "id": "esp-g1",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "El duelo dulce de Reyes: Roscón artesano de La Crujiente vs. Galette des Rois de Santana Choux",
+      "synopsis": "La repostería madrileña vive estos días su particular pulso de Reyes entre el segundo clasificado al mejor roscón artesanal de Madrid 2027 (de masa madre con 48 horas de reposo en La Crujiente) y la tradicional Galette des Rois de hojaldre invertido con frangipane elaborada durante 24 horas por Santana Choux.",
+      "why": "Una deliciosa cata comparativa para degustar el dulce rey del invierno en dos de los obradores de autor más reconocidos de la ciudad.",
+      "place": "La Crujiente (Chamberí) y Santana Choux (Salamanca), Madrid",
+      "price": "Porciones individuales desde ~4,50 € / piezas enteras según peso",
+      "cta": "🍽️ Leer comparativa en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/24-horas-de-elaboracion-francesa-frente-a-48-horas-de-reposo-enfrentamos-la-gale/"
+    }
+  ]
+}
