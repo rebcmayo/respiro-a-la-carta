@@ -1,0 +1,1749 @@
+{
+  "meta": {
+    "dateFull": "Sábado, 2 de enero de 2027",
+    "publishTime": "8:00 AM",
+    "seasonKey": "invierno",
+    "seasonIcon": "❄️",
+    "seasonLabel": "Novedades de invierno"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Madrid estrena 2027 respirando el aire más limpio de su historia, mientras suben el agua y los taxis, bajan los impuestos de la vivienda y arrancan las cabalgatas de Reyes en casi todos los barrios."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "Las pensiones y la ayuda mínima para familias vulnerables ya incorporan la subida de 2027, mientras Santiago de Compostela inaugura su Año Santo tras batir su récord histórico de peregrinos."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Estados Unidos e Israel vuelven a bombardear Irán en pleno Año Nuevo y Teherán responde con misiles, reavivando la guerra en Oriente Próximo en una jornada marcada también por la muerte del neurocientífico António Damásio."
+    }
+  ],
+  "funFact": {
+    "category": "Planeta asombroso",
+    "emoji": "🌊",
+    "stat": "0,06 µs",
+    "headline": "Una sola presa en China llegó a frenar ligeramente la rotación de toda la Tierra",
+    "text": "Al llenarse con casi 40 billones de litros de agua retenidos en altura, el embalse de las Tres Gargantas redistribuyó una masa colosal sobre la corteza terrestre. Según cálculos de la NASA, ese cambio bastó para alargar la duración de cada día en 0,06 microsegundos y desplazar el eje del planeta unos dos centímetros.",
+    "analogy": "Es como cuando un patinador sobre hielo estira un poco los brazos hacia fuera: al alejar peso del centro, empieza a girar ligeramente más despacio."
+  },
+  "charts": {
+    "chartAireMadrid": {
+      "title": "📊 Caída del dióxido de nitrógeno en Madrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " %",
+      "labels": [
+        "Respecto a 2019",
+        "Respecto a 2025"
+      ],
+      "values": [
+        37.2,
+        4
+      ],
+      "colors": [
+        "#3f7d58",
+        "#7fb08e"
+      ]
+    },
+    "chartSubidas2027": {
+      "title": "📊 Subidas de prestaciones en 2027",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " %",
+      "labels": [
+        "Pensiones (general)",
+        "Mínimas (mín.)",
+        "Ingreso Mínimo Vital",
+        "Mínimas (máx.)"
+      ],
+      "values": [
+        3.5,
+        8.8,
+        14.1,
+        14.2
+      ],
+      "colors": [
+        "#664891",
+        "#8f5c38",
+        "#b07d4b",
+        "#c99763"
+      ]
+    },
+    "chartNocheviejaMadrid": {
+      "title": "📊 Incidencias de Nochevieja en Madrid",
+      "type": "bar",
+      "horizontal": false,
+      "unit": "",
+      "labels": [
+        "Agresiones",
+        "Intoxicados alcohol",
+        "Accidentes"
+      ],
+      "values": [
+        180,
+        158,
+        37
+      ],
+      "colors": [
+        "#a63d40",
+        "#d48a46",
+        "#5c6f84"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "Madrid respira su aire más limpio en años, pero la meta europea se acerca",
+      "shortSummary": "La capital cierra 2026 con el nivel más bajo de dióxido de nitrógeno de su serie histórica: un 37,2 % menos que en 2019 y un 4 % menos que en 2025. Encadena cinco años cumpliendo la normativa europea de calidad del aire y repite el reconocimiento como Ciudad Arbórea del planeta.",
+      "longTitle": "Mínimo histórico de contaminación en Madrid: por qué 2026 ha marcado el mejor dato de aire limpio en la ciudad",
+      "longLead": "Las estaciones que miden lo que respiramos en las calles madrileñas acaban de cerrar 2026 con el mejor balance desde que existen registros.",
+      "longParagraphs": [
+        "La ciudad de Madrid ha despedido el año con los niveles más bajos de dióxido de nitrógeno (NO₂) —un gas irritante que sale sobre todo de los tubos de escape y daña los pulmones— de toda su serie histórica. En concreto, la caída es del 37,2 % respecto a 2019 y del 4 % si se compara con el dato de 2025.",
+        "Con este resultado, la capital encadena ya cinco años consecutivos cumpliendo los límites que marca la directiva europea de calidad del aire (la norma 2008/50/CE, que fija los topes legales de polución para proteger la salud en la Unión Europea). Además, Madrid vuelve a renovar su reconocimiento como «Ciudad Arbórea del planeta», un distintivo vinculado al cuidado y la gestión del arbolado urbano.",
+        "<h4 class=\"article-subhead\">Qué hay detrás de estas cifras</h4>",
+        "En la práctica, esta reducción sostenida refleja el descenso de uno de los principales contaminantes urbanos ligados al tráfico. La comparación con 2019 sirve como termómetro de referencia porque fue el último año completo anterior a la pandemia y a la transformación reciente de los hábitos de movilidad y del parque de vehículos en la capital.",
+        "Desde el área municipal de Urbanismo, Medio Ambiente y Movilidad, encabezada por Borja Carabante, se destaca precisamente la continuidad de esta tendencia a la baja un año más, frente a ejercicios anteriores en los que Madrid sí tuvo dificultades para ajustarse a las exigencias de Bruselas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Respirar menos NO₂ reduce la irritación de las vías respiratorias y el riesgo asociado a enfermedades cardiovasculares y pulmonares, sobre todo en niños, mayores y personas con asma. Aunque cumplir cinco años seguidos supone un respiro tanto sanitario como regulatorio, el reto para las grandes capitales europeas no desaparece: mantener la mejora de forma estable mientras la ciudad sigue creciendo en actividad y desplazamientos."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el NO₂ y quién pone las notas al aire de Madrid",
+        "text": "El dióxido de nitrógeno (NO₂) es un gas contaminante que se genera principalmente al quemar combustible en coches, furgonetas y calefacciones. Para evitar que cada ciudad fije sus propias reglas, la Unión Europea aprueba directivas —normas comunes obligatorias— que establecen un límite máximo anual: si un país lo supera durante años, Bruselas puede llevarlo ante los tribunales e imponerle multas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Borja Carabante",
+          "role": "Delegado de Urbanismo, Medio Ambiente y Movilidad del Ayuntamiento de Madrid",
+          "desc": "Responsable municipal de las políticas de calidad del aire, tráfico y arbolado en la capital; aparece en el balance de cierre de 2026.",
+          "wiki": "https://es.wikipedia.org/wiki/Borja_Carabante"
+        }
+      ],
+      "moreContext": "<p><strong>El dato de referencia:</strong> la directiva europea citada (2008/50/CE) es el marco legal vigente que mide la calidad del aire en toda la Unión Europea. Cumplirla durante cinco años seguidos significa que, de 2022 a 2026, Madrid se ha mantenido dentro de esos topes de NO₂.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Mejor calidad del aire en 2026",
+          "url": "https://www.elmundo.es/madrid/2027/01/01/6b3782d3e85ece51198b4570.html"
+        },
+        {
+          "name": "ABC Madrid — Reducción del 37 % respecto a 2019",
+          "url": "https://www.abc.es/espana/madrid/madrid-reduce-contaminacion-respecto-2019-20270101171720-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988005565791.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "chartId": "chartAireMadrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "Agua y taxis más caros, menos impuestos en vivienda e IBI: así arranca 2027 en tu bolsillo madrileño",
+      "shortSummary": "El nuevo año trae una factura de cal y otra de arena en la Comunidad de Madrid. Sube un 3 % el recibo del agua del Canal de Isabel II y se encarecen los taxis, pero bajan los impuestos para comprar casa siendo menor de 40 años, los vecinos de la capital pagan el IBI mínimo legal y hay alivios para los afectados por los incendios de la Sierra Oeste.",
+      "longTitle": "Cara y cruz en la cartera madrileña: qué baja y qué sube desde este enero en impuestos, agua y taxis",
+      "longLead": "Cambiar de calendario siempre pasa factura, y en Madrid 2027 llega con alivio en varios impuestos locales y autonómicos, pero con subidas en servicios cotidianos como el agua y el taxi.",
+      "longParagraphs": [
+        "La subida más constante para casi todos los hogares está en el grifo. Desde este enero, el recibo del agua que gestiona el Canal de Isabel II —la empresa pública encargada de abastecer a la región— sube un 3 %. No es una medida improvisada: se trata de la tercera actualización de las seis subidas anuales programadas hasta 2030.",
+        "Ese calendario de revisiones tarifarias se aprobó en 2025 con el objetivo de financiar inversiones estratégicas en la red de agua durante toda la década. Junto al abastecimiento, el estreno de año también llega con tarifas más altas en los taxis.",
+        "<h4 class=\"article-subhead\">Dónde llegan los descuentos</h4>",
+        "En la columna del ahorro destacan tres rebajas fiscales. Por un lado, será más barato comprar una vivienda para los menores de 40 años, gracias a los ajustes tributarios vigentes desde el cambio de año en la región.",
+        "Por otro lado, quienes tienen una propiedad en la ciudad de Madrid pagarán el IBI (el Impuesto sobre Bienes Inmuebles, la tasa anual que cobra el Ayuntamiento por tener una casa, un local o un garaje) en el mínimo que permite la ley. También habrá ventajas fiscales específicas para las personas afectadas por los incendios registrados en la Sierra Oeste.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El balance final en cada economía doméstica dependerá de si eres propietario, si estás buscando comprar tu primera vivienda o de cuánto consumas en casa y en transporte. A medio plazo, las familias ya pueden contar en su presupuesto anual con que el recibo del agua seguirá actualizándose cada enero hasta completar las seis revisiones pactadas en 2030."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el IBI y por qué sube el agua por calendario",
+        "text": "El IBI es un impuesto municipal que pagan todos los dueños de inmuebles según el valor catastral de su casa; la ley estatal fija una horquilla (un mínimo y un máximo) y cada Ayuntamiento decide en qué punto colocarse. El agua, en cambio, funciona con una tarifa regulada: en vez de cambiar cada día como la luz, el Canal de Isabel II pacta con antelación un calendario plurianual para costear infraestructuras, depuradoras y mantenimiento de tuberías."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El calendario del agua:</strong> el ciclo actual de revisiones de precios del Canal de Isabel II fue aprobado en 2025 y contempla seis actualizaciones progresivas hasta 2030. La de 2027, del 3 %, marca exactamente el ecuador de ese plan.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Rebajas fiscales y subidas de 2027",
+          "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — La factura del agua sube un 3 %",
+          "url": "https://www.20minutos.es/madrid/factura-agua-sube-un-3-madrid-2027-es-tercera-actualizacion-precio-las-seis-programadas-hasta-2030_7079427_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/01/1521788265-RZkB3eGNTYTbF7cxrh5L5qM-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Atascos y quejas en Latina por el túnel de la A-5: el Ayuntamiento promete abrir nuevos carriles",
+      "shortSummary": "Las obras del soterramiento de la A-5 han desatado la indignación vecinal y de la oposición por el colapso en superficie, que afecta a autobuses y emergencias. El Gobierno municipal admite que el trazado actual no es definitivo y anuncia que ampliará a dos carriles el vial de Boadilla y habilitará otros dos desde la calle Yébenes.",
+      "longTitle": "Cuello de botella junto a la A-5 en Latina: por qué se ha atascado la obra estrella y cómo piensa arreglarlo el Ayuntamiento",
+      "longLead": "Cruzar en coche o autobús la zona en obras de la A-5 en Latina se ha convertido en una prueba de paciencia para los vecinos, y el malestar ya se ha colado de lleno en el debate político de la capital.",
+      "longParagraphs": [
+        "En las últimas semanas, la falta de accesos cómodos al túnel de la A-5 y la eliminación de carriles en superficie han provocado fuertes embotellamientos en el barrio. Según denuncian asociaciones vecinales y grupos de la oposición, la congestión no solo complica la vida diaria de los residentes, sino que está entorpeciendo el paso de los autobuses públicos e incluso de los servicios de emergencias.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La obra de la A-5 es el mayor proyecto urbanístico en marcha del equipo del alcalde José Luis Martínez-Almeida: consiste en meter bajo tierra el tráfico de la autovía de Extremadura a su paso por el distrito de Latina para liberar la superficie. Sin embargo, mientras avanzan los trabajos, el reparto provisional de carriles en la parte superior ha abierto una brecha entre lo que esperaban los barrios afectados y lo que ocurre en la calle.",
+        "Las voces críticas califican el diseño actual de «despropósito» y sostienen que el proyecto se modificó pensando «en quien vive fuera de Madrid y no en sus habitantes», al reducir espacio para los movimientos locales dentro de Latina.",
+        "<h4 class=\"article-subhead\">La respuesta del Ayuntamiento</h4>",
+        "Desde el Gobierno municipal insisten en que la configuración actual de la superficie todavía no es definitiva y anuncian «obras que mejorarán la circulación». En concreto, el Ayuntamiento prevé actuar de forma progresiva con dos retoques: ampliar a dos carriles el vial de Boadilla y habilitar otros dos carriles desde la calle Yébenes para aliviar la presión del tráfico.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El pulso por la A-5 ilustra el dilema clásico de las grandes transformaciones urbanas: cómo hacer una obra de largo recorrido sin asfixiar durante años la movilidad diaria del barrio que la rodea. El éxito de estos nuevos carriles marcará si las protestas vecinales remiten o si el atasco sigue persiguiendo al Ejecutivo municipal en 2027."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el soterramiento de una autovía",
+        "text": "Soterrar una carretera significa construir un túnel largo por debajo del trazado actual para desviar los coches bajo tierra y reducir el ruido y la barrera física en el barrio. Durante la transición, sin embargo, los carriles en superficie se recortan y los enlaces provisionales suelen provocar cuellos de botella en los cruces y accesos locales."
+      },
+      "whoIsWho": [
+        {
+          "name": "José Luis Martínez-Almeida",
+          "role": "Alcalde de Madrid",
+          "desc": "Regidor de la capital y principal impulsor del proyecto de soterramiento de la A-5, cuestionado por vecinos y oposición ante los atascos en superficie.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Mart%C3%ADnez-Almeida"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Quejas por el tráfico en Latina",
+          "url": "https://www.eldiario.es/madrid/somos/almeida-atasca-gran-obra-falta-accesos-tunel-5-genera-desproposito-trafico-latina_1_13764343.html"
+        },
+        {
+          "name": "20minutos Madrid — Nuevos carriles en Boadilla y Yébenes",
+          "url": "https://www.20minutos.es/madrid/superficie-5-ampliara-dos-carriles-vial-boadilla-habilitara-otros-dos-desde-calle-yebenes-para-mejorar-circulacion_7079447_0.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/8e5dfbf0-35e0-47c6-8817-672f5ca24014_16-9-discover-aspect-ratio_default_0_x205y237.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Rescate al límite en Peñalara: una «seta de nieve» salvó a dos jóvenes atrapados en plena ventisca de Nochevieja",
+      "shortSummary": "Dos excursionistas de 19 años tuvieron que ser evacuados por la Guardia Civil de Montaña y los Bomberos de la Comunidad de Madrid tras subir a la zona de Peñalara y Claveres (Rascafría) pese a los avisos por temporal. Él frenó su caída gracias a un bloque compacto de nieve y ella quedó inmovilizada en una pared escarpada hasta las 22:00 horas.",
+      "longTitle": "Una Nochevieja al borde del vacío en la sierra de Madrid: así fue el rescate «in extremis» de dos jóvenes en Peñalara",
+      "longLead": "Mientras la mayoría preparaba las uvas en casa, una pareja de 19 años quedó atrapada en una zona escarpada de la sierra de Guadarrama en medio de una ventisca.",
+      "longParagraphs": [
+        "El incidente ocurrió el 31 de diciembre en el entorno del pico Peñalara y la zona de Claveres, en el término municipal de Rascafría, pese a las continuas advertencias de las autoridades por las condiciones adversas del temporal. Los dos jóvenes sufrieron un accidente en una ladera muy abrupta y tuvieron que pedir auxilio.",
+        "La situación era especialmente delicada. El chico había logrado frenar su caída gracias a una «seta de nieve» —una formación compacta de nieve endurecida y hielo que sobresale en la montaña y actuó como tope accidental—, mientras que la joven permanecía en una zona elevada y muy escarpada, sin posibilidad de moverse por el riesgo evidente de precipitarse al vacío.",
+        "<h4 class=\"article-subhead\">Un operativo a contrarreloj en la noche más fría</h4>",
+        "Hasta el lugar se desplazaron efectivos del servicio de Montaña de la Guardia Civil y de los Bomberos de la Comunidad de Madrid. Con viento, poca visibilidad y terreno helado, la evacuación se prolongó durante horas hasta completarse alrededor de las 22:00, justo dos horas antes de la entrada en 2027.",
+        "El rescate vuelve a poner sobre la mesa una advertencia recurrente de los equipos de emergencias en invierno: en la sierra de Guadarrama, un cambio de tiempo o una placa de hielo pueden convertir una ruta conocida en una trampa mortal incluso para excursionistas jóvenes y en buena forma."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Quién actúa en estos casos:</strong> en la Comunidad de Madrid, los rescates en alta montaña se coordinan entre el grupo especializado de Montaña de la Guardia Civil (GREIM) y los Bomberos regionales, preparados para intervenir con frío extremo, nieve y terreno vertical.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Rescate en Peñalara en Nochevieja",
+          "url": "https://www.elmundo.es/madrid/2027/01/01/6b378a0b21efa0a6408b456f.html"
+        },
+        {
+          "name": "ABC Madrid — Pareja rescatada bajo la ventisca",
+          "url": "https://www.abc.es/espana/madrid/rescatadas-dos-personas-bajo-condiciones-adversas-ventisca-20270101155834-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — Evacuación finalizada a las 22:00",
+          "url": "https://www.20minutos.es/madrid/rescatan-dos-jovenes-atrapados-una-zona-escarpada-un-los-picos-sierra-guadarrama-durante-nochevieja_7079625_0.html"
+        }
+      ],
+      "image": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/madrid.xml",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Menos llamadas al 112 y 33 toneladas de basura en Sol: la radiografía de la Nochevieja en Madrid",
+      "shortSummary": "La región despide el fin de año con 2.737 llamadas al 112 (un 10,9 % menos que hace un año), pero con una víctima mortal en carretera, 37 accidentes, 180 agresiones y 158 intoxicados por alcohol. En la capital, la Policía Municipal gestionó 1.268 incidencias sin heridos graves en reyertas y los servicios de limpieza retiraron 33.350 kilos de residuos en Sol.",
+      "longTitle": "La resaca de las uvas en cifras: qué dejó realmente la noche de Fin de Año en Madrid",
+      "longLead": "Entre las campanadas en la Puerta del Sol y la mañana del 1 de enero, los servicios de emergencias y limpieza midieron el pulso de una noche multitudinaria que dejó menos llamadas globales que el año pasado, aunque con un fallecido en carretera.",
+      "longParagraphs": [
+        "Para entender bien el balance conviene separar dos fotos distintas: la de toda la Comunidad de Madrid, que recoge el teléfono único de Emergencias 112, y la de la capital, que contabilizan la Policía Municipal y los Bomberos del Ayuntamiento.",
+        "En el conjunto de la región, hasta las 09:00 horas del día 1, el 112 atendió 2.737 llamadas, lo que supone un descenso del 10,9 % respecto a la Nochevieja anterior. En ese cómputo regional figuran una muerte en carretera, 37 accidentes de tráfico, 180 agresiones y 158 personas atendidas por intoxicación etílica.",
+        "<h4 class=\"article-subhead\">Normalidad en el centro y toneladas de limpieza</h4>",
+        "En el término municipal de Madrid, la Policía Municipal gestionó 1.268 incidencias a lo largo de la noche —entre ellas 45 intoxicaciones etílicas y varias decenas de reyertas sin heridos graves—, mientras que los bomberos completaron 78 intervenciones. Tanto las campanadas en la Puerta del Sol como la tradicional carrera de fin de año en Vallecas se desarrollaron con normalidad.",
+        "Cuando se vaciaron las calles llegó el turno de las máquinas de limpieza. Solo en la Puerta del Sol y su entorno se retiraron 33.350 kilos de basura, una cifra inferior a la registrada el año anterior. A ese volumen se sumaron los 7.080 kilos de residuos recogidos tras el paso de la multitudinaria carrera popular de Nochevieja."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Por qué bailan los números entre titulares:</strong> el 112 suma avisos sanitarios, de tráfico y policiales de todos los municipios madrileños (por eso registra 158 intoxicaciones etílicas), mientras que el parte de la Policía Municipal solo refleja las actuaciones propias en la ciudad de Madrid (45).</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Balance en la capital",
+          "url": "https://www.elmundo.es/madrid/2027/01/01/6b377ebefdddff2c318b4573.html"
+        },
+        {
+          "name": "20minutos Madrid — Balance regional del 112",
+          "url": "https://www.20minutos.es/madrid/balance-nochevieja-deja-madrid-una-muerte-carretera-37-accidentes-trafico-180-agresiones-158-intoxicados-por-alcohol_7079610_0.html"
+        },
+        {
+          "name": "20minutos Madrid — Residuos en la Puerta del Sol",
+          "url": "https://www.20minutos.es/madrid/celebracion-nochevieja-deja-33-350-kilos-basura-puerta-sol-sus-calles-aledanas_7079628_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987993145681.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "chartId": "chartNocheviejaMadrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Arrancan hoy las cabalgatas de Reyes en Madrid: cuatro días de desfiles en 20 de los 21 distritos",
+      "shortSummary": "Desde este sábado 2 hasta el martes 5 de enero, Melchor, Gaspar y Baltasar recorrerán casi todos los barrios de la capital con cortes de tráfico puntuales y desvíos de autobuses. La gran cabalgata central saldrá el martes 5 desde la plaza de San Juan de la Cruz hasta Cibeles.",
+      "longTitle": "Mapa práctico para sobrevivir (y disfrutar) de las cabalgatas de Reyes en Madrid desde hoy hasta el martes",
+      "longLead": "El calendario navideño entra en su recta final en la capital: a partir de este mismo sábado empiezan a desplegarse las cabalgatas de barrio que modificarán calles y rutas durante cuatro jornadas.",
+      "longParagraphs": [
+        "Entre el 2 y el 5 de enero, las comitivas de Melchor, Gaspar y Baltasar pasarán por 20 de los 21 distritos de Madrid. Aunque el foco mediático suele centrarse en el gran desfile del día 5 por el centro, el grueso de los recorridos locales se reparte a lo largo de este fin de semana y el lunes para acercar la cita a los distintos barrios.",
+        "<h4 class=\"article-subhead\">La cita grande del martes 5</h4>",
+        "El plato fuerte llegará el martes 5 de enero con la gran cabalgata central, que mantendrá el eje clásico desde la plaza de San Juan de la Cruz hasta la plaza de Cibeles. Quienes tengan que cruzar el paseo de la Castellana o el centro esa tarde —o moverse por los distritos afectados desde hoy— conviene que consulten previamente su itinerario concreto y los horarios de paso para evitar cortes imprevistos.",
+        "El tiempo, además, ofrece una tregua tras un domingo pasado por agua: la previsión apunta a que la tarde del 5 de enero estará seca aunque fría y con posibles nieblas al caer la noche, así que tocará abrigarse bien si decides salir a ver pasar las carrozas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Recorridos, fechas y horarios",
+          "url": "https://www.eldiario.es/madrid/somos/agenda/cabalgatas-reyes-2027-madrid-distritos-recorridos-fechas-horarios_1_13712177.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/48414603-c745-4d51-b510-f26e5d5258c5_16-9-discover-aspect-ratio_default_0_x615y318.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "El Escorial salva de la ruina su joya más antigua: la iglesia medieval de Navalquejigo, del siglo XIII",
+      "shortSummary": "El Ayuntamiento de El Escorial ha invertido cerca de 200.000 euros en rehabilitar la iglesia de Navalquejigo, el monumento más antiguo de la localidad. Levantada en el siglo XIII, llevaba tiempo amenazada por el deterioro y vuelve ahora a ponerse en valor como patrimonio de la sierra.",
+      "longTitle": "Segunda vida para ocho siglos de piedra: así ha rescatado El Escorial la iglesia medieval de Navalquejigo",
+      "longLead": "Mucho antes de que Felipe II levantara el célebre monasterio de El Escorial, la historia de la zona ya se escribía entre los muros de una pequeña iglesia del siglo XIII que ahora esquiva la ruina.",
+      "longParagraphs": [
+        "El Ayuntamiento de El Escorial ha concluido la intervención para rescatar del deterioro la iglesia medieval de Navalquejigo, considerada el monumento más antiguo del municipio. Para frenar su degradación y asegurar su rehabilitación, el Consistorio ha destinado cerca de 200.000 euros.",
+        "<h4 class=\"article-subhead\">Un tesoro menos conocido que el monasterio</h4>",
+        "Aunque el foco turístico de la localidad suele concentrarse en el monasterio del siglo XVI, Navalquejigo conserva una huella mucho más antigua: la de las poblaciones rurales medievales que se asentaron en las estribaciones de la sierra de Guadarrama tres siglos antes.",
+        "Salvar pequeños enclaves como este evita que el patrimonio local desaparezca por simple abandono o falta de mantenimiento, y suma un nuevo atractivo histórico para quienes disfrutan escapándose a descubrir la historia menos evidente de la Comunidad de Madrid."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Rehabilitación de Navalquejigo",
+          "url": "https://www.elmundo.es/madrid/2027/01/01/6b3703c9e9cf4a65158b456d.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987675618557.png",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Sábado nuboso y frío en Madrid (7 °C, sensación de 3 °C); mañana llegan chubascos",
+      "shortSummary": "Cielo nuboso hoy en Madrid, sin lluvia y con nivel verde de AEMET. La temperatura se moverá entre 6 °C y 11 °C, con viento moderado de 17 km/h que rebaja la sensación térmica hasta los 3 °C. Mañana domingo se espera un 80 % de probabilidad de lluvia antes de dar paso a una semana de Reyes seca y con nieblas.",
+      "longTitle": "El tiempo en Madrid: sábado gris y desapacible antes de un domingo de paraguas y una semana de nieblas",
+      "longLead": "Hoy se puede salir sin paraguas, pero no sin buen abrigo: el viento de 17 km/h deja una sensación térmica de 3 °C bajo un cielo cubierto.",
+      "longParagraphs": [
+        "Este sábado 2 de enero Madrid amanece con cielos nubosos, 7 °C de temperatura actual y una sensación real de 3 °C por culpa del viento. Los termómetros oscilarán entre 6 °C de mínima y 11 °C de máxima, sin lluvia prevista (0 mm) y sin alertas activas de AEMET (nivel verde).",
+        "Para organizar el resto del fin de semana y el puente de Reyes: mañana domingo 3 habrá que sacar el paraguas (80 % de probabilidad de lluvia, 10 °C / 5 °C). El lunes 4 mejora hasta los 14 °C / 7 °C (solo un 8 % de lluvia) y, tanto para la cabalgata del martes 5 como para el día de Reyes del miércoles 6, se esperan jornadas secas (0 % de lluvia) pero con niebla y madrugadas frías de 0 °C (máximas de 13 °C). Jueves y viernes seguirán en la misma línea de niebla y frío (11 °C / 1 °C)."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "7°C",
+        "nowIcon": "☁️",
+        "nowCondition": "Nuboso",
+        "feelsLike": "3°C",
+        "maxTemp": "11°C",
+        "minTemp": "6°C",
+        "rain": "0 mm",
+        "wind": "17 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Dom 3",
+            "icon": "🌦️",
+            "max": "10°",
+            "min": "5°",
+            "rain": "80%"
+          },
+          {
+            "day": "Lun 4",
+            "icon": "☁️",
+            "max": "14°",
+            "min": "7°",
+            "rain": "8%"
+          },
+          {
+            "day": "Mar 5",
+            "icon": "🌫️",
+            "max": "13°",
+            "min": "0°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mié 6",
+            "icon": "🌫️",
+            "max": "13°",
+            "min": "0°",
+            "rain": "0%"
+          },
+          {
+            "day": "Jue 7",
+            "icon": "🌫️",
+            "max": "11°",
+            "min": "1°",
+            "rain": "0%"
+          },
+          {
+            "day": "Vie 8",
+            "icon": "🌫️",
+            "max": "11°",
+            "min": "1°",
+            "rain": "0%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "Santiago abre la Puerta Santa y estrena el Xacobeo 2027 tras un año de récord",
+      "shortSummary": "Cientos de personas madrugaron para cruzar la recién abierta Puerta del Perdón de la catedral compostelana, mientras la ciudad se prepara para un Año Santo —el que llega cuando el 25 de julio cae en domingo— tras cerrar 2026 con la cifra histórica de 575.000 compostelas entregadas.",
+      "longTitle": "La Puerta Santa vuelve a abrirse en Santiago: así arranca el Xacobeo 2027 tras un año de récord en el Camino",
+      "longLead": "Colas desde primera hora, una Praza da Quintana abarrotada y un espectáculo de luces sobre la fachada de la catedral han dado la bienvenida al Año Santo 2027. Galicia llega a su gran cita con 575.000 peregrinos certificados el año pasado.",
+      "longParagraphs": [
+        "No es una puerta cualquiera: normalmente permanece cerrada a cal y canto durante años y solo se abre en ocasiones muy contadas. Con la entrada en 2027, cientos de personas madrugaron este 1 de enero para ser de las primeras en atravesar la Puerta del Perdón —también llamada Puerta Santa— de la catedral de Santiago de Compostela, un gesto que horas antes ya había congregado a una multitud llegada de distintos países en la Praza da Quintana.",
+        "<h4 class=\"article-subhead\">Qué es exactamente un Xacobeo (si no recuerdas cuándo toca)</h4>",
+        "El Año Santo Compostelano, conocido popularmente como Xacobeo, no se celebra todos los años. Solo ocurre cuando el día de Santiago Apóstol —el 25 de julio— coincide en domingo, algo que sucede en 2027 y que habitualmente sigue un ciclo de 6, 5, 6 y 11 años. Durante ese año, la Iglesia católica concede la llamada indulgencia plenaria —un perdón espiritual ligado a la peregrinación— a quienes cumplan una serie de ritos tradicionales tras visitar la tumba del apóstol.",
+        "<h4 class=\"article-subhead\">Un listón ya altísimo y luces sobre la piedra</h4>",
+        "Galicia estrena esta etapa con el Camino de Santiago en plena forma: 2026 cerró con un récord de 575.000 compostelas, que es el documento oficial que acredita haber completado la peregrinación. Para arropar el arranque del Xacobeo, la ciudad ha sumado un espectáculo de «videomapping» —proyecciones audiovisuales diseñadas para encajar con la arquitectura real de la fachada catedralicia— durante las noches del 1, 2 y 3 de enero.",
+        "<h4 class=\"article-subhead\">Por qué importa para Galicia</h4>",
+        "Más allá de su significado religioso y cultural, el Xacobeo es un motor turístico y económico de primer orden para toda la comunidad. Las ciudades y pueblos atravesados por las rutas jacobeas afrontan ahora doce meses clave para gestionar la llegada de visitantes sin saturar el casco histórico de Santiago y repartir su impacto por toda Galicia."
+      ],
+      "beginnerBox": {
+        "title": "Compostela, Puerta Santa y Xacobeo en tres pinceladas",
+        "text": "La «compostela» es el certificado que entrega la Oficina del Peregrino a quien recorre al menos 100 kilómetros a pie o a caballo (o 200 en bicicleta) hasta Santiago. La Puerta Santa, situada en la Praza da Quintana, solo se abre durante el Año Santo, que se celebra cuando el 25 de julio cae en domingo, como ocurre en 2027."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cuándo ver el espectáculo de luces:</strong> Según la programación difundida, el «videomapping» en la fachada de la catedral de Santiago se repite los días 1, 2 y 3 de enero, con cuatro pases cada noche: a las 21.00, 21.30, 22.00 y 22.30 horas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Galicia abre un año santo para deslumbrar",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2027/01/01/galicia-abre-ano-santo-deslumbrar/00031798827814796142325.htm"
+        },
+        {
+          "name": "Atlántico Diario — Empieza el Xacobeo 2027 con la apertura de la Puerta Santa",
+          "url": "https://www.atlantico.net/galicia/empieza-xacobeo-2027-apertura-puerta_1_20261231-4547843.html"
+        },
+        {
+          "name": "Atlántico Diario — Un videomapping da la bienvenida al Xacobeo 27",
+          "url": "https://www.atlantico.net/galicia/videomapping-fachada-catedral-santiago-xacobeo_1_20270101-4548359.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/y6mmGdK3yOX55eKM57hAhj9wzPQ=/768x/2027/01/01/00121798798261706447313/Foto/s_20270101_104717020.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Tarjetas telefónicas de Hong Kong: la nueva pista que une a Miñanco y Pérez Lago",
+      "shortSummary": "Las fuerzas antidroga han detectado un nuevo nexo entre Sito Miñanco y Pérez Lago, dos nombres históricos vinculados al narcotráfico en las Rías Baixas: el uso de tarjetas telefónicas de Hong Kong y los viajes a Madrid para conseguir móviles y equipos por satélite.",
+      "longTitle": "Móviles opacos y tarjetas de Hong Kong: la pista tecnológica que vuelve a cruzar a Miñanco y Pérez Lago",
+      "longLead": "Ni siquiera las redes más veteranas pueden operar hoy sin comunicarse, y ahí es donde las unidades antidroga buscan el rastro. La investigación ha documentado el uso de tarjetas telefónicas de Hong Kong como otro vínculo entre Sito Miñanco y Pérez Lago.",
+      "longParagraphs": [
+        "Según revela hoy La Voz de Galicia, los investigadores especializados en la lucha contra el narcotráfico han encontrado una nueva conexión entre Sito Miñanco y Pérez Lago: ambos aparecen relacionados con el uso de tarjetas telefónicas emitidas en Hong Kong. Además, las fuerzas antidroga documentaron desplazamientos a Madrid vinculados a Cambados para hacerse con terminales y dispositivos de comunicación por satélite.",
+        "<h4 class=\"article-subhead\">De qué va esto (quiénes son y por qué salen en las noticias)</h4>",
+        "Los nombres de Sito Miñanco (originario de Cambados, en Pontevedra) y Pérez Lago (vinculado a la misma comarca de O Salnés) forman parte de la historia más conocida del narcotráfico en las Rías Baixas, con largas investigaciones policiales y judiciales a sus espaldas desde hace décadas. Cuando los investigadores siguen este tipo de redes hoy en día, no solo rastrean barcos o cargamentos: analizan cómo se coordinan a distancia sus supuestos integrantes y qué conexiones mantienen entre sí.",
+        "<h4 class=\"article-subhead\">Por qué usan tarjetas extranjeras y teléfonos por satélite</h4>",
+        "En las investigaciones contra el crimen organizado, un móvil español corriente comprado a nombre propio es fácil de identificar y de intervenir con autorización judicial. Por eso, las redes suelen recurrir a tarjetas SIM extranjeras —como las de Hong Kong— y a terminales satelitales, que permiten hablar lejos de la cobertura móvil convencional (por ejemplo, en alta mar) e intentan dificultar el rastreo policial.",
+        "<h4 class=\"article-subhead\">Por qué importa este hallazgo</h4>",
+        "Para los agentes antidroga, demostrar que distintas personas utilizan los mismos proveedores o sistemas poco comunes de comunicación resulta clave: ayuda a dibujar la estructura completa de una red y a aportar pruebas ante los tribunales sobre si existió coordinación entre unos y otros."
+      ],
+      "beginnerBox": {
+        "title": "Qué es un teléfono satelital (y por qué lo vigila la policía)",
+        "text": "Un móvil normal depende de las antenas terrestres de tu compañía; si te adentras en el océano, te quedas sin señal. Un teléfono por satélite conecta directamente con satélites en órbita, funciona en mitad del mar y suele emplearse tanto en navegación legal como en operaciones clandestinas que buscan comunicarse lejos de las antenas convencionales."
+      },
+      "whoIsWho": [
+        {
+          "name": "Sito Miñanco (José Ramón Prado Bugallo)",
+          "role": "Histórico del narcotráfico en Galicia",
+          "desc": "Nacido en Cambados (Pontevedra), su nombre lleva décadas ligado a grandes investigaciones antidroga en España y aparece hoy en el análisis policial sobre el uso de tarjetas telefónicas de Hong Kong.",
+          "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+        },
+        {
+          "name": "David Pérez Lago",
+          "role": "Vinculado a causas antidroga en las Rías Baixas",
+          "desc": "Figura conocida en el historial judicial del narcotráfico en la comarca de O Salnés; las fuerzas antidroga señalan hoy el uso de tarjetas telefónicas de Hong Kong como otro nexo con Miñanco.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>El papel del rastreo técnico:</strong> A diferencia de las grandes redadas en puertos o almacenes, buena parte del trabajo antidroga actual se cocina en silencio durante meses analizando viajes, compras de dispositivos y registros de comunicaciones.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Tarjetas telefónicas de Hong Kong, otro nexo entre Miñanco y Pérez Lago",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2027/01/02/uso-tarjetas-telefonicas-hong-kong-nexo-minanco-perez-lago/0003_202701G2P8991.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/nL-CM-OZFPGbdJNBolsnWldDnHw=/768x/2027/01/01/00121798833662691440348/Foto/b_20261229_151251000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "Más de 90.000 jabalíes y 4.000 accidentes al año: Galicia facilitará vender su carne",
+      "shortSummary": "Con unos 11 choques diarios en las carreteras gallegas provocados por jabalíes, la Xunta prepara facilidades para comercializar su carne como una vía más para frenar la sobrepoblación de estos animales y aliviar los daños en el rural.",
+      "longTitle": "Un problema de 90.000 animales en los montes gallegos: la Xunta busca frenar al jabalí facilitando la venta de su carne",
+      "longLead": "Quien conduce de noche por una carretera secundaria en Galicia lo sabe bien: encontrarse con un jabalí en mitad del asfalto dejó de ser una rareza. Ahora, la Xunta quiere facilitar la salida comercial de su carne para ayudar a controlar la población.",
+      "longParagraphs": [
+        "Las cifras ayudan a entender por qué este asunto ha pasado de ser una queja rural a un problema de seguridad vial diaria. En Galicia viven actualmente más de 90.000 jabalíes y estos animales provocan cerca de 4.000 accidentes de tráfico al año —una media de casi once percances cada día—, además de destrozar cosechas en fincas agrícolas.",
+        "<h4 class=\"article-subhead\">Qué planea hacer la Xunta</h4>",
+        "Ante el crecimiento descontrolado de esta especie, el Gobierno gallego facilitará la venta de carne de jabalí. La idea es dar una salida regulada y útil al animal abatido durante las cacerías autorizadas, de modo que exista un incentivo económico y logístico que ayude a mantener las poblaciones bajo control en lugar de convertir la gestión de esos animales en un problema adicional para los cotos de caza.",
+        "<h4 class=\"article-subhead\">De qué va este debate</h4>",
+        "La sobrepoblación de fauna salvaje lleva años generando un difícil equilibrio entre el campo, la carretera y la conservación. En gran parte del monte gallego apenas hay depredadores naturales suficientes y la expansión del matorral tras el abandono de fincas agrícolas ofrece refugio y alimento a los jabalíes, que se reproducen con rapidez y cada vez se acercan más a las zonas urbanas.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué cambia ahora)</h4>",
+        "Si la comercialización de carne de caza se agiliza —siempre sujeta a controles sanitarios para garantizar que es apta para el consumo humano—, el sector cárnico y la restauración ganan un producto local regulado y el rural suma una herramienta más para reducir los choques en carretera y las pérdidas en cultivos."
+      ],
+      "beginnerBox": {
+        "title": "Por qué no se puede vender carne de caza sin más",
+        "text": "A diferencia del cerdo de granja, un jabalí salvaje puede portar parásitos o enfermedades como la triquinosis. Por eso la carne de caza destinada a venderse al público requiere inspecciones veterinarias y trazabilidad —saber exactamente de dónde salió cada pieza— antes de llegar a carnicerías o restaurantes."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El dato en perspectiva:</strong> 4.000 siniestros anuales por jabalí equivalen a unos 77 accidentes a la semana en las vías gallegas, con riesgo directo para conductores y motoristas especialmente al amanecer y al anochecer.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — La Xunta facilitará la venta de carne de jabalí",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/sostenibilidad/2027/01/01/xunta-facilitara-venta-carne-jabali-controlar-poblacion/00031798824601071111840.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/ilrN8OgxjQUcxrfcQezKTbCzP-U=/768x/2027/01/01/00121798818122295794911/Foto/GE2P11F1_163935.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Las lonjas de O Barbanza cierran con 72 millones en ventas gracias al buen precio del mar",
+      "shortSummary": "El encarecimiento medio de los pescados y mariscos permitió aumentar los ingresos en las seis grandes lonjas barbanzanas —Noia, A Pobra, Portosín, Aguiño, Ribeira y Lira—, que alcanzaron en conjunto una facturación de 72 millones de euros.",
+      "longTitle": "El tirón del precio medio lleva a las lonjas de O Barbanza a facturar 72 millones de euros",
+      "longLead": "En el negocio del mar no solo importa cuántos kilos se descargan en el muelle, sino cuánto se paga por cada uno en la subasta. La subida del precio medio de pescados y mariscos ha dado un empujón decisivo a la facturación de O Barbanza.",
+      "longParagraphs": [
+        "Las lonjas de la comarca de O Barbanza han cerrado su balance con una facturación conjunta de 72 millones de euros. El motor de este resultado ha sido la mejora del precio medio —es decir, lo que se paga de promedio por kilo— tanto en los pescados como en los mariscos subastados en el muelle.",
+        "<h4 class=\"article-subhead\">Un repunte generalizado en la comarca</h4>",
+        "La buena evolución no se limitó a un único puerto: Noia, A Pobra, Portosín, Aguiño, Ribeira y Lira lograron aumentar sus ingresos. Se trata de enclaves con perfiles complementarios, desde la pesca de bajura y el marisqueo artesanal hasta grandes descargas de pescado fresco que abastecen mercados de toda España.",
+        "<h4 class=\"article-subhead\">Por qué un buen precio salva campañas</h4>",
+        "Para quienes viven del mar, la facturación final resulta de multiplicar las capturas por el precio al que se venden. Cuando las capturas se moderan o los costes de faenar —como el combustible y el mantenimiento— aprietan, que el producto cotice mejor en la subasta de la lonja actúa como colchón para sostener los ingresos de barcos, cofradías y mariscadoras.",
+        "<h4 class=\"article-subhead\">Qué significa para el resto de la economía local</h4>",
+        "En O Barbanza, esos 72 millones no se quedan solo en la báscula del puerto: sostienen el trabajo de pescadores, compradoras, transportistas, fábricas de hielo, talleres navales y comercios de toda la comarca."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funciona una lonja pesquera",
+        "text": "Una lonja es el mercado mayorista situado en el propio puerto donde el pescado y el marisco se venden por primera vez nada más llegar del mar. Normalmente funciona mediante una subasta rápida a la baja: el precio empieza alto y va cayendo hasta que un comprador (pescadería, restaurante o distribuidor) pulsa el botón para quedarse con el lote."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Las lonjas barbanzanas facturan 72 millones",
+          "url": "https://www.lavozdegalicia.es/noticia/somosmar/2027/01/02/buenos-precios-elevaron-72-millones-facturacion-lonjas/0003_202701B2C1991.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/RswblRzuaX8IouoxpDMKFnzMMlY=/768x/2027/01/01/00121798819322225775400/Foto/b_20261002_171116000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Ourense toca suelo en natalidad: solo 1.053 nacimientos en 2026, un 29 % menos que hace diez años",
+      "shortSummary": "El principal hospital público de la provincia, el CHUO, registró 29 bebés menos que en 2025 y 435 menos que una década atrás. Es el dato más bajo de los últimos diez años y retrata el frenazo demográfico del interior gallego.",
+      "longTitle": "La curva que no deja de bajar en Ourense: 1.053 nacimientos en 2026, la peor cifra en diez años",
+      "longLead": "Detrás de las fotos amables de los primeros bebés de enero asoma una realidad más fría. En todo 2026 nacieron en el hospital público de Ourense 435 niños menos que hace solo una década.",
+      "longParagraphs": [
+        "El área sanitaria de Ourense, Verín y Valdeorras ha estrenado el año poniendo cifras a su reto demográfico. Según los datos difundidos por el Sergas —el Servizo Galego de Saúde, la sanidad pública gallega—, en 2026 nacieron 1.053 bebés en el Complexo Hospitalario Universitario de Ourense (CHUO), el principal hospital público de la provincia.",
+        "<h4 class=\"article-subhead\">Diez años de caída acumulada</h4>",
+        "La comparación muestra una tendencia sostenida: los 1.053 partos de 2026 son 29 menos que en 2025 y, sobre todo, 435 menos que hace diez años (cuando el registro rondaba los 1.488 nacimientos, lo que supone una caída cercana al 29 % en una sola década). Es la cifra más baja de los últimos diez años en ese centro hospitalario.",
+        "<h4 class=\"article-subhead\">Por qué nos debería importar más allá de la estadística</h4>",
+        "Aunque la noticia parezca lejana si no se vive en Ourense, resume un fenómeno que preocupa a buena parte del interior de Galicia y de la llamada España vaciada. Que nazcan menos niños no es solo un dato curioso: con el tiempo influye en cuántos alumnos llenan las aulas rurales, qué tamaño tienen las plantillas de pediatría, quién sostiene el comercio de los pueblos y cuántas personas jóvenes trabajan para pagar los servicios públicos de una población cada vez más mayor."
+      ],
+      "beginnerBox": {
+        "title": "Qué es un «área sanitaria» en Galicia",
+        "text": "El Sergas divide Galicia en zonas llamadas áreas sanitarias para organizar los hospitales y centros de salud que corresponden a cada comarca. En el caso de Ourense, esa red agrupa a los vecinos de Ourense, Verín y Valdeorras, de ahí que el registro anual del CHUO sea el mejor termómetro para medir los nacimientos de gran parte de la provincia."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El contexto en números:</strong> Con 1.053 nacimientos en 2026, 29 menos que los 1.082 estimados de 2025 y 435 menos que una década atrás (1.488), la provincia confirma su descenso estructural de natalidad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Faro de Vigo — El CHUO registró 1.053 nacimientos en 2026",
+          "url": "https://www.farodevigo.es/ourense/2027/01/02/chuo-registro-2026-nacimientos-partos-bebes-137979740.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/02ad67e9-c28b-460c-a50e-fd002bd6f54f_16-9-aspect-ratio_default_0_x1150y575.jpg",
+      "imageCaption": "Imagen vía Faro de Vigo"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Susto en Nochevieja en Boiro: un conductor huye tras chocar contra un árbol y un motorista resulta herido",
+      "shortSummary": "Las carreteras del municipio vivieron dos incidentes en el cierre del año: en la zona de Graso, un conductor abandonó el coche tras estrellarse contra un árbol unas dos horas antes de las campanadas, y en otra colisión un motorista resultó herido.",
+      "longTitle": "Doble incidente vial en Boiro antes de estrenar 2027: un coche abandonado tras chocar contra un árbol y un motorista herido",
+      "longLead": "La despedida de 2026 dejó dos sustos en las carreteras de Boiro. En uno de ellos, el conductor dejó el vehículo estrellado contra un árbol en Graso y se marchó del lugar antes de la medianoche.",
+      "longParagraphs": [
+        "Mientras buena parte de los vecinos ultimaban la cena de Nochevieja, los servicios de emergencia tuvieron que atender dos incidentes de tráfico en el término municipal de Boiro. Según recogen El Correo Gallego y La Voz de Galicia, ambos sucesos marcaron el tramo final de la jornada antes de dar la bienvenida al año nuevo.",
+        "<h4 class=\"article-subhead\">Un coche contra un árbol y un conductor ausente</h4>",
+        "El suceso más llamativo se produjo en la zona de Graso unas dos horas antes de las campanadas: un vehículo se salió de la vía y se empotró contra un árbol, pero cuando llegaron las asistencias el conductor ya había abandonado el coche y desaparecido del lugar.",
+        "<h4 class=\"article-subhead\">Un motorista herido en otro choque</h4>",
+        "Además de ese impacto en Graso, el balance del municipio sumó otro accidente de circulación en Boiro en el que un motorista resultó herido a causa de una colisión. Las autoridades no han detallado públicamente en estas primeras informaciones las causas exactas de ninguno de los dos siniestros.",
+        "<h4 class=\"article-subhead\">Por qué marcharse del lugar agrava cualquier accidente</h4>",
+        "En España, la normativa de tráfico obliga a detenerse tras un siniestro para comprobar si hay heridos, señalizar el peligro y colaborar con los agentes. Abandonar el vehículo sin avisar dificulta saber en qué estado se encuentra la persona que iba al volante y puede añadir responsabilidades administrativas o penales según lo ocurrido."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — Accidentado a la fuga en Boiro",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0U0R29DX2JrZzdkTHJxb1pKc2p0elJieTl4d0hOd1ptNWRvSHdsOEdCc3BiVktGcFEyeHZJTkM3THdjTkR3Q2REbzBrLVVTOHpqN3lnS1Ftcm1Jak5PamhxaTBUZWtYdHhBV0NPanBfOWFJT1o2MHBBaHZUNC01ZDFIamJpclFSNzVzRmlvZDlPd2dXS0RnWVkyUXNPdzJzWmRqcFdmVGU2akx4WjFoUUdWSHFWZTV40gG-AUFVX3lxTE5RSVRqUUtmYjNwaWhBOXE3Nm9Naks5STZ4U3JJbzl1OVVWOUxNeXd1WDcwblpkRVZ4WjJGRy1WZHY3U1NxLVVzdVBMdW1sUE5jT1lhSW1XM1pYd25odl9zSXJCVUJOMTh6SXFvTlp3X0ZQOXEzRzFnQmk1VVRIOWpIUEN2ZzlDZDhMU2YtWmtpQmUzLWo1X3VwMEFNb1VtaHpHNHFUaWhEaXR5aVlibUdxVFFBNVhNM29GejUzdXc?oc=5"
+        },
+        {
+          "name": "La Voz de Galicia — Motorista herido y coche abandonado en Graso (Boiro)",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOVZqR1kwcWd5dWY3bVo2VV9aZ0pJVFo2REVGbFhyc2dxQzdpckxZdGtXOTdSNV9oTm5ZdXhpYlBMV24wN1FsTEgwTHJnY1hIVFg3eFZnT2paeVJCaVA2UmJfb1dlV2phS1Nxdy1kbExGLV9wcThrZWFnalN5aU5qX2phVVUyT2RHQTQxY2NieHdHWGw2WThwVTVHajhIQkliam5RR0M1a01wYXM0cURxQVZlU2Q5bjMzS0JHTThqdU9DdjJiXzFIOGlrQm9PTE53M0tvSnoxSHJxLUR6bDFyadIB_AFBVV95cUxNdTF6aE56eHU2bzNHM3pwdUN1Y2E3ZzM1dnBsQXQteHkwT25JMkNMTjJQLUxRSkxkMEdUTFFqTkZPRG93R1lfX2Rja1FGVll2ZkNMWi10aUU0MlFFZW82NlZpMVBPdko5MEJ4UFJfSVlOYkRxVGphU1A5SXlPdzgzOVg3c2ZfdEZxSjNJNjFYal8wOXU2cmdsdmllRmJmZzU5VTU0eFBCS25GNG41RzFGaHcydkdpMHhQM0NUUlk3QVR5cDQzaU9ZWkpaNHZ0SldoRTZ2MXVTSWdKWGhfcEFySUc0WGJEM1BxX0JwLWlxMTl3WnZSRWg0Rlk2Nlg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Los tribunales no dan tregua en 2027: Begoña Gómez, el caso Leire Díez y las causas que sacuden a los partidos",
+      "shortSummary": "El año político arranca con una agenda judicial cargada. Mientras el PP lidia con la sentencia de la operación Kitchen, los jueces reactivan en enero investigaciones que salpican al entorno de Pedro Sánchez y al PSOE, entre ellas el posible juicio a Begoña Gómez y los interrogatorios por el caso Leire Díez. Te contamos desde cero qué investiga cada causa.",
+      "longTitle": "Un cambio de Gobierno rodeado de togas: las investigaciones judiciales que marcarán el arranque de 2027",
+      "longLead": "España estrena legislatura con la política y los tribunales caminando de la mano. Entre declaraciones clave previstas para este mismo enero y decisiones pendientes de varios magistrados, los juzgados marcarán el ritmo de las próximas semanas.",
+      "longParagraphs": [
+        "El arranque de 2027 deja un tablero incómodo para los dos grandes partidos. El PSOE se dispone a pasar a la oposición tras la victoria electoral de Alberto Núñez Feijóo, pero las causas judiciales abiertas en torno a antiguos colaboradores de Pedro Sánchez y a su entorno cercano seguirán ocupando portadas durante los próximos meses. Al mismo tiempo, el Partido Popular tampoco llega libre de frentes judiciales: sobre su mesa pesa el impacto de la sentencia del llamado caso Kitchen.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "Para no perderse entre nombres propios y juzgados, conviene separar tres frentes distintos. El primero es el caso Kitchen, una antigua causa de supuesto espionaje ligada a la etapa anterior del PP en el Gobierno cuya sentencia sigue pasando factura a los populares. El segundo afecta a Begoña Gómez, esposa de Pedro Sánchez, cuyo procedimiento sigue abierto con la incógnita de si acabará sentándola o no en el banquillo. El tercero es el llamado caso Leire Díez, centrado en una exmilitante socialista citada a declarar este mes de enero junto al dirigente Santos Cerdán, después de que informes de la UCO —la Unidad Central Operativa de la Guardia Civil, el equipo que investiga delitos complejos y corrupción— hayan puesto el foco sobre el entorno socialista y el propio exlíder del Ejecutivo.",
+        "<h4 class=\"article-subhead\">Lo que toca decidir este enero</h4>",
+        "Dos enfoques periodísticos reflejan bien las prioridades de cada bloque. Desde El País subrayan que el PP pretende aprovechar el acelerón del caso Leire Díez y las comparecencias de enero para mantener la presión sobre los socialistas mientras digiere el golpe de Kitchen. Por su parte, ABC pone el acento en la Audiencia Nacional —el tribunal que investiga delitos graves de ámbito estatal—, donde el juez Santiago Pedraz debe valorar los próximos pasos de una investigación que mantiene en vilo tanto la posible citación de Pedro Sánchez como la situación procesal del propio PSOE.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "En España, que un juez investigue o cite a declarar a alguien no significa que esa persona sea culpable: la presunción de inocencia rige hasta que exista una sentencia firme tras un juicio. Sin embargo, el calendario judicial suele tener efectos políticos inmediatos. Determinará cuánto oxígeno tiene el nuevo Ejecutivo para centrar el debate en sus medidas y hasta qué punto el PSOE podrá reorganizarse sin estar pendiente cada semana de un nuevo auto judicial —una resolución motivada en la que el juez explica sus decisiones durante la causa—."
+      ],
+      "beginnerBox": {
+        "title": "Qué significa estar «investigado» (antes «imputado»)",
+        "text": "En España, estar investigado no equivale a estar condenado ni acusado formalmente para ir a juicio. Es el paso legal que da un juez cuando cree que existen indicios suficientes para comprobar si se cometió un delito, y permite que la persona tenga abogado y pueda defenderse. Solo después de la investigación se decide si el caso se archiva (se cierra) o se lleva a juicio."
+      },
+      "whoIsWho": [
+        {
+          "name": "Santiago Pedraz",
+          "role": "Juez de la Audiencia Nacional",
+          "desc": "Magistrado encargado de instruir una de las causas clave que afectan al entorno socialista en 2027 y que deberá decidir los próximos pasos procesales.",
+          "wiki": "https://es.wikipedia.org/wiki/Santiago_Pedraz"
+        },
+        {
+          "name": "Santos Cerdán",
+          "role": "Dirigente socialista",
+          "desc": "Figura destacada del PSOE citada a declarar este mes de enero dentro de las diligencias del caso Leire Díez.",
+          "wiki": "https://es.wikipedia.org/wiki/Santos_Cerd%C3%A1n"
+        },
+        {
+          "name": "Leire Díez",
+          "role": "Exmilitante socialista",
+          "desc": "Da nombre a la causa judicial que se reactiva en enero con su interrogatorio tras los informes elaborados por la UCO.",
+          "wiki": ""
+        },
+        {
+          "name": "Begoña Gómez",
+          "role": "Esposa del expresidente saliente",
+          "desc": "Su procedimiento judicial sigue abierto al comienzo de 2027 a la espera de definirse si acaba celebrándose un juicio.",
+          "wiki": "https://es.wikipedia.org/wiki/Bego%C3%B1a_G%C3%B3mez"
+        }
+      ],
+      "moreContext": "<p><strong>Diccionario exprés de juzgado:</strong> La <em>UCO</em> es una unidad especializada de la Guardia Civil que suele actuar como policía judicial en casos de corrupción política o económica. Un <em>banquillo</em> es la expresión coloquial para referirse al lugar que ocupa el acusado cuando ya se celebra el juicio oral.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — La intensa agenda judicial marca el arranque de la nueva legislatura",
+          "url": "https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html"
+        },
+        {
+          "name": "ABC — El 2027 arranca con el juicio contra Begoña Gómez en el horizonte",
+          "url": "https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/ZMYY4TAHZ5B5XD7IGXBR7EIPTA.jpg?auth=1b3818170b48c3c32ec0215684e101bee8fa6069909f97db72b791b6ef2599de",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "te-economico",
+      "shortTitle": "Pensiones e Ingreso Mínimo Vital suben desde ayer: así queda la paga de 2027 para millones de hogares",
+      "shortSummary": "Con el estreno del año ya están en vigor las nuevas cuantías públicas: las pensiones suben con carácter general un 3,5 %, las mínimas y no contributivas crecen entre un 8,8 % y un 14,2 %, y el Ingreso Mínimo Vital aumenta un 14,1 % hasta situar su umbral básico en 837 euros al mes.",
+      "longTitle": "Más colchón desde el 1 de enero: cuánto suben las pensiones y el Ingreso Mínimo Vital en 2027",
+      "longLead": "El calendario fiscal y social no espera al relevo en La Moncloa. Desde el primer día del año, millones de pensionistas y familias vulnerables ya tienen actualizadas sus prestaciones para compensar el coste de la vida.",
+      "longParagraphs": [
+        "Arranca 2027 con cambios directos en el bolsillo de quienes dependen de una prestación pública. De acuerdo con los datos publicados por elDiario.es, las pensiones suben desde el 1 de enero un 3,5 % de forma general. El incremento busca evitar que la paga mensual pierda poder adquisitivo frente a la subida de los precios en el supermercado o la vivienda.",
+        "<h4 class=\"article-subhead\">Las cuantías más bajas dan un salto mayor</h4>",
+        "No todas las pagas crecen al mismo ritmo. Las pensiones mínimas y las no contributivas —las que cobra quien no cotizó suficientes años para acceder a una pensión ordinaria, pero no tiene recursos propios— experimentan un empujón mucho mayor, con alzas de entre el 8,8 % y el 14,2 %. La intención de este escalón diferenciado es reforzar el suelo de ingresos de los hogares con pensiones más ajustadas.",
+        "<h4 class=\"article-subhead\">Así queda el Ingreso Mínimo Vital</h4>",
+        "En paralelo, el Ingreso Mínimo Vital (IMV) —la renta estatal pensada para prevenir el riesgo de pobreza— sube un 14,1 % respecto a 2026. Con esta revisión, el umbral mínimo queda fijado en 837 euros mensuales y va aumentando en función del número de personas y el tipo de hogar. En cambio, el llamado CAPI —el complemento específico por hijo a cargo destinado a las familias con menores— permanece congelado para este ejercicio.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Estas subidas entran en vigor automáticamente desde enero, sin necesidad de hacer trámites extra si ya se cobra la ayuda o la pensión. Para las cuentas del Estado, el aumento de las prestaciones supone uno de los mayores compromisos de gasto del año y será una de las primeras carpetas económicas que heredará el próximo Gobierno en cuanto tome posesión."
+      ],
+      "beginnerBox": {
+        "title": "Pensión contributiva frente a no contributiva",
+        "text": "Una pensión contributiva es la que recibes en función del dinero que aportaste (cotizaste) a la Seguridad Social durante tus años de trabajo. Una pensión no contributiva funciona como red de seguridad: la paga el Estado a personas mayores o con discapacidad que no cotizaron lo suficiente y carecen de ingresos suficientes para vivir."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Resumen rápido de cifras para 2027:</strong><br>• Pensiones generales: <strong>+3,5 %</strong>.<br>• Pensiones mínimas y no contributivas: entre <strong>+8,8 % y +14,2 %</strong>.<br>• Ingreso Mínimo Vital (IMV): <strong>+14,1 %</strong> (umbral mínimo de <strong>837 € al mes</strong>, mayor según la composición del hogar).<br>• Complemento por hijo a cargo (CAPI): <strong>congelado</strong> respecto al año anterior.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — Así quedan todas las pensiones a partir del 1 de enero de 2027",
+          "url": "https://www.eldiario.es/economia/quedan-pensiones-partir-1-enero-2027-minimas-maxima-no-contributivas_1_13764105.html"
+        },
+        {
+          "name": "elDiario.es — Así quedan las cuantías del ingreso mínimo vital en 2027",
+          "url": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/f4607819-4271-4c70-affd-2bd6d231e8a7_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es",
+      "chartId": "chartSubidas2027"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Carpetazo a una pista sobre Plus Ultra: el juez archiva la causa al abogado Palomero y descarta el papel de Ábalos y Koldo García",
+      "shortSummary": "El magistrado que seguía el rastro de unos mensajes sobre el rescate público de la aerolínea Plus Ultra ha cerrado la causa contra el letrado Palomero. La decisión corta la vía que apuntaba a una posible intervención del exministro José Luis Ábalos o de su exasesor Koldo García en aquella operación.",
+      "longTitle": "Un archivo que apaga una sospecha: la Justicia descarta la intervención de Ábalos o Koldo en el rescate de Plus Ultra",
+      "longLead": "Unos mensajes interceptados por la Policía habían disparado las especulaciones sobre si los protagonistas del caso Koldo también maniobraron en el rescate público de Plus Ultra. Ahora, el archivo judicial frena en seco esa línea de investigación.",
+      "longParagraphs": [
+        "El juez instructor ha decidido archivar —es decir, cerrar por falta de base suficiente para seguir adelante— la investigación abierta contra el abogado Palomero. Según informa ABC, con esta resolución se cierra también la posibilidad de atribuir una intervención al exministro José Luis Ábalos o a su antiguo asesor Koldo García en el rescate financiero que recibió la aerolínea Plus Ultra.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La aerolínea Plus Ultra fue objeto de un polémico rescate con dinero público que generó fuertes críticas políticas y varias dudas sobre los criterios empleados para concederlo. Durante el inicio de las pesquisas, los agentes encontraron unos mensajes enviados por el abogado hoy exonerado al responsable financiero de la compañía aérea. En ellos se leía literalmente: «Necesitamos llegar a Ábalos, a su mano derecha». Aquella frase hizo saltar las alarmas porque tanto el exministro como su antiguo colaborador ya figuraban en el centro de otra causa por presunta corrupción.",
+        "<h4 class=\"article-subhead\">Por qué un mensaje no basta</h4>",
+        "En Derecho penal hay una distancia importante entre presumir contactos o presumir de influencia y probar un delito real. Que un intermediario diga en un mensaje que «necesita llegar» a alguien no demuestra automáticamente que llegase a hablar con él, ni mucho menos que ese cargo público recibiese un soborno o alterase una decisión administrativa. Tras analizar la causa, el magistrado concluye que no procede mantener abierto el procedimiento contra el letrado ni tirar de ese hilo hacia Ábalos o García.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "La decisión no cierra otras investigaciones distintas que puedan afectar a Ábalos o a Koldo García, pero sí despeja específicamente la sospecha de su papel en la ayuda a Plus Ultra a través de esta vía judicial. Es un ejemplo claro de cómo funcionan las garantías en los tribunales: del mismo modo que las causas avanzan cuando aparecen pruebas sólidas, también se archivan cuando una pista prometedora al inicio no logra sostenerse."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el «archivo» de una causa judicial",
+        "text": "Archivar una causa (técnicamente llamado sobreseimiento) significa que el juez decide poner punto final a la investigación porque no ve pruebas de que exista delito o de que esa persona haya participado en él. Es una forma de evitar juicios innecesarios cuando los indicios iniciales se desinflan."
+      },
+      "whoIsWho": [
+        {
+          "name": "José Luis Ábalos",
+          "role": "Exministro de Transportes",
+          "desc": "Su nombre apareció citado en unos mensajes investigados sobre el rescate de Plus Ultra, pero el archivo descarta esa vía de intervención.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_%C3%81balos"
+        },
+        {
+          "name": "Koldo García",
+          "role": "Exasesor ministerial",
+          "desc": "Antiguo hombre de confianza de Ábalos al que aludían los mensajes como «su mano derecha», también descartado en esta causa archivada.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>El detalle clave:</strong> El archivo en este expediente concreto afecta únicamente a la investigación ligada al letrado Palomero y a la supuesta conexión con Plus Ultra; no supone la absolución ni el cierre de otras causas judiciales independientes que puedan seguir abiertas en otros juzgados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — El juez cierra la vía a una intervención de Ábalos o Koldo en Plus Ultra",
+          "url": "https://www.abc.es/espana/juez-cierra-via-intervencion-abalos-koldo-garcia-20270102015915-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/ZPAudienciaNacional-RR8XM0d82rEUNLhOsJHZPXL-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Dos años después de la muerte de Isak Andic, 2027 será decisivo: la jueza decidirá si lleva a juicio a su hijo Jonathan",
+      "shortSummary": "El llamado caso Andic, una de las investigaciones más mediáticas de los últimos años, entra en su tramo definitivo. Tras centrar las pesquisas en lo ocurrido en la ruta de montaña de Collbató y en el papel de la terapeuta, la jueza instructora deberá resolver este año si hay indicios suficientes para sentar en el banquillo a Jonathan Andic.",
+      "longTitle": "El caso Andic llega a la hora de la verdad: la jueza decidirá en 2027 si hay indicios para abrir juicio",
+      "longLead": "Dos años después del suceso en la montaña de Collbató, la instrucción entra en su momento más delicado. La magistrada tendrá que valorar todo el material reunido y decidir si el caso se cierra o si termina ante un tribunal.",
+      "longParagraphs": [
+        "El arranque de 2027 sitúa el foco judicial sobre una de las causas que más atención mediática ha despertado en España en los últimos años: el caso Andic. Según adelanta El Mundo, la investigación llega ahora a su fase decisiva, cuando la jueza instructora deberá determinar si existen indicios suficientes para llevar a juicio a Jonathan Andic.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "La investigación gira en torno a lo ocurrido hace dos años durante una ruta en Collbató, en el entorno de la montaña de Montserrat (Barcelona), donde perdió la vida el fundador de Mango, Isak Andic. Lo que inicialmente se examinó como un suceso en la montaña acabó derivando en una investigación judicial compleja en la que figuran varias líneas de análisis para reconstruir exactamente qué pasó aquel día.",
+        "<h4 class=\"article-subhead\">Las claves que estudia la jueza</h4>",
+        "En este momento de la instrucción —la etapa previa en la que el juez recopila pruebas, declaraciones e informes antes de decidir si hay juicio— destacan dos elementos principales: el análisis detallado de la ruta de Collbató y el papel desempeñado por una terapeuta vinculada al caso. Ambos puntos concentran el trabajo técnico y testifical con el que el juzgado intenta esclarecer los hechos sin dejar cabos sueltos.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Mientras la instructora no dicte su resolución final, Jonathan Andic mantiene intacto su derecho a la presunción de inocencia. En 2027 el juzgado se enfrentará a una bifurcación clara: archivar la causa si concluye que no existen pruebas bastantes para sostener una acusación, o dictar la apertura de un juicio oral para que sea otro tribunal quien juzgue los hechos y dicte sentencia."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la «jueza instructora» y por qué no dicta sentencia",
+        "text": "En el sistema penal español, quien investiga un posible delito casi nunca es quien lo juzga. La jueza instructora dirige la investigación (recoge pruebas, toma declaraciones y encarga informes). Si cree que hay base suficiente, envía el expediente a otro juez o tribunal distinto para que celebre el juicio con imparcialidad."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jonathan Andic",
+          "role": "Investigado en la causa",
+          "desc": "Hijo de Isak Andic. En 2027 la jueza instructora decidirá si los indicios recogidos justifican llevarlo a juicio o archivar la causa.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>Por qué tarda tanto una instrucción:</strong> En casos complejos sin testigos directos claros, los juzgados necesitan informes periciales, reconstrucciones sobre el terreno y múltiples declaraciones antes de dar por concluida la investigación, ya que cualquier laguna puede anular una acusación futura.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Caso Andic, dos años después: el papel de la terapeuta y la ruta en Collbató",
+          "url": "https://www.elmundo.es/cataluna/2026/12/31/6b36970ffc6c839e388b457a.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987398016616.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "199 cambios en 45 años: así funciona el Reglamento del Congreso que el nuevo ciclo político quiere reformar",
+      "shortSummary": "Las reglas que organizan los debates, los votos y los turnos en el Congreso han cambiado casi doscientas veces desde su aprobación hace 45 años, aunque solo una treintena fueron reformas de fondo. Ahora, con el anuncio de Cayetana Álvarez de Toledo de volver a modificarlo, conviene entender cómo se gobierna realmente la Cámara.",
+      "longTitle": "El manual oculto del poder: cómo han cambiado las reglas del Congreso en 45 años (y por qué importa tocarlo)",
+      "longLead": "Detrás de cada bronca, votación o turno de palabra en el hemiciclo existe un libro de instrucciones llamado Reglamento. Modificar una sola de sus normas puede cambiar quién manda y qué temas llegan a debatirse.",
+      "longParagraphs": [
+        "No todas las batallas políticas se libran en las urnas; muchas se deciden en el manual de funcionamiento del Parlamento. El anuncio de Cayetana Álvarez de Toledo sobre una nueva reforma del Reglamento del Congreso devuelve a primera línea una norma que casi nadie lee fuera de los despachos, pero que resulta decisiva para la vida democrática. Según un recuento de El País, ese texto acumula ya 199 modificaciones en 45 años.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "El Reglamento del Congreso es, en palabras sencillas, el reglamento de convivencia y trabajo de los 350 diputados. Decide cómo se forman los grupos parlamentarios —lo que determina cuánto tiempo de intervención y cuánto dinero recibe cada partido—, cómo se presentan las leyes, qué preguntas puede hacer la oposición al Gobierno y hasta qué idiomas pueden usarse en el salón de plenos.",
+        "<h4 class=\"article-subhead\">Muchos retoques y unas pocas sacudidas</h4>",
+        "Aunque la cifra de 199 cambios suene llamativa, solo alrededor de una treintena han supuesto transformaciones de calado. Más curioso aún: según detalla El País, algunas de las decisiones que más alteraron el equilibrio de poder parlamentario en estas décadas ni siquiera necesitaron modificar una sola coma del texto escrito. Bastaron reinterpretaciones de la Mesa o resoluciones de la Presidencia de la Cámara para inclinar la balanza en un sentido u otro.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El Reglamento se convierte en el arma preferida de cualquier mayoría porque define el ritmo de la legislatura. Permite acelerar leyes o frenarlas, facilitar el control al Gobierno o dificultar las iniciativas de los grupos minoritarios. Cada vez que cambia el color político del Congreso, reabrir ese manual vuelve a abrir un debate de fondo: hasta dónde puede la mayoría cambiar las reglas del juego sin romper el consenso necesario para que todos acepten el árbitro."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el «statu quo» y la «Mesa» del Congreso",
+        "text": "«Statu quo» es una expresión latina que significa «el estado actual de las cosas», es decir, el equilibrio que existía hasta ahora. La Mesa del Congreso es el órgano que dirige la Cámara en el día a día (la preside una persona y la completan vicepresidencias y secretarías): decide qué propuestas se tramitan y cómo se aplican las normas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Dirigente del Partido Popular",
+          "desc": "Ha anunciado la intención de acometer una reforma del Reglamento del Congreso en la nueva etapa parlamentaria.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+        }
+      ],
+      "moreContext": "<p><strong>Para tener perspectiva:</strong> En 45 años de vigencia, la mayoría de los 199 cambios registrados en el Reglamento han sido ajustes técnicos o menores, frente a una treintena de reformas sustanciales que sí han redefinido derechos de los grupos o procedimientos de votación.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Cómo han ido cambiando las reglas de juego del Congreso",
+          "url": "https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/ZBVPBBI34REA7LVVYPPHVGK7YA.jpg?auth=a0e5a25aa12fbcc62b97c78722b58cf7e14bcd05f285c6a3924db9d7061f77a9",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "España gira hacia la línea dura europea en inmigración tras un 2026 con repunte de llegadas, especialmente en Canarias",
+      "shortSummary": "Las llegadas irregulares crecieron en 2026 en todas las rutas de entrada, con un repunte notable en la vía canaria. En paralelo, España se alinea con el enfoque más restrictivo de la Unión Europea, mientras una encuesta destaca que la inmigración preocupa ya más que la vivienda a los votantes de PP y Vox.",
+      "longTitle": "Más llegadas y giro en las fronteras: así escala el debate sobre la inmigración al inicio de 2027",
+      "longLead": "Entre el aumento de entradas irregulares registrado en 2026 y la presión de una parte del electorado, la política migratoria se consolida como uno de los asuntos centrales del nuevo ciclo en España y en Europa.",
+      "longParagraphs": [
+        "El debate migratorio ha dejado de ser un asunto esporádico ligado al verano para convertirse en una prioridad estructural. Según informa La Vanguardia, España se ha sumado a la línea más dura que promueve la Unión Europea en materia de control fronterizo, en un cierre de año marcado por el auge de las llegadas irregulares.",
+        "<h4 class=\"article-subhead\">Qué ocurrió en las rutas de entrada en 2026</h4>",
+        "El balance de 2026 muestra un incremento en todas las vías de acceso irregular a territorio español, con especial fuerza en la ruta canaria. Ese trayecto atlántico desde la costa africana hacia las islas —considerado uno de los más peligrosos para quienes viajan en cayucos o pateras— vuelve a concentrar buena parte de la presión sobre los recursos de rescate y acogida.",
+        "<h4 class=\"article-subhead\">La prioridad en la calle y en las negociaciones</h4>",
+        "El fenómeno tiene un reflejo directo en la política nacional. De acuerdo con un sondeo publicado por El Mundo, la inmigración preocupa ya más a los votantes de PP y Vox que el acceso a la vivienda. No es un dato menor: este asunto ocupa precisamente el centro de las conversaciones entre ambas formaciones de cara al nuevo Gobierno.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "La política migratoria europea combina siempre dos tensiones difíciles de equilibrar: por un lado, el control de las fronteras y el cumplimiento de la ley sobre quién puede entrar y permanecer en el país; por otro, el respeto a los derechos humanos, el auxilio en el mar y la atención a quienes huyen de conflictos o pobreza extrema. En 2027 se verá hasta qué punto ese endurecimiento compartido con Bruselas se traduce en acuerdos reales con los países de origen y en un mejor reparto de la acogida entre comunidades autónomas."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la «inmigración irregular» frente al «asilo»",
+        "text": "Se habla de entrada irregular cuando una persona cruza una frontera sin visado ni permiso administrativo previo. Eso no significa necesariamente que cometa un delito grave: en España suele ser una infracción administrativa. Además, cualquier persona que huya de guerra o persecución tiene derecho internacional a pedir asilo para que se estudie su caso."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Por qué la ruta canaria pesa tanto:</strong> A diferencia de las entradas por vía terrestre, las llegadas a las islas requieren operaciones de salvamento marítimo en mar abierto y suelen tensionar primero la red local de centros de acogida, lo que abre frecuentes debates entre el Gobierno central y las comunidades autónomas sobre cómo repartir los recursos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — España se suma a la línea dura de la UE en inmigración",
+          "url": "https://www.lavanguardia.com/politica/20270101/11720361/espana-suma-linea-dura-ue-inmigracion-llegadas-auge.html"
+        },
+        {
+          "name": "El Mundo — La inmigración preocupa más a los votantes de PP y Vox que la vivienda",
+          "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36795d24ac3.r_d.3364-2243-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Murcia y Valencia piden un Plan Nacional del Agua en los primeros 100 días del nuevo Gobierno",
+      "shortSummary": "Las comunidades de Murcia y la Comunitat Valenciana han trasladado ya una de sus primeras exigencias al próximo Ejecutivo: aprobar en 100 días un Plan Nacional del Agua basado en «rigor y criterios técnicos» para corregir las restricciones aplicadas en los últimos años a los regantes del Levante.",
+      "longTitle": "La vieja batalla del agua vuelve a primera línea: Murcia y Valencia exigen un plan estatal en 100 días",
+      "longLead": "Ni siquiera ha comenzado el debate de investidura y el reparto del agua ya entra en la lista de deberes urgentes para La Moncloa. El campo mediterráneo reclama un nuevo pacto estatal antes de que vuelva a apretar el calor.",
+      "longParagraphs": [
+        "Antes de que se configure el nuevo Gobierno, los territorios del arco mediterráneo ya han marcado sus prioridades. Según recoge El Mundo, tanto la Región de Murcia como la Comunitat Valenciana reclaman aprobar un Plan Nacional del Agua durante los primeros 100 días de mandato, con una premisa central: que las decisiones sobre cuánto agua se reparte y hacia dónde se envía respondan a «rigor y criterios técnicos».",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En España, el agua es un recurso repartido de forma muy desigual: el norte y el interior suelen concentrar más lluvia y caudal en los ríos, mientras que el sureste mediterráneo —grandes zonas agrícolas de Murcia, Alicante y Almería— produce frutas y hortalizas para medio continente con muchas menos precipitaciones. Por eso existe desde hace décadas un choque político entre las regiones que necesitan recibir agua mediante trasvases (infraestructuras que llevan caudal de un río a otro) y las regiones de origen que temen quedarse secas o dañar sus ecosistemas.",
+        "<h4 class=\"article-subhead\">Qué reclaman los regantes y qué se discute</h4>",
+        "Desde Valencia y Murcia sostienen que la política hídrica de la etapa anterior perjudicó a los regantes —los agricultores que dependen del riego para sacar adelante sus cosechas— al priorizar restricciones y caudales ecológicos más estrictos. Del lado contrario, quienes defienden esas limitaciones suelen argumentar que el cambio climático reduce el agua disponible y que es imprescindible garantizar el buen estado ambiental de los ríos y apostar por alternativas como la desalación (quitar la sal al agua del mar).",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El debate no afecta solo a los agricultores ni a una pelea entre comunidades: condiciona el precio de los alimentos que llegan al supermercado, el empleo rural y la sostenibilidad de los ríos españoles en un país cada vez más expuesto a sequías prolongadas."
+      ],
+      "beginnerBox": {
+        "title": "Qué es un «trasvase» y qué es el «caudal ecológico»",
+        "text": "Un trasvase es una gran red de tuberías y canales que lleva agua desde un río con más caudal hacia otra cuenca donde falta. El caudal ecológico es la cantidad mínima de agua que debe dejarse corriendo por el río original para que sus peces, plantas y ecosistemas sobrevivan."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Un Plan Nacional del Agua en los 100 días del nuevo Gobierno",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b37d219e4d4d8cf398b45aa.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988198154133.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+      "shortSummary": "El año comenzó con tensión en un centro de acogida de Ceuta donde residen 300 mujeres migrantes. Un altercado derivó en un motín que se saldó con dos vigilantes heridos: uno sufrió varias contusiones por golpes y otro resultó mordido en una pierna.",
+      "longTitle": "Altercado en un centro de acogida de Ceuta: dos vigilantes heridos tras un motín entre residentes",
+      "longLead": "Un incidente ocurrido en la jornada de Año Nuevo ha reavivado la atención sobre la seguridad y las condiciones en los centros de acogida de la ciudad autónoma.",
+      "longParagraphs": [
+        "Dos trabajadores encargados de la vigilancia resultaron heridos este viernes en Ceuta tras un motín registrado en un centro de acogida que aloja a unas 300 mujeres migrantes, según informó La Vanguardia.",
+        "<h4 class=\"article-subhead\">Qué ocurrió en el centro</h4>",
+        "Durante el episodio, los empleados de seguridad sufrieron distintas agresiones al intentar controlar la situación. Uno de los vigilantes presentó contusiones provocadas por varios golpes, mientras que su compañero sufrió una mordedura en una pierna.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Los dispositivos de acogida en las ciudades autónomas de Ceuta y Melilla suelen operar bajo una fuerte presión asistencial debido a su posición fronteriza en el norte de África. Incidentes como este ponen sobre la mesa tanto la seguridad laboral del personal que trabaja en estas instalaciones como la capacidad y condiciones de convivencia en recintos donde residen cientos de personas a la espera de que se resuelva su situación administrativa o su traslado a la península."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida",
+          "url": "https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/09/01/6a96a23ac1f3f.r_d.1759-1173-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Estalla otra oleada de guerra en Oriente Próximo: EE. UU. e Israel golpean Irán y Teherán responde con misiles",
+      "shortSummary": "En pleno día de Año Nuevo, Estados Unidos e Israel han vuelto a bombardear Irán por primera vez en más de tres meses, apuntando a la cúpula del régimen y a instalaciones nucleares subterráneas como Fordow e Isfahán. Teherán ha replicado lanzando misiles contra objetivos estadounidenses e israelíes, reavivando un conflicto que ya sacude la región desde 2025.",
+      "longTitle": "Año Nuevo bajo las bombas: EE. UU. e Israel atacan de nuevo el corazón de Irán y Teherán responde con misiles",
+      "longLead": "La tregua oficiosa que mantenía congelado el frente desde el verano saltó por los aires este 1 de enero. Con explosiones en complejos nucleares, un alto cargo iraní muerto y sirenas sonando también en Israel, 2027 arranca con Oriente Próximo al borde de una escalada mayor.",
+      "longParagraphs": [
+        "La ofensiva conjunta empezó el viernes, día de Año Nuevo, y rompe más de tres meses sin ataques directos combinados de Washington y Jerusalén contra territorio iraní. Según los reportes de ABC Internacional, BBC Mundo y Al Jazeera, los bombardeos alcanzaron arsenales, altos mandos del régimen —con un intento israelí de matar al líder supremo, el ayatolá Mojtaba Jameneí— y puntos clave del programa nuclear. Irán confirmó que la planta subterránea de Fordow fue atacada y se registraron explosiones en Isfahán, además de la muerte del exnegociador nuclear iraní Saeed Jalili.",
+        "La respuesta no se hizo esperar. Este sábado, la Guardia Revolucionaria iraní —el cuerpo militar más poderoso e ideológico del país— anunció el lanzamiento de misiles contra objetivos estadounidenses e israelíes dentro de una operación bautizada como «Verdadera Alianza». Teherán advirtió de una réplica «inmediata y devastadora», mientras el presidente estadounidense, Donald Trump, aseguró que la campaña está «lejos» de haber terminado.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>No es una pelea de ayer. Según la cronología recogida por France 24, esta guerra abierta encadena varios episodios: comenzó con la llamada «guerra de los 12 días» en junio de 2025 y volvió a prender en febrero de 2026. Desde julio el conflicto había quedado estancado en un peligroso pulso marítimo, con Irán bloqueando el estrecho de Ormuz y Estados Unidos cerrando los puertos iraníes. Mientras tanto, toda la región se ha ido transformando por la ofensiva previa en Irán, la caída política de Benjamín Netanyahu en Israel, una Gaza sin salida clara y los ataques de los hutíes desde Yemen contra Arabia Saudí.",
+        "En paralelo, la tensión también salpica a países vecinos. En Irak se oyeron explosiones y sirenas en la Zona Verde de Bagdad tras ataques contra cuarteles de milicias proiraníes, y en el Líbano el Ejército denunció que 24 agentes de seguridad resultaron heridos en protestas ligadas a Hizbulá. El tablero de Oriente Próximo se parece hoy a un dominó donde cada golpe retumba a cientos de kilómetros.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Aunque España está lejos de los bombardeos, un choque militar prolongado entre EE. UU., Israel e Irán golpea de lleno al resto del mundo. El bloqueo del estrecho de Ormuz —un paso marítimo estrechísimo por donde sale buena parte del petróleo y el gas mundiales— encarece la energía y desordena el comercio global. En los próximos días, la clave estará en si ambas partes miden sus golpes para frenar a tiempo o si la espiral de represalias arrastra a nuevos países."
+      ],
+      "beginnerBox": {
+        "title": "Tres palabras clave para entender este conflicto",
+        "text": "Un ayatolá es una máxima autoridad religiosa y política en Irán, el país que dirige una república islámica desde 1979. Una instalación nuclear subterránea (como Fordow) es una planta construida bajo montañas de roca para proteger el enriquecimiento de uranio —el proceso necesario tanto para energía como, si se lleva mucho más allá, para bombas atómicas—. Y el estrecho de Ormuz es un «cuello de botella» marino entre Irán y la península arábiga: si se cierra, el tráfico de petroleros se atasca."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Ordenó reanudar los bombardeos conjuntos contra Irán este 1 de enero y avisó de que la operación militar aún está lejos de concluir.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        },
+        {
+          "name": "Mojtaba Jameneí",
+          "role": "Líder supremo de Irán (según la prensa internacional)",
+          "desc": "Citado por ABC como el ayatolá que dirige el régimen iraní y objetivo del ataque israelí lanzado en la ofensiva de Año Nuevo.",
+          "wiki": "https://es.wikipedia.org/wiki/Mojtaba_Jamene%C3%AD"
+        },
+        {
+          "name": "Saeed Jalili",
+          "role": "Exnegociador nuclear jefe de Irán",
+          "desc": "Figura destacada del ala más dura iraní que, según informa Al Jazeera, murió en la nueva oleada de ataques estadounidenses e israelíes.",
+          "wiki": "https://es.wikipedia.org/wiki/Saeed_Jalili"
+        }
+      ],
+      "moreContext": "<p><strong>Contraste de fuentes:</strong> Mientras ABC pone el foco en el intento de eliminar a la cúpula del régimen y en la advertencia iraní de una represalia «devastadora», BBC Mundo y France 24 subrayan los impactos sobre instalaciones nucleares y el largo historial de bloqueos en Ormuz desde julio de 2026. El Mundo sitúa el ataque en una transformación regional más amplia que incluye la caída de Netanyahu y el frente abierto en Yemen.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Internacional — Ofensiva de Trump contra la cúpula iraní",
+          "url": "https://www.abc.es/internacional/israel-intenta-matar-lider-supremo-iran-nueva-20270102002134-nt.html"
+        },
+        {
+          "name": "ABC Internacional — Irán dispara misiles contra Israel",
+          "url": "https://www.abc.es/internacional/iran-advierte-respuesta-inmediata-devastadora-ataques-eeuu-20270102012859-nt.html"
+        },
+        {
+          "name": "BBC Mundo — Nuevos ataques contra Irán y explosiones en Isfahán",
+          "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24 — Ataque a la planta nuclear subterránea de Fordow",
+          "url": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu"
+        },
+        {
+          "name": "France 24 — Cronología del conflicto",
+          "url": "https://www.france24.com/es/video/20270102-cronolog%C3%ADa-del-conflicto-entre-estados-unidos-israel-e-ir%C3%A1n"
+        },
+        {
+          "name": "Al Jazeera — Ataques a dirigentes iraníes y muerte de Jalili",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss"
+        },
+        {
+          "name": "El Mundo — Oriente Próximo, un año de transformación y guerra",
+          "url": "https://www.elmundo.es/internacional/2027/01/02/6b2faa9be85ece9b458b4589.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/02/1522262673-U206099366860hF-U401144992576ndF-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Internacional"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Zohran Mamdani revoluciona Nueva York: primer alcalde musulmán y socialista, viral en redes y con buena sintonía con Trump",
+      "shortSummary": "En su primer año al frente de Nueva York, Zohran Mamdani se ha convertido en un fenómeno político de la izquierda estadounidense gracias a sus medidas sociales y su dominio de las redes. Lo más inesperado es su relación fluida con Donald Trump, aunque la muerte de un cocinero chino en el metro ha reabierto el debate sobre la seguridad en la ciudad.",
+      "longTitle": "La paradoja de Nueva York: cómo un alcalde socialista y viral ha logrado entenderse con Donald Trump",
+      "longLead": "Sobre el papel eran agua y aceite: el primer alcalde musulmán y socialista de la mayor metrópoli estadounidense frente a una Casa Blanca liderada por Donald Trump. Sin embargo, su primer año en el cargo ha sorprendido a propios y extraños por una sintonía política que casi nadie vio venir.",
+      "longParagraphs": [
+        "Desde que asumió el despacho de la alcaldía de Nueva York, Zohran Mamdani se ha convertido en una de las caras más reconocibles de la nueva izquierda en Estados Unidos. Según el balance publicado por El País, ha combinado un programa centrado en medidas sociales con una presencia constante e ingeniosa en redes sociales que le ha ganado proyección mucho más allá de su ciudad.",
+        "<h4 class=\"article-subhead\">De qué va esto (si no sigues la política de Nueva York)</h4>Gobernar Nueva York no es como llevar una ciudad cualquiera: tiene más de ocho millones de habitantes, un presupuesto enorme y problemas propios de un país pequeño, desde el precio de la vivienda hasta una red de metro que funciona día y noche. Históricamente, la ciudad suele votar demócrata, pero que llegara al poder un dirigente abiertamente socialista y musulmán marcó un giro llamativo que atrajo el foco de todo Estados Unidos.",
+        "Lo que ha roto los esquemas este último año no ha sido solo su estilo cercano en pantalla, sino el buen entendimiento mostrado con Donald Trump pese a encontrarse en polos ideológicos opuestos. En la política estadounidense, donde el choque permanente parece la única regla, esa sintonía pragmática entre el alcalde de la gran urbe progresista y el presidente republicano se ha convertido en una de las sorpresas del año.",
+        "<h4 class=\"article-subhead\">La sombra que no se quita: la seguridad en el metro</h4>Pero la popularidad en internet no resuelve todos los frentes. El balance de Mamdani choca con la inquietud ciudadana por la seguridad, que volvió al primer plano tras la muerte de un cocinero chino en el metro. El suceso recuerda la prueba de fuego de cualquier alcalde neoyorquino: demostrar que el impulso a las políticas sociales puede ir de la mano de calles y transporte público seguros.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>La figura de Mamdani enseña una lección útil sobre la política actual: las etiquetas ideológicas importan menos cuando un líder sabe comunicar directo al móvil y negociar con adversarios reales. Su evolución en 2027 dirá si consolida un nuevo modelo urbano para la izquierda estadounidense o si la inseguridad frena su despegue."
+      ],
+      "beginnerBox": {
+        "title": "Qué significa «socialista democrático» en Estados Unidos",
+        "text": "En EE. UU., llamar a un político «socialista» suele sonar mucho más llamativo que en Europa. En la práctica, muchos defienden cosas parecidas a la socialdemocracia europea: reforzar el transporte público, abaratar el alquiler o ampliar la cobertura sanitaria con más impuestos a las rentas altas. No significa eliminar la propiedad privada ni las empresas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Zohran Mamdani",
+          "role": "Alcalde de Nueva York",
+          "desc": "Primer alcalde musulmán y socialista de la ciudad, muy popular en redes sociales por su estilo directo y protagonista de una inesperada buena relación con la Casa Blanca.",
+          "wiki": "https://es.wikipedia.org/wiki/Zohran_Mamdani"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — El año en el que Zohran Mamdani revolucionó Nueva York",
+          "url": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/MEP6XQADYFK4ZGA3HVVZIENGJA.jpg?auth=c53b29d6764490961fe6d4906c313ef5ca526c3a60a39d163de366c78a564e1f",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "Sentencia histórica por el genocidio rohinyá en Birmania, pero las víctimas denuncian que «no ha cambiado nada»",
+      "shortSummary": "El fallo de la Corte Internacional de Justicia (CIJ) por el exterminio de la minoría rohinyá en 2017 supone un reconocimiento moral clave, pero choca con la dura realidad sobre el terreno: la junta militar sigue reprimiendo, los discursos de odio continúan y los rebeldes que controlan la zona muestran indiferencia.",
+      "longTitle": "Ganar en el tribunal sin cambiar el mapa: el vacío que deja la sentencia histórica contra Birmania por los rohinyá",
+      "longLead": "Cuando el máximo tribunal de la ONU dicta una sentencia por genocidio, parece que debería abrirse un antes y un después. Sin embargo, para las víctimas rohinyá de Birmania la vida real apenas se ha movido un milímetro.",
+      "longParagraphs": [
+        "La resolución de la Corte Internacional de Justicia (CIJ) sobre lo ocurrido en 2017 en el estado birmano de Rakáin supone un hito histórico porque da la razón en el plano legal y moral a una minoría perseguida durante décadas. Según explica El Mundo, pese a la importancia simbólica del fallo, entre los propios supervivientes domina una sensación amarga resumida en tres palabras: «No ha cambiado nada».",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>Los rohinyá son una minoría mayoritariamente musulmana que vivió durante generaciones en Birmania (también llamada Myanmar), un país de mayoría budista del sudeste asiático, sin que el Estado les reconociera la plena ciudadanía. En 2017, el Ejército birmano lanzó una campaña violenta en la región de Rakáin que provocó asesinatos masivos y la huida de cientos de miles de personas. Años después, ese exterminio acabó llegando ante la Corte Internacional de Justicia, el tribunal de la ONU encargado de juzgar disputas entre Estados.",
+        "El problema es la distancia abismal entre un papel firmado en La Haya (Países Bajos) y lo que pasa hoy en las aldeas de Rakáin. La junta militar que gobierna Birmania mantiene la represión, los discursos de odio contra los rohinyá no han desaparecido y, para colmo, los grupos rebeldes armados que ahora controlan buena parte de esa región tampoco muestran interés en proteger a la minoría.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>El caso desnuda el límite más incómodo de la justicia internacional: puede señalar oficialmente un crimen gravísimo para que nadie pueda negarlo en el futuro, pero no tiene policía propia para entrar en un país y hacer cumplir el castigo. Para los rohinyá, el fallo salva la memoria y refuerza la presión diplomática, pero no les devuelve todavía ni un hogar seguro ni derechos reales."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la Corte Internacional de Justicia (y en qué se diferencia de la Corte Penal)",
+        "text": "La CIJ es el tribunal principal de la ONU en La Haya y juzga a países (por ejemplo, si un Estado violó una convención contra el genocidio). No mete a personas en la cárcel; para eso existe otra institución distinta, la Corte Penal Internacional. Como no hay un «ejército mundial» que obligue a los gobiernos a obedecer, sus fallos pesan mucho en la diplomacia y la historia, pero cuesta que se cumplan sobre el terreno."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Por qué se habla de «genocidio»:</strong> En derecho internacional no significa solo que haya muchas muertes en una guerra, sino que existió la intención de destruir, total o parcialmente, a un grupo concreto por su origen, etnia o religión. Que un tribunal use esa palabra es el reconocimiento más grave que existe en la legalidad internacional.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — El vacío tras la sentencia contra Birmania por el genocidio rohinyá",
+          "url": "https://www.elmundo.es/internacional/2027/01/02/6b350b53fc6c836c148b45ae.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986393217481.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "El dilema eléctrico de Alemania: despedirse del carbón exige levantar hasta 25,3 GW en nuevas centrales de gas",
+      "shortSummary": "Tras apagar sus últimos reactores nucleares en 2023 y convertirse en líder europeo de energía solar y eólica, Alemania quiere jubilar definitivamente el carbón. El problema es que cuando no hace sol ni sopla viento, necesita un respaldo estable, y calcula que requerirá hasta 25,3 gigavatios de nuevas centrales de gas.",
+      "longTitle": "Sin nucleares y rumbo a apagar el carbón: por qué Alemania necesita volver al gas para no quedarse a oscuras",
+      "longLead": "Parece una contradicción, pero resume el rompecabezas de toda la transición energética europea: cuanto más apuesta un país por el sol y el viento, más necesita centrales capaces de arrancar en minutos cuando la meteorología falla.",
+      "longParagraphs": [
+        "Alemania lleva años reescribiendo su mapa energético. Primero decidió cerrar sus centrales nucleares —un proceso que terminó en 2023— y al mismo tiempo se convirtió en potencia europea en energía solar y eólica. Ahora da el siguiente paso sobre la mesa: abandonar definitivamente el carbón, uno de los combustibles fósiles más contaminantes. Pero según recoge Xataka, las cuentas técnicas revelan un obstáculo incómodo: harían falta hasta 25,3 gigavatios (GW) de nuevas centrales de gas para cubrir el hueco.",
+        "<h4 class=\"article-subhead\">De qué va esto (por qué no basta con placas y molinos)</h4>La electricidad tiene una manía muy exigente: hay que consumirla prácticamente al mismo tiempo que se produce, porque las baterías gigantes todavía no pueden guardar energía suficiente para todo un país durante varios días nublados y sin viento. Antes, cuando bajaba la producción renovable, entraban al rescate las centrales nucleares o de carbón. Sin las primeras y planeando cerrar las segundas, el único «seguro de vida» rápido que queda a gran escala son las centrales de gas natural.",
+        "¿Cuánto es exactamente 25,3 gigavatios? Para imaginarlo sin perderse en cifras técnicas: un gigavatio equivale a mil megavatios, aproximadamente la potencia de un gran reactor nuclear moderno o de una central eléctrica enorme. Hablar de hasta 25,3 GW supone levantar el equivalente a decenas de grandes centrales nuevas que, paradójicamente, seguirían emitiendo CO2 cuando tengan que encenderse.",
+        "<h4 class=\"article-subhead\">Por qué importa (también para España)</h4>Alemania es el motor industrial de Europa y sus precios eléctricos marcan el pulso del continente. Su dilema es el mismo que afronta España y cualquier país que quiera descarbonizarse: cómo mantener la luz barata y garantizada las 24 horas mientras la industria exige cada vez más energía. El gas actúa como un puente incómodo que contamina menos que el carbón, pero retrasa el adiós total a los combustibles fósiles."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una «central de respaldo»",
+        "text": "Es como el generador de emergencia de un hospital, pero a escala de país entero. No tiene por qué funcionar todo el día; se mantiene lista para encenderse rápidamente durante las horas de frío extremo, sin sol ni viento, para evitar apagones en la red eléctrica."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Del carbón al gas:</strong> El gas natural sigue siendo un combustible fósil y emite gases de efecto invernadero al quemarse, pero genera bastante menos CO2 que el carbón para producir la misma electricidad y sus turbinas se pueden encender y apagar con mucha mayor agilidad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Xataka — Alemania necesitará hasta 25,3 GW de gas para dejar el carbón",
+          "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas"
+        }
+      ],
+      "image": "https://i.blogs.es/cefb3f/barbara-horn-qu9plyvocsm-unsplash/1024_2000.jpeg",
+      "imageCaption": "Imagen vía Xataka"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Alerta de privacidad en las grabadoras con IA Plaud: un atacante pudo acceder a conversaciones y resúmenes privados",
+      "shortSummary": "Plaud, una de las marcas más populares de grabadoras de voz con inteligencia artificial, ha confirmado una brecha de seguridad en la que un atacante logró acceder a datos de usuarios. Eso significa que grabaciones, transcripciones o resúmenes hechos con estos aparatos podrían haber quedado expuestos.",
+      "longTitle": "Cuando el asistente que te toma apuntes se convierte en un chivato: el fallo de seguridad en las grabadoras Plaud",
+      "longLead": "Las grabadoras de bolsillo con inteligencia artificial se han puesto de moda para resumir reuniones, entrevistas o llamadas al instante. Pero el incidente recién reconocido por Plaud recuerda la cara B de subir nuestra voz a la nube.",
+      "longParagraphs": [
+        "Según informó The Verge, Plaud —uno de los fabricantes más conocidos de grabadoras independientes potenciadas por IA— ha comunicado oficialmente una brecha de datos en la que un ciberdelincuente llegó a acceder a información almacenada en sus sistemas. El alcance inquieta especialmente porque no se trata de un simple correo o un nombre de usuario: el dispositivo procesa y resume conversaciones reales de la vida diaria.",
+        "Lo que está en juego afecta incluso a quien nunca ha comprado uno de estos aparatos. Si te sentaste en una reunión, una consulta o una charla con alguien que usaba una grabadora Plaud para tomar notas automáticas, esa grabación completa, su transcripción palabra por palabra o el resumen generado por la IA podrían haber quedado expuestos en la intrusión.",
+        "A diferencia de una grabadora clásica de hace veinte años —donde el audio se quedaba encerrado en un casete o en la memoria interna del aparato—, estos equipos funcionan conectados a internet. Para que la inteligencia artificial limpie el ruido, identifique quién habla y escriba un esquema ordenado, el archivo viaja a los servidores de la empresa. Si alguien entra en esos servidores, accede al cajón más íntimo del usuario.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué conviene revisar)</h4>El aviso llega en un momento en el que el uso de asistentes que escuchan y transcriben reuniones se ha disparado en oficinas, aulas y hogares. Antes de apretar el botón rojo en una conversación delicada —médica, legal o personal—, conviene preguntarse dónde se guardan esos datos, si se cifran y si realmente hace falta mandarlos a la nube de un tercero."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una «brecha de datos»",
+        "text": "Es una entrada no autorizada en los sistemas informáticos de una empresa donde alguien consigue ver, copiar o robar información guardada allí (contraseñas, fotos, correos o, en este caso, audios y transcripciones). Cuando una compañía confirma que «un atacante accedió», significa que el riesgo no es solo teórico."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Consejo práctico de sentido común:</strong> Si alguna vez usas apps o grabadoras de transcripción con IA, revisa en ajustes si permiten borrar los audios de la nube tras descargar el texto, activa la verificación en dos pasos en tu cuenta y evita grabar datos sensibles (contraseñas, informes médicos o información bancaria) sin consentimiento.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "The Verge — Brecha de seguridad en la grabadora con IA Plaud",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "imageCaption": "Imagen vía The Verge"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "Muere a los 82 años António Damásio, el neurocientífico que demostró que no podemos decidir bien sin emociones",
+      "shortSummary": "El investigador portugués, premio Príncipe de Asturias y autor del célebre libro «El error de Descartes», ha fallecido a los 82 años. Sus estudios cambiaron la forma de entender el cerebro al probar que la razón fría no basta: sin emociones, las personas se bloquean incluso ante decisiones cotidianas.",
+      "longTitle": "Adiós a António Damásio, el científico que demostró que el corazón también vota en las decisiones del cerebro",
+      "longLead": "Durante siglos nos enseñaron que decidir bien era cosa de dejar las emociones fuera de la habitación y pensar como un robot. El neurocientífico portugués António Damásio, fallecido a los 82 años, dedicó su vida a demostrar que esa idea estaba equivocada.",
+      "longParagraphs": [
+        "La noticia de su muerte fue recogida este viernes por El País. Nacido en Portugal y galardonado con el premio Príncipe de Asturias, Damásio se convirtió en una figura mundial de la neurociencia —la ciencia que estudia cómo funciona el cerebro— gracias a un enfoque accesible y profundamente humano que conectaba la biología con la vida diaria.",
+        "Su obra más célebre, «El error de Descartes», se convirtió en un clásico de divulgación porque desmontaba una idea muy arraigada desde el siglo XVII: que la mente racional y el cuerpo emocional caminan por separado. Al estudiar a pacientes con lesiones en zonas concretas del cerebro, Damásio comprobó algo asombroso: quienes conservaban intacta su inteligencia y su lógica pero perdían la capacidad de sentir emociones se volvían incapaces de tomar decisiones sencillas, como elegir un día para ir al médico.",
+        "El motivo es fascinante y fácil de imaginar. Cuando afrontamos una elección —desde cambiar de trabajo hasta pedir un plato en un restaurante—, nuestro cuerpo genera pequeñas «alarmas» o sensaciones de alivio basadas en recuerdos previos. Sin esa brújula emocional, la razón pura se queda dando vueltas infinitas comparando pros y contras sin saber qué pesa más.",
+        "<h4 class=\"article-subhead\">Por qué sigue importando su legado</h4>En una época obsesionada con los algoritmos fríos y la inteligencia artificial, las ideas de Damásio siguen iluminando cómo pensamos las personas. Nos recordó que sentir miedo, empatía o entusiasmo no es un fallo de fábrica que estropea el pensamiento, sino precisamente la herramienta que nos permite priorizar, aprender de los errores y ser humanos."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la «neurociencia» en una frase",
+        "text": "Es la rama de la ciencia que estudia el cerebro y el sistema nervioso para entender por qué recordamos, sentimos, dormimos, nos enfadamos o tomamos decisiones. Junta medicina, biología y psicología para mirar literalmente «bajo el capó» de la mente."
+      },
+      "whoIsWho": [
+        {
+          "name": "António Damásio",
+          "role": "Neurocientífico portugués y premio Príncipe de Asturias",
+          "desc": "Autor de «El error de Descartes» y referente mundial por demostrar que las emociones son imprescindibles para tomar decisiones racionales.",
+          "wiki": "https://es.wikipedia.org/wiki/Ant%C3%B3nio_Dam%C3%A1sio",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ant%C3%B3nio_Dam%C3%A1sio_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_cropped.png/330px-Ant%C3%B3nio_Dam%C3%A1sio_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_cropped.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Muere António Damásio a los 82 años",
+          "url": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/OXIENTEVBNEOHFWOCO3MB4TGRQ.jpg?auth=bbf3d3fb247f519658bca6f5e67fccad36603797d5aa0ad6a858e76d31e47d02",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Por qué con solo 23 personas en una habitación es más probable que dos cumplan años el mismo día",
+      "shortSummary": "El sentido común dice que para encontrar dos cumpleaños repetidos haría falta casi media clase o unos 180 invitados. Sin embargo, las matemáticas dicen otra cosa muy distinta: con apenas 23 personas la probabilidad ya supera el 50 %, y con 50 personas roza el 97 %. El truco está en cómo crece el número de parejas posibles.",
+      "longTitle": "La paradoja del cumpleaños: el truco matemático que engaña a tu intuición en cada fiesta",
+      "longLead": "Imagina una cena de empresa o un vagón de metro con solo 23 personas. Si apuestas a que dos de ellas celebran su cumpleaños el mismo día del año, el sentido común te gritaría que vas a perder. La matemática, en cambio, pone las fichas a tu favor.",
+      "longParagraphs": [
+        "La llamada «paradoja del cumpleaños» es uno de los juegos mentales más divertidos de las matemáticas porque demuestra lo mal que calcula nuestro cerebro las combinaciones. No es una contradicción lógica —no viola ninguna regla—, pero choca frontalmente con lo que nuestra intuición espera cuando el año tiene 365 días.",
+        "<h4 class=\"article-subhead\">El error que comete tu cabeza</h4>El truco está en una confusión muy humana: casi todo el mundo piensa «¿qué probabilidad hay de que alguien cumpla años el mismo día que YO?». Para eso sí haría falta muchísima gente (alrededor de 253 personas para pasar del 50 %). Pero la pregunta real no habla de ti: pregunta si DOS PERSONAS CUALQUIERA de la sala coinciden entre sí.",
+        "Ahí es donde se dispara la magia. En una habitación de 23 personas no hay 22 comparaciones posibles: cada invitado se compara con todos los demás, lo que genera nada menos que 253 parejas distintas (23 × 22 dividido entre 2). Es como si tirases 253 dados de coincidencia al mismo tiempo sobre la mesa.",
+        "Si calculamos la probabilidad de que nadie coincida multiplicando los días libres uno tras otro (364/365, luego 363/365, etc.), tras la persona número 23 esa probabilidad de «todos distintos» cae al 49,3 %. Por lo tanto, la probabilidad de que al menos una pareja repita fecha sube al 50,7 %. Y si en la sala hay 50 personas, ya supera el 97 %. Con 70 invitados, es casi una certeza: un 99,9 %.",
+        "<h4 class=\"article-subhead\">Un dato para ganar la próxima sobremesa</h4>Funciona exactamente igual fuera de los cumpleaños: ayuda a entender por qué en informática es tan fácil que ocurran coincidencias inesperadas si no se protegen bien los códigos de seguridad, y por qué nuestras «casualidades» favoritas —como encontrarte al vecino de vacaciones en otra ciudad— no son tan milagrosas como parecen cuando multiplicas todos los cruces posibles."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "«Stranger» (Secret Forest): el elegante thriller judicial coreano donde un fiscal sin emociones desmonta una red de corrupción",
+      "shortSummary": "Disponible en Netflix, esta serie coreana de dos temporadas es una joya del suspense inteligente: un fiscal incapaz de sentir empatía tras una operación cerebral y una detective perspicaz investigan un asesinato que destapa secretos en las más altas esferas del poder. Cero trampas baratas y puro rompecabezas.",
+      "longTitle": "Un fiscal que no siente emociones y un crimen en la sombra: por qué «Stranger» es uno de los mejores thrillers coreanos",
+      "longLead": "Si te gustan los misterios judiciales bien trenzados, los giros que encajan al milímetro y los protagonistas con aristas, «Stranger» (también conocida como «Secret Forest») es una apuesta segurísima que a mucha gente se le pasó por alto en Netflix.",
+      "longParagraphs": [
+        "La premisa ya engancha en los primeros cinco minutos: Hwang Si-mok es un fiscal brillante y solitario que, debido a una cirugía cerebral sufrida de niño, apenas siente emociones humanas. Esa frialdad lo convierte en un funcionario incorruptible, pero también en alguien al que todos temen o evitan en los pasillos de la fiscalía.",
+        "Todo cambia cuando el asesinato de un hombre vinculado a varios altos cargos cae sobre su mesa. Para desentrañar la verdad tendrá que unir fuerzas con Han Yeo-jin, una detective de homicidios cálida, valiente y muy intuitiva. Juntos descubren que el crimen no es un caso aislado, sino la punta de un iceberg que conecta a la policía, los tribunales y grandes empresas coreanas.",
+        "Lo que eleva a «Stranger» por encima de la media es su respeto por la inteligencia de quien mira. No abusa de gritos ni de golpes de efecto tramposos: cada mirada en un despacho, cada documento tachado y cada conversación a media voz es una pieza real del puzle que cobra sentido capítulos después.",
+        "Con dos temporadas de 16 episodios cada una (la primera estrenada en 2017 y la segunda en 2020), cuenta con interpretaciones soberbias de Cho Seung-woo y Bae Doona. Es perfecta para saborear sin prisas en noches tranquilas, disfrutando de cómo se desarma una conspiración desde dentro de la propia ley."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "«No te metas con los gatos»: la trepidante cacería real en internet que terminó destapando un asesinato",
+      "shortSummary": "En solo tres episodios disponibles en Netflix, esta miniserie documental cuenta cómo un grupo de internautas anónimos se unió para rastrear a un usuario misterioso que subía vídeos crueles, hasta darse cuenta de que estaban siguiendo la pista de un futuro homicida. Un true crime adictivo que te deja pensando.",
+      "longTitle": "Detectives desde el sofá: la increíble investigación real de «No te metas con los gatos»",
+      "longLead": "Parece el guion de una película de suspense digital, pero ocurrió de verdad: gente corriente armada con Google Maps, un foro de Facebook y mucha paciencia acabó adelantándose incluso a la policía en la búsqueda de un criminal.",
+      "longParagraphs": [
+        "Esta miniserie documental de Netflix (estrenada en 2019 y dirigida por Mark Lewis) consta de tres capítulos que se devoran de una sentada. Arranca con un vídeo perturbador subido de forma anónima a internet —la propia serie es cuidadosa y no muestra lo más crudo de forma gratuita— que desata la indignación de un pequeño grupo de personas corrientes, encabezadas por una analista de datos de Las Vegas y otro usuario aficionado a investigar.",
+        "A partir de ahí, el documental se convierte en una auténtica clase de rastreo digital. Con detalles minúsculos —una colcha en la cama, un enchufe europeo, un paquete de tabaco, una aspiradora concreta o el reflejo de un edificio—, estos «detectives ciudadanos» empiezan a cruzar pistas desde distintos rincones del mundo para averiguar quién se esconde detrás de la pantalla.",
+        "Lo que parecía un caso de acoso y crueldad animal da pronto un giro escalofriante: el sospechoso no solo se da cuenta de que lo persiguen, sino que parece disfrutar del juego del gato y el ratón. Cuando la investigación escala hasta convertirse en un caso de asesinato internacional con Luka Magnotta en el punto de mira, la tensión se dispara.",
+        "Más allá de lo adictivo del relato, el verdadero golpe de genio del documental llega al final, cuando obliga al espectador a mirar de frente el papel que jugamos todos en internet: dónde termina la justicia colectiva y dónde empieza la obsesión por la fama digital."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Elena Herraiz («Linguriosa»): la divulgadora que convierte las rarezas del español en un vídeo imposible de pausar",
+      "shortSummary": "Si te gustan los creadores que explican física, cuerpo humano o música con chispa y claridad, tienes que conocer a Elena Herraiz. Detrás del canal «Linguriosa» —y conocida también como experta de «Cifras y Letras» en La 2—, desmonta cada semana los misterios de cómo hablamos.",
+      "longTitle": "Por qué dices «el agua» aunque sea femenina: el secreto de «Linguriosa» para enganchar con el idioma",
+      "longLead": "Muchas veces creemos que la lengua es una lista aburrida de normas escritas en piedra. Elena Herraiz ha conquistado a cientos de miles de personas en YouTube, TikTok e Instagram demostrando justo lo contrario: que el idioma está lleno de historias locas y misterios cotidianos.",
+      "longParagraphs": [
+        "Nacida en Guadalajara, lingüista y antigua profesora de español en Berlín, Elena Herraiz creó «Linguriosa» con una idea muy sencilla: responder con rigor académico, humor rápido y montaje dinámico a esas preguntas que cualquiera se ha hecho alguna vez. ¿Por qué en algunas zonas dicen «la calor»? ¿De dónde salen palabras raras que usamos todos los días? ¿Por qué el español de Canarias, Galicia o América suena como suena?",
+        "Su estilo conecta de maravilla con la nueva ola de divulgación en español que triunfa entre el público curioso: cero tono de profesor regañando con el lápiz rojo, cero pedantería y muchísimo ritmo. En lugar de juzgar quién habla «mejor» o «peor», explica con ejemplos cercanos cómo evolucionan las palabras, por qué cometemos ciertos errores y cómo nuestro cerebro procesa lo que decimos.",
+        "Ese carisma frente a la cámara la llevó también a la televisión nacional como experta de letras en la nueva etapa del clásico concurso «Cifras y Letras», en La 2 de RTVE. Es una de esas creadoras perfectas para ponerte diez minutos mientras desayunas: te ríes un rato, aprendes una curiosidad que nadie se espera y sales mirando tus propias frases con otros ojos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "bombonTopic": "YouTube España / Divulgación",
+      "sources": []
+    },
+    {
+      "id": "cib-yt-VZg3sCtI7PM",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "VZg3sCtI7PM",
+        "title": "PASÉ LA NOCHE EN URGENCIAS 😱 | Despedimos el año juntas 🥂",
+        "channelName": "Dianina XL",
+        "handle": "@DianinaXLChannel",
+        "url": "https://www.youtube.com/watch?v=VZg3sCtI7PM",
+        "publishedMadrid": "31/12 a las 17:52"
+      },
+      "shortTitle": "Dianina XL (@DianinaXLChannel): «PASÉ LA NOCHE EN URGENCIAS 😱 | Despedimos el año juntas 🥂»",
+      "shortSummary": "Nuevo vídeo subido el 31/12 a las 17:52 por Dianina XL (@DianinaXLChannel). 🛒 MIS FAVORITOS DE AMAZON 💜 👉 https://amzn.eu/d/0bC5k37m ¡Mari, no me seas penca! 😂 Si tienes que comprar algo en Amazon, entra desde mi enlace de afiliada, aunque no sea de mis listas. ¡Una forma estupenda de apoyar el canal sin gastar…",
+      "longTitle": "Nuevo vídeo en YouTube de Dianina XL (@DianinaXLChannel): «PASÉ LA NOCHE EN URGENCIAS 😱 | Despedimos el año juntas 🥂»",
+      "longLead": "Dianina XL (@DianinaXLChannel) ha publicado nuevo vídeo el 31/12 a las 17:52.",
+      "longParagraphs": [
+        "🛒 MIS FAVORITOS DE AMAZON 💜 👉 https://amzn.eu/d/0bC5k37m ¡Mari, no me seas penca! 😂 Si tienes que comprar algo en Amazon, entra desde mi enlace de afiliada, aunque no sea de mis listas. ¡Una forma estupenda de apoyar el canal sin gastar…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Dianina XL (@DianinaXLChannel)",
+          "url": "https://www.youtube.com/watch?v=VZg3sCtI7PM"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Superproducción de acción y ciencia ficción dirigida por Anthony y Joe Russo (151 min). El ascenso del Doctor Doom como amenaza entre dimensiones obliga a los héroes de Marvel a formar alianzas inesperadas para evitar el colapso del multiverso. Según destaca la prensa cinematográfica, los hermanos Russo estrenan además una iniciativa inédita: una pista con sus comentarios en voz en off pensada para disfrutarse en salas de cine.",
+      "why": "Espectáculo de gran escala y ritmo trepidante para abrir el primer fin de semana de 2027 en pantalla grande. Consulta en Kinépolis los pases disponibles para este sábado.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune: Parte tres",
+      "synopsis": "Ciencia ficción épica dirigida por Denis Villeneuve (152 min). Casi dos décadas después de llegar al poder, Paul Atreides gobierna el planeta desértico de Arrakis acosado por visiones inquietantes y una compleja conspiración política tramada por las Bene Gesserit y la Cofradía Espacial.",
+      "why": "Intriga política de alto voltaje, dilemas de poder y un despliegue visual y sonoro diseñado para sumergirse de lleno en una sala de cine. Consulta los horarios del sábado en la web de Kinépolis.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Jumanji: Mundo abierto",
+      "synopsis": "Película de aventuras dirigida por Jake Kasdan (120 min) que continúa la conocida saga: esta vez el juego rompe las barreras de la pantalla y traslada su selva y sus pruebas de supervivencia directamente al mundo real.",
+      "why": "Entretenimiento ágil, con humor y acción ligera, ideal para desconectar durante una tarde de invierno sin complicaciones. Revisa los pases de hoy en Kinépolis.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "synopsis": "Fantasía de animación dirigida por Fawn Veerasunthorn y Jason Hand (110 min). Una adolescente despierta por accidente poderes mágicos y acaba viajando a una dimensión habitada por brujas donde descubrirá secretos de su familia. Se proyecta junto al corto «Lilo & Scratch».",
+      "why": "Incluida para recoger con fidelidad toda la cartelera real de hoy en Kinépolis; aviso editorial: es una propuesta de animación orientada al público familiar y juvenil.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Puedes verlo todo",
+      "synopsis": "Documental dirigido por Nathan Fielder y Lance Oppenheim (174 min). Semanas antes de entrar en prisión por el escándalo del fraude tecnológico de la empresa Theranos, su fundadora Elizabeth Holmes permite que un equipo de rodaje la siga día y noche, dando forma a un retrato desconcertante sobre el autoengaño y la ambición.",
+      "why": "Una disección fascinante de un caso real de impostura empresarial en Silicon Valley, perfecta si te atrapan los reportajes de investigación sobre cómo funcionan la mentira y el poder.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "synopsis": "Suspense distópico dirigido por Francis Lawrence (150 min). Situada 24 años antes de la trilogía original, cuenta el Segundo Vasallaje de los Veinticinco y la implacable edición de supervivencia en la arena que llevó a la victoria a un joven Haymitch Abernathy.",
+      "why": "Tensión constante, dilemas morales y juegos de estrategia en un universo muy conocido que funciona incluso para quienes disfrutan del thriller por sí solo.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "Año cero: El nacimiento de Cristo",
+      "synopsis": "Drama histórico dirigido por Alejandro Monteverde (115 min). La aparición de una estrella sobre Belén y el anuncio de un rey recién nacido desatan el temor del rey Herodes y obligan a María a emprender una huida para proteger a su hijo.",
+      "why": "Relato pausado y de ambientación clásica que encaja con una sesión tranquila de sobremesa durante estos días de Navidad y Reyes.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Drama dirigido por Javier Calvo y Javier Ambrossi (155 min). La película entrelaza las historias de tres hombres en distintas épocas, conectados por el deseo, el rechazo social y una obra teatral inacabada de Federico García Lorca. Ha sido una de las películas españolas más taquilleras de 2026.",
+      "why": "Cine español ambicioso y muy comentado durante todo el año, ideal para verlo en sala grande con calma y atención.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Angry Birds 3: La película",
+      "synopsis": "Comedia de animación dirigida por John Rice (98 min), estrenada en cines este enero de 2027. Un pájaro protagonista se enfrenta al reto más complicado de su vida, la paternidad, mientras intenta evitar un desastre mayor.",
+      "why": "Incluida para respetar de forma íntegra la cartelera real de hoy en Kinépolis; aviso editorial: cinta de animación puramente infantil y familiar.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k10",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Ink: El escándalo es noticia",
+      "synopsis": "Drama periodístico dirigido por Danny Boyle (116 min). En el Londres de finales de los años sesenta, un joven Rupert Murdoch compra el tabloide británico The Sun en horas bajas y ficha al editor Larry Lamb para dar un giro radical al periódico y levantar un imperio mediático.",
+      "why": "Una historia real ágil e incisiva sobre cómo nació el periodismo sensacionalista moderno y hasta qué punto la prensa moldea la opinión pública.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k11",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Perfectos conocidos",
+      "synopsis": "Comedia dramática dirigida por Javier Fesser (112 min) y derivada de «Perfectos desconocidos», con Ernesto Alterio y Juana Acosta entre su reparto. Tres generaciones de una familia coinciden en un chalé en las islas Canarias justo cuando la erupción de un volcán los deja incomunicados, sacando a flote secretos, verdades incómodas y viejos rencores.",
+      "why": "Diálogos rápidos, humor reconocible y reencuentro interpretativo entre Ernesto Alterio y Juana Acosta para pasar una tarde entretenida con trasfondo humano.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k12",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital",
+      "formatStyle": "background-color:#4a3b23;color:#ffe1a8;",
+      "title": "¡Vaya tropa!",
+      "synopsis": "Comedia española dirigida por Curro Velázquez (93 min). Agotados tras intentar sin éxito educar a sus cuatro hijos caprichosos, Montse y Berto contratan a la estricta e insólita teniente Martínez, cuyos métodos de disciplina pondrán el hogar del revés.",
+      "why": "Comedia ligera de enredos familiares pensada para reírse un rato sin darle demasiadas vueltas. Consulta los pases disponibles del sábado en Kinépolis.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Las Bárbaras",
+      "synopsis": "Comedia contemporánea escrita por Lucía Carballal y dirigida por David Selvas que retrata, con ternura e ironía mordaz, a una generación de mujeres que aprendió a conquistar su libertad cotidiana en unos años en los que el feminismo ni siquiera formaba parte del lenguaje habitual.",
+      "why": "Texto adulto, cercano e inteligente con diálogos vivos. Su paso por el Teatro Infanta Isabel arranca en enero, un buen momento para hacerse con butacas antes de que avancen las semanas.",
+      "place": "Teatro Infanta Isabel (C/ del Barquillo, 24, Chueca)",
+      "price": "Desde ~18 € – 35 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/las-barbaras-de-lucia-carballal-en-madrid"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "La cena de los idiotas (en formato musical)",
+      "synopsis": "La célebre comedia francesa de Francis Veber salta por primera vez al formato musical: una sátira sobre la soberbia, los malentendidos disparatados y el humor como refugio frente a los golpes cotidianos.",
+      "why": "Una puesta al día fresca y con música en directo de una obra clásica que funciona a la perfección para una noche de risas sin prisas.",
+      "place": "Madrid (consultar teatro y funciones en cartelera)",
+      "price": "Consultar precios en taquilla y reportaje",
+      "cta": "🎭 Leer entrevista en 20 Minutos ↗",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcmxpNHEzVm5DV2t0ZmI3NEc4ZlE0d1lSekdDdWJUbGp1S1lQWmVuRGlYM2RkUXI4aGpnQThCRE9lVW01dW9UYjh0Qkk1d3UyY2VNNEZzZ2VvdldOcGt3OXBXTVFjUVI2Z0wxdTNDSXZ3MUVraHBxdUM1LUJGNVJOUU5qQWw5UkpCTDNLS1l6MWhaTS1DVEpaelQzV1pMR0FCTFRQYnhoWjVreFZ3aDllYXdtOU40UVRZUloyZ2NHSElvZlB5alN0UUhqenBybU5ObWhaaHR3RzROOF9PYlNPbENISWE2QV81NnJ6U3hUQQ?oc=5"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Éxito británico planteado como un concierto pop en directo en el que las seis esposas del rey Enrique VIII toman el micrófono para contar su propia versión de la historia, mezclando sarcasmo, energía y coreografías brillantes.",
+      "why": "Un musical moderno, ágil y con voces potentes, ideal si te apetece vivir la Gran Vía madrileña con un formato distinto al teatro tradicional.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Gran superproducción basada en la novela de Victor Hugo que sigue la obstinada persecución del inspector Javert contra Jean Valjean en la Francia del siglo XIX, acompañada por orquesta en directo.",
+      "why": "Una de las producciones más imponentes y emotivas de la temporada para quienes disfrutan de las grandes historias clásicas contadas a través de la música.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de comedia de Galder Varas que combina monólogo con improvisación espontánea a partir de las conversaciones que surgen directamente con el público desde las butacas.",
+      "why": "Una sesión distendida y con ritmo rápido, perfecta para desconectar un fin de semana de invierno a base de humor cotidiano.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer entrevista en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-c1",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad: Circo Raluy Legacy",
+      "synopsis": "La pista circular de la ronda de Atocha acoge a la histórica compañía Raluy Legacy en una propuesta navideña de estética clásica que mezcla acrobacias de gran dificultad, equilibrios, báscula y humor elegante. Cuenta con funciones y plazas accesibles programadas para este 2 y 3 de enero.",
+      "why": "Circo europeo clásico de altísimo nivel, muy cuidado en lo visual y disfrutable plenamente por público adulto antes de que termine la campaña de Navidad.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35, Madrid)",
+      "price": "Consultar tarifas en taquilla y web oficial",
+      "cta": "🎪 Entradas en Circo Price ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-c2",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Farra (Lucas Escobedo)",
+      "synopsis": "Propuesta escénica que une el verso del teatro clásico con el circo contemporáneo en el Teatro de la Comedia, combinando acrobacias aéreas, malabares y música en vivo.",
+      "why": "Una mezcla poco habitual y muy sugerente entre palabra clásica y destreza física, pensada para disfrutar del circo desde una mirada artística y adulta.",
+      "place": "Teatro de la Comedia (C/ del Príncipe, 14, Centro)",
+      "price": "Desde ~12 € – 30 €",
+      "cta": "🎪 Entrevista en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/lucas-escobedo-farra-es-un-canto-a-la-vida-y-a-celebrarla"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Reyes Magos",
+      "title": "Las cabalgatas de barrio se adelantan este fin de semana en Madrid",
+      "synopsis": "Cuatro cabalgatas recorren distintos barrios de Madrid entre este sábado y el domingo, con más de 7.000 kilos de caramelos, fuegos artificiales y reparto de roscón en dos vecindarios, adelantándose tres días al gran desfile central de Reyes.",
+      "why": "Un paseo invernal con ambiente festivo y de barrio para disfrutar de la previa de Reyes sin las grandes aglomeraciones del centro.",
+      "place": "Varios distritos de Madrid (consultar recorridos y horarios)",
+      "price": "Acceso libre y gratuito",
+      "cta": "❄️ Ver horarios en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/reyes-magos-adelantan-tres-dias-madrid-cuatro-cabalgatas-7-000/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Drones",
+      "title": "Espectáculo navideño con más de 2.000 drones en el Hipódromo de la Zarzuela",
+      "synopsis": "Cientos de drones luminosos sincronizados por ordenador dibujan escenas navideñas en el cielo nocturno del recinto mientras suena una banda sonora sinfónica acompañada de narración.",
+      "why": "Plan al aire libre original y tranquilo, sin estruendo de pirotecnia clásica, ideal para abrigarse bien y ver un espectáculo tecnológico poco habitual.",
+      "place": "Hipódromo de la Zarzuela (Av. del Padre Huidobro, s/n)",
+      "price": "Consultar tarifas en la web del evento",
+      "cta": "❄️ Ver información en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/skymas-christmas-drone-show-entradas/"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎄 Navidad · Pista de hielo",
+      "title": "Pista de hielo y nevada al atardecer en Matadero Madrid",
+      "synopsis": "La plaza central del centro cultural de Legazpi mantiene abierta su pista de hielo de 600 metros cuadrados junto a autómatas rescatados del patrimonio municipal y una nevada artificial programada cada tarde.",
+      "why": "Un espacio amplio junto a Madrid Río para patinar o dar un paseo invernal con ambiente navideño sin el agobio comercial de Sol.",
+      "place": "Matadero Madrid (Plaza de Legazpi, 8, Arganzuela)",
+      "price": "Acceso libre al recinto; pase de patinaje: 6,50 €",
+      "cta": "❄️ Detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "activityLabel": "🎼 Zarzuela de gala",
+      "title": "Conciertos de Zarzuela histórica en los salones del Hotel Wellington",
+      "synopsis": "Con motivo del 170.º aniversario del teatro madrileño nacido a imagen de La Scala de Milán, los salones del Hotel Wellington acogen recitales dedicados a grandes clásicos de la zarzuela como «La revoltosa» y «El gato montés».",
+      "why": "Una cita musical elegante, recogida y muy castiza para conocer mejor la historia sonora de Madrid en una tarde fría de enero.",
+      "place": "Hotel Wellington (C/ de Velázquez, 8, Salamanca, Madrid)",
+      "price": "Consultar fechas y entradas en la publicación",
+      "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/hotel-wellington-conciertos-lo-mejor-zarzuela-madrid/"
+    },
+    {
+      "id": "esp-o1",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🏺 Alfarería y cerámica",
+      "title": "Taller de iniciación al torno y modelado cerámico en Lumbre y Barro",
+      "synopsis": "Estudio especializado en Chamberí para aprender desde cero las bases del torno alfarero (centrado de la pella, levantado de cilindros y torneado) o el modelado manual con gres. Las sesiones incluyen barro, herramientas, cocción en horno y esmaltado.",
+      "why": "Una afición manual relajante que te obliga a aparcar el móvil durante un par de horas y te permite volver a casa con piezas hechas por ti.",
+      "place": "Lumbre y Barro (C/ de Gaztambide, 24, Chamberí)",
+      "price": "Consultar tarifas de intensivos y cuotas mensuales",
+      "cta": "🏺 Ver cursos en Lumbre y Barro ↗",
+      "url": "https://www.lumbreybarro.com/"
+    },
+    {
+      "id": "esp-o2",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🧶 Manualidades · Tufting",
+      "title": "Diseño de tapices y alfombras con tufting en Apachucharte",
+      "synopsis": "Taller guiado de unas tres horas en el que aprenderás a manejar la pistola textil de tufting sobre bastidor tensado, además de los pasos de recorte, perfilado de colores y sellado para llevarte una alfombra decorativa acabada.",
+      "why": "Técnica artesanal llamativa y fácil de coger aunque no hayas hecho nunca manualidades textiles, perfecta para una mañana o tarde de invierno.",
+      "place": "Apachucharte Espacio Artesano (Zona Arganzuela / Retiro)",
+      "price": "Desde ~75 € (incluye bastidor y lanas)",
+      "cta": "🧶 Ver plazas en Apachucharte ↗",
+      "url": "https://www.apachucharte.com/"
+    },
+    {
+      "id": "esp-o3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🕯️ Velas y jabones",
+      "title": "Taller de ceras botánicas y perfumería en Soap & Candles",
+      "synopsis": "Sesión práctica de dos horas para fundir y combinar ceras de soja vegetal con aceites esenciales, mechas de algodón y colorantes naturales, creando velas aromáticas en vaso y jabones artesanales.",
+      "why": "Un plan cálido, aromático y muy tranquilo para resguardarse del frío de enero mientras aprendes una destreza creativa práctica.",
+      "place": "Soap & Candles (Zona Gran Vía, Madrid)",
+      "price": "Desde ~38,99 € por persona (materiales incluidos)",
+      "cta": "🕯️ Reservar en Soap & Candles ↗",
+      "url": "https://soapandcandles.es/"
+    },
+    {
+      "id": "esp-o4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "activityLabel": "🎭 Curso de teatro",
+      "title": "Iniciación a la expresión dramática e impro en Estudio Teatro Madrid",
+      "synopsis": "Grupos reducidos para adultos enfocados en soltarse sin presión a través de ejercicios de escucha activa, proyección de voz, creación de escenas e improvisación teatral.",
+      "why": "Buena forma de empezar el año ganando soltura expresiva, desconectando de la rutina y compartiendo risas en un ambiente cercano.",
+      "place": "Estudio Teatro Madrid (Centro, Madrid)",
+      "price": "Consultar clase de prueba y tarifas mensuales",
+      "cta": "🎭 Ver programa en Estudio Teatro Madrid ↗",
+      "url": "https://estudioteatromadrid.com/"
+    },
+    {
+      "id": "esp-er2",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«White & Black» — X-Door Madrid",
+      "synopsis": "Uno de los juegos más veteranos y aplaudidos de la capital, centrado en el ingenio puro y la lógica colaborativa. Durante una hora deberás descifrar enigmas visuales, mecanismos ocultos y retos encadenados en un espacio lleno de sorpresas donde la observación importa más que la prisa.",
+      "why": "Ideal para disfrutar de la emoción de resolver puzzles inteligentes y bien hilados en un ambiente limpio, elegante y completamente libre de miedo, oscuridad opresiva o sustos.",
+      "place": "X-Door Madrid (Centro, entorno de Gran Vía — confirmar dirección al reservar)",
+      "price": "Desde ~20 € – 32 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver horarios en X-Door Madrid ↗",
+      "url": "https://thexdoormadrid.com/"
+    },
+    {
+      "id": "esp-er3",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Búnker» — Fox in a Box Madrid",
+      "synopsis": "Ambientada en plena Guerra Fría, esta sala te encierra dentro de un centro de mando secreto con 60 minutos por delante para abortar el lanzamiento de un misil nuclear. Combina paneles electrónicos, descifrado de códigos, comunicación en equipo y mecanismos tecnológicos muy bien integrados.",
+      "why": "Perfecta si te engancha la tensión contrarreloj con mucha tecnología y lógica real, sin recurrir jamás a sustos, escenas de terror ni actores dentro de la sala.",
+      "place": "Fox in a Box Madrid (C/ de las Infantas, 25, Centro)",
+      "price": "Desde ~22 € – 35 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Consultar disponibilidad en Fox in a Box ↗",
+      "url": "https://foxinaboxmadrid.com/"
+    },
+    {
+      "id": "esp-g1",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "El duelo dulce de Reyes: Roscón artesano de La Crujiente vs. Galette des Rois de Santana Choux",
+      "synopsis": "Comparativa de los dos grandes dulces de estas fechas en dos obradores madrileños: el segundo mejor roscón de Madrid 2027 según la clasificación citada por Madrid Secreto, elaborado en La Crujiente, frente a la tradicional Galette des Rois francesa que Santana Choux prepara durante 24 horas.",
+      "why": "Una excusa deliciosa y tranquila para probar el clásico español junto a su primo francés antes de que pase la festividad de Reyes.",
+      "place": "La Crujiente y Santana Choux (Madrid)",
+      "price": "Porciones desde ~4,50 € / piezas completas según tamaño",
+      "cta": "🍽️ Leer comparativa en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/24-horas-de-elaboracion-francesa-frente-a-48-horas-de-reposo-enfrentamos-la-gale/"
+    }
+  ]
+}

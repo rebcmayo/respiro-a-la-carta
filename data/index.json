@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2027-01-01T05:44:55+01:00",
+  "updatedAt": "2027-01-02T05:47:20+01:00",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "dateFull": "Sábado, 2 de enero de 2027",
+      "file": "data/archive/2027-01-02.json"
+    },
     {
       "date": "2027-01-01",
       "dateFull": "Viernes, 1 de enero de 2027",
